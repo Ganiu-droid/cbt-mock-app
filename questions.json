@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "passages": {
+    "sample_comprehension": "Read the short passage carefully before answering the questions that follow. Modern classrooms increasingly combine guided instruction with self-paced digital practice so learners can diagnose gaps early and build exam stamina."
+  },
+  "subjects": {
+    "Use of English": [
+      {
+        "topic": "Comprehension (Passage)",
+        "passageKey": "sample_comprehension",
+        "question": "According to the passage, why do modern classrooms combine guided instruction with digital practice?",
+        "options": [
+          "To eliminate teacher supervision completely",
+          "To diagnose learning gaps early and build stamina",
+          "To shorten examination syllabi",
+          "To replace reading with memorization"
+        ],
+        "answer": 1,
+        "explanation": "The passage states that pairing instruction with digital practice helps learners spot gaps early and build stamina."
+      },
+      {
+        "topic": "Lexis & Structure",
+        "question": "Neither the candidates nor the invigilator ______ permitted to bring phones into the hall.",
+        "options": ["is", "are", "was", "were"],
+        "answer": 0,
+        "explanation": "With neither...nor, the verb agrees with the nearer subject ('invigilator', singular)."
+      }
+    ],
+    "Physics": [
+      {
+        "topic": "Projectile Motion",
+        "question": "A ball is projected at an angle $\\theta$ with initial speed $u$. Which expression gives its maximum height $H$?",
+        "options": [
+          "$\\frac{u^2 \\sin^2\\theta}{2g}$",
+          "$\\frac{u \\sin\\theta}{g}$",
+          "$\\frac{u^2 \\sin 2\\theta}{g}$",
+          "$\\frac{2u \\sin\\theta}{g}$"
+        ],
+        "answer": 0,
+        "explanation": "At maximum height vertical velocity is zero, so $H = \\frac{u^2 \\sin^2\\theta}{2g}$."
+      }
+    ],
+    "Chemistry": [
+      {
+        "topic": "Acids, Bases & Salts",
+        "question": "Calculate the $\\text{pH}$ of a $1.0 \\times 10^{-3}\\text{ mol dm}^{-3}$ solution of $\\text{HCl}$.",
+        "options": ["1", "2", "3", "11"],
+        "answer": 2,
+        "explanation": "$\\text{pH} = -\\log_{10}[\\text{H}^+] = -\\log_{10}(10^{-3}) = 3$."
+      }
+    ],
+    "Mathematics": [
+      {
+        "topic": "Surds & Indices",
+        "question": "Rationalize and simplify $\\frac{3}{\\sqrt{5} - \\sqrt{2}}$.",
+        "options": [
+          "$\\sqrt{5} + \\sqrt{2}$",
+          "$\\sqrt{5} - \\sqrt{2}$",
+          "$3(\\sqrt{5} - \\sqrt{2})$",
+          "$\\frac{\\sqrt{5} + \\sqrt{2}}{3}$"
+        ],
+        "answer": 0,
+        "explanation": "Multiply numerator and denominator by $\\sqrt{5} + \\sqrt{2}$: $\\frac{3(\\sqrt{5}+\\sqrt{2})}{5-2} = \\sqrt{5} + \\sqrt{2}$."
+      }
+    ],
+    "Biology": [
+      {
+        "topic": "Cell Structure",
+        "question": "Which organelle is the primary site of $\\text{ATP}$ production via aerobic respiration?",
+        "options": ["Ribosome", "Mitochondrion", "Golgi apparatus", "Lysosome"],
+        "answer": 1,
+        "explanation": "Mitochondria generate most of the cell's $\\text{ATP}$ through oxidative phosphorylation."
+      }
+    ]
+  }
+}
