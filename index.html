@@ -1,0 +1,3733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UTME JAMB CBT Mock | THE SCIENCE SQUARE TUTORIALS</title>
+  <!-- KaTeX for LaTeX Mathematical, Physics & Chemistry Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <style>
+    /* ==========================================================================
+       CSS VARIABLES & INSTITUTIONAL THEME (JAMB / NIGERIAN CBT PALETTE)
+       ========================================================================== */
+    :root {
+      --jamb-green-dark: #004d25;
+      --jamb-green: #006b35;
+      --jamb-green-mid: #0a8748;
+      --jamb-green-light: #e6f4ec;
+      --jamb-green-border: #a3d9bc;
+      --jamb-gold: #d97706;
+      --jamb-gold-light: #fef3c7;
+      --jamb-red: #dc2626;
+      --jamb-red-dark: #b91c1c;
+      --jamb-red-light: #fee2e2;
+      --jamb-blue: #1d4ed8;
+      --jamb-blue-light: #dbeafe;
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --border-color: #cbd5e1;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.18);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ==========================================================================
+       1. TOP BRANDING BANNER (PERSISTENT ACROSS ALL SCREENS)
+       ========================================================================== */
+    .brand-header {
+      background: linear-gradient(135deg, var(--jamb-green-dark) 0%, var(--jamb-green) 60%, var(--jamb-green-mid) 100%);
+      color: #ffffff;
+      padding: 14px 20px;
+      border-bottom: 4px solid #f59e0b;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .brand-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand-identity {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-crest {
+      width: 48px;
+      height: 48px;
+      background: #ffffff;
+      color: var(--jamb-green-dark);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.15rem;
+      border: 2px solid #f59e0b;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .brand-title {
+      font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .brand-motto {
+      font-size: clamp(0.8rem, 1.8vw, 0.95rem);
+      color: #fde68a;
+      font-style: italic;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .brand-badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-header-dash {
+      background: #ffffff;
+      color: var(--jamb-green-dark);
+      border: 2px solid #f59e0b;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-header-dash.visible {
+      display: inline-flex;
+    }
+
+    .btn-header-dash:hover {
+      background: #fef3c7;
+    }
+
+    /* ==========================================================================
+       UTILITY & SCREEN MANAGEMENT (FIXES STACKED SCREENS & "Loading question...")
+       ========================================================================== */
+    .screen {
+      display: none;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      flex: 1;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .screen.active {
+      display: block;
+      animation: screenFadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes screenFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes questionSlideIn {
+      from {
+        opacity: 0;
+        transform: translateX(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .question-body.animating {
+      animation: questionSlideIn 0.22s ease-out;
+    }
+
+    /* Smooth Modal Pop-in */
+    .modal-backdrop {
+      backdrop-filter: blur(3px);
+      animation: modalBgFade 0.18s ease-out;
+    }
+
+    .modal-backdrop.open .modal-card {
+      animation: modalCardPop 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes modalBgFade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes modalCardPop {
+      from {
+        opacity: 0;
+        transform: scale(0.95) translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.93rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      user-select: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 0.82rem;
+    }
+
+    .btn-primary {
+      background-color: var(--jamb-green);
+      color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 107, 53, 0.28);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--jamb-green-dark);
+    }
+
+    .btn-gold {
+      background-color: #d97706;
+      color: #ffffff;
+      box-shadow: 0 2px 5px rgba(217, 119, 6, 0.28);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      background-color: #b45309;
+    }
+
+    .btn-secondary {
+      background-color: #e2e8f0;
+      color: #1e293b;
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background-color: #cbd5e1;
+    }
+
+    .btn-danger {
+      background-color: var(--jamb-red);
+      color: #ffffff;
+      box-shadow: 0 2px 5px rgba(220, 38, 38, 0.28);
+    }
+
+    .btn-danger:hover:not(:disabled) {
+      background-color: var(--jamb-red-dark);
+    }
+
+    .btn-outline-green {
+      background-color: #ffffff;
+      color: var(--jamb-green-dark);
+      border: 2px solid var(--jamb-green);
+    }
+
+    .btn-outline-green:hover:not(:disabled) {
+      background-color: var(--jamb-green-light);
+    }
+
+    /* ==========================================================================
+       2. CANDIDATE SETUP & EXAM MODE SELECTION SCREEN
+       ========================================================================== */
+    .setup-wrapper {
+      max-width: 920px;
+      margin: 8px auto;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .setup-banner {
+      background: var(--jamb-green-light);
+      border-bottom: 1px solid var(--jamb-green-border);
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .setup-banner h2 {
+      color: var(--jamb-green-dark);
+      font-size: 1.3rem;
+      font-weight: 800;
+    }
+
+    .setup-banner p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+
+    .data-status-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .source-badge.live {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #86efac;
+    }
+
+    .source-badge.fallback {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .source-badge.custom {
+      background: #dbeafe;
+      color: #1e40af;
+      border-color: #93c5fd;
+    }
+
+    .setup-body {
+      padding: 22px 24px;
+    }
+
+    .compulsory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .locked-subject-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--jamb-green-border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .locked-subject-info strong {
+      display: block;
+      color: var(--jamb-green-dark);
+      font-size: 0.95rem;
+    }
+
+    .locked-subject-info span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .lock-pill {
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--jamb-green-border);
+      white-space: nowrap;
+    }
+
+    .elective-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .elective-card {
+      position: relative;
+      border: 2px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+    }
+
+    .elective-card:hover {
+      border-color: var(--jamb-gold);
+      background: #fffbeb;
+    }
+
+    .elective-card.selected {
+      border-color: var(--jamb-gold);
+      background: var(--jamb-gold-light);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
+    }
+
+    .elective-card input[type="radio"] {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--jamb-gold);
+      cursor: pointer;
+    }
+
+    .elective-details strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--text-main);
+    }
+
+    .elective-details span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .json-admin-info strong {
+      color: var(--text-main);
+    }
+
+    .json-admin-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 7px;
+      color: var(--text-main);
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 0.98rem;
+      border: 2px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      outline: none;
+      background: #ffffff;
+      color: var(--text-main);
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus, .form-select:focus {
+      border-color: var(--jamb-green);
+      box-shadow: 0 0 0 3px rgba(0, 107, 53, 0.12);
+    }
+
+    .error-msg {
+      color: var(--jamb-red);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-top: 6px;
+      display: none;
+    }
+
+    /* Toast / Inline Message Banner (No alert()) */
+    .toast-banner {
+      display: none;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid transparent;
+    }
+
+    .toast-banner.show {
+      display: block;
+    }
+
+    .toast-banner.success {
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+      border-color: var(--jamb-green-border);
+    }
+
+    .toast-banner.error {
+      background: var(--jamb-red-light);
+      color: var(--jamb-red-dark);
+      border-color: #fca5a5;
+    }
+
+    /* Mode Selector Tabs */
+    .mode-switcher {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 640px) {
+      .mode-switcher {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .mode-card {
+      border: 2px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      cursor: pointer;
+      background: #ffffff;
+      transition: all 0.18s ease;
+      text-align: left;
+    }
+
+    .mode-card:hover {
+      border-color: var(--jamb-green-mid);
+      background: #f8fafc;
+    }
+
+    .mode-card.active-custom {
+      border-color: var(--jamb-green);
+      background: var(--jamb-green-light);
+      box-shadow: 0 0 0 3px rgba(0, 107, 53, 0.12);
+    }
+
+    .mode-card.active-quick {
+      border-color: var(--jamb-gold);
+      background: var(--jamb-gold-light);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
+    }
+
+    .mode-card-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .mode-card.active-custom .mode-card-badge {
+      background: var(--jamb-green);
+      color: #ffffff;
+    }
+
+    .mode-card.active-quick .mode-card-badge {
+      background: var(--jamb-gold);
+      color: #ffffff;
+    }
+
+    .mode-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .mode-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Subject & Topic Picker Panel */
+    .subject-section-title {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .subject-picker-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .subject-config-card {
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+
+    .subject-config-card.selected {
+      border-color: var(--jamb-green);
+    }
+
+    .subject-config-header {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #f8fafc;
+      cursor: pointer;
+    }
+
+    .subject-config-card.selected .subject-config-header {
+      background: var(--jamb-green-light);
+      border-bottom: 1px solid var(--jamb-green-border);
+    }
+
+    .subject-check-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .subject-check-label input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--jamb-green);
+      cursor: pointer;
+    }
+
+    .subject-q-count-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--jamb-green-dark);
+      background: #ffffff;
+      border: 1px solid var(--jamb-green-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .topics-drawer {
+      display: none;
+      padding: 14px 16px;
+      background: #ffffff;
+    }
+
+    .subject-config-card.selected .topics-drawer {
+      display: block;
+    }
+
+    .all-topics-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .topic-checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--text-main);
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      transition: all 0.12s ease;
+    }
+
+    .topic-checkbox-label:hover {
+      border-color: var(--jamb-green-mid);
+      background: var(--jamb-green-light);
+    }
+
+    .topic-checkbox-label input[type="checkbox"] {
+      width: 15px;
+      height: 15px;
+      accent-color: var(--jamb-green);
+      cursor: pointer;
+    }
+
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 8px;
+    }
+
+    .custom-controls-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .custom-controls-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .summary-preview-box {
+      background: #f0fdf4;
+      border: 1.5px solid var(--jamb-green-border);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      text-align: center;
+    }
+
+    .summary-preview-box.gold-theme {
+      background: #fffbeb;
+      border-color: #fcd34d;
+    }
+
+    .summary-stat span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .summary-stat strong {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--jamb-green-dark);
+    }
+
+    .summary-preview-box.gold-theme .summary-stat strong {
+      color: #b45309;
+    }
+
+    .exam-instructions-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.86rem;
+      color: #78350f;
+    }
+
+    .exam-instructions-box strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 0.9rem;
+    }
+
+    .exam-instructions-box ul {
+      padding-left: 18px;
+    }
+
+    /* ==========================================================================
+       3. AUTHENTIC JAMB CBT EXAM INTERFACE
+       ========================================================================== */
+    .cbt-topbar {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .candidate-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .candidate-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--jamb-green-light);
+      border: 1.5px solid var(--jamb-green);
+      color: var(--jamb-green-dark);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .candidate-info-block div:first-child {
+      font-weight: 800;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .candidate-info-block div:last-child {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-family: monospace;
+      font-weight: 700;
+    }
+
+    .cbt-tools-timer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .timer-box {
+      background: #0f172a;
+      color: #4ade80;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-family: "Courier New", Courier, monospace;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid #334155;
+    }
+
+    .timer-box.warning {
+      background: #7f1d1d;
+      color: #fecaca;
+      border-color: #ef4444;
+      animation: pulseWarn 1s infinite;
+    }
+
+    @keyframes pulseWarn {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.78; }
+    }
+
+    /* Subject Tabs Bar */
+    .subject-tabs-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 14px;
+    }
+
+    .subject-tab {
+      flex: 1;
+      min-width: 140px;
+      background: #e2e8f0;
+      color: #334155;
+      border: 1.5px solid #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .subject-tab:hover {
+      background: #cbd5e1;
+    }
+
+    .subject-tab.active {
+      background: var(--jamb-green);
+      color: #ffffff;
+      border-color: var(--jamb-green-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tab-progress-badge {
+      background: rgba(0, 0, 0, 0.15);
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .subject-tab.active .tab-progress-badge {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Main CBT Workspace Grid */
+    .cbt-workspace {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .cbt-workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .question-panel {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .question-header {
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border-color);
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .question-number-tag {
+      font-weight: 800;
+      color: var(--jamb-green-dark);
+      font-size: 1.02rem;
+    }
+
+    .question-topic-tag {
+      font-size: 0.78rem;
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      border: 1px solid var(--jamb-green-border);
+    }
+
+    .question-body {
+      padding: 22px 20px;
+    }
+
+    .passage-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--jamb-green);
+      padding: 12px 15px;
+      margin-bottom: 16px;
+      font-size: 0.93rem;
+      color: #334155;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .question-text {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 16px;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.14s ease;
+      background: #ffffff;
+    }
+
+    .option-item:hover {
+      background: #f8fafc;
+      border-color: var(--jamb-green-mid);
+    }
+
+    .option-item.selected {
+      background: var(--jamb-green-light);
+      border-color: var(--jamb-green);
+      box-shadow: 0 0 0 2px rgba(0, 107, 53, 0.14);
+    }
+
+    .option-item input[type="radio"] {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--jamb-green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .option-key {
+      font-weight: 800;
+      color: var(--jamb-green-dark);
+      min-width: 22px;
+    }
+
+    .option-label-text {
+      font-size: 0.98rem;
+      color: var(--text-main);
+    }
+
+    .question-footer {
+      background: #f8fafc;
+      border-top: 1px solid var(--border-color);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .shortcut-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding: 8px 20px;
+      background: #f1f5f9;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      box-shadow: 0 1px 0 #cbd5e1;
+      color: #334155;
+    }
+
+    /* Right Sidebar: Question Navigator Grid */
+    .navigator-panel {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navigator-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .navigator-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding: 2px;
+    }
+
+    .nav-num-btn {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+
+    .nav-num-btn:hover {
+      border-color: var(--jamb-green);
+    }
+
+    .nav-num-btn.answered {
+      background: var(--jamb-green);
+      color: #ffffff;
+      border-color: var(--jamb-green-dark);
+    }
+
+    .nav-num-btn.current {
+      outline: 3px solid #f59e0b;
+      outline-offset: 1px;
+      font-weight: 900;
+    }
+
+    .navigator-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend-swatch {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    /* ==========================================================================
+       ON-SCREEN SCIENTIFIC CALCULATOR (FLOATING)
+       ========================================================================== */
+    .calc-widget {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 295px;
+      background: #1e293b;
+      color: #ffffff;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      border: 2px solid #475569;
+      z-index: 60;
+      display: none;
+      overflow: hidden;
+    }
+
+    .calc-widget.open {
+      display: block;
+    }
+
+    .calc-header {
+      background: #0f172a;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border-bottom: 1px solid #334155;
+    }
+
+    .calc-close {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 1.2rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .calc-close:hover {
+      color: #ffffff;
+    }
+
+    .calc-display-wrap {
+      padding: 12px;
+      background: #0f172a;
+    }
+
+    .calc-history {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      text-align: right;
+      min-height: 16px;
+      font-family: monospace;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .calc-screen {
+      width: 100%;
+      background: #ecfdf5;
+      color: #064e3b;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-size: 1.35rem;
+      font-family: "Courier New", monospace;
+      font-weight: 800;
+      text-align: right;
+      margin-top: 4px;
+    }
+
+    .calc-keys {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding: 12px;
+    }
+
+    .calc-btn {
+      padding: 10px 4px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: #334155;
+      color: #f8fafc;
+      transition: background 0.12s;
+    }
+
+    .calc-btn:hover {
+      background: #475569;
+    }
+
+    .calc-btn.sci {
+      background: #0f172a;
+      color: #38bdf8;
+      font-size: 0.8rem;
+    }
+
+    .calc-btn.op {
+      background: #d97706;
+      color: #ffffff;
+    }
+
+    .calc-btn.eq {
+      background: var(--jamb-green);
+      color: #ffffff;
+    }
+
+    .calc-btn.clr {
+      background: var(--jamb-red);
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+       MODAL OVERLAY (SUBMIT CONFIRMATION)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 80;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 460px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--jamb-red);
+    }
+
+    .modal-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .modal-stats {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin: 14px 0 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .stat-pill {
+      text-align: center;
+      padding: 8px;
+      border-radius: 6px;
+    }
+
+    .stat-pill.ans {
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+    }
+
+    .stat-pill.unans {
+      background: var(--jamb-red-light);
+      color: var(--jamb-red-dark);
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 1.4rem;
+      font-weight: 900;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       5. RESULTS & DETAILED REVIEW SCREEN
+       ========================================================================== */
+    .result-summary-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .result-hero {
+      background: linear-gradient(135deg, var(--jamb-green-dark), var(--jamb-green));
+      color: #ffffff;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .result-candidate-details h2 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .result-candidate-details p {
+      color: #d1fae5;
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .jamb-aggregate-box {
+      background: #ffffff;
+      color: var(--jamb-green-dark);
+      padding: 14px 24px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      border: 3px solid #f59e0b;
+      box-shadow: var(--shadow-md);
+    }
+
+    .jamb-aggregate-box span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .jamb-aggregate-box strong {
+      font-size: 2rem;
+      font-weight: 900;
+      line-height: 1.1;
+    }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      border-bottom: 1px solid var(--border-color);
+      background: #f8fafc;
+    }
+
+    .metric-cell {
+      padding: 16px 20px;
+      border-right: 1px solid #e2e8f0;
+      text-align: center;
+    }
+
+    .metric-cell:last-child {
+      border-right: none;
+    }
+
+    .metric-cell span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .metric-cell strong {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .subject-breakdown-section {
+      padding: 20px 24px;
+    }
+
+    .subject-breakdown-section h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--text-main);
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .subject-score-card {
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      background: #ffffff;
+    }
+
+    .subject-score-card h4 {
+      font-size: 0.95rem;
+      color: var(--jamb-green-dark);
+      margin-bottom: 6px;
+    }
+
+    .score-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--jamb-green);
+      border-radius: 999px;
+    }
+
+    .result-actions-bar {
+      padding: 16px 24px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Detailed Review Corrections */
+    .review-container {
+      margin-top: 20px;
+    }
+
+    .review-subject-block {
+      margin-bottom: 30px;
+    }
+
+    .review-subject-heading {
+      background: var(--jamb-green-dark);
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-left: 5px solid #94a3b8;
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-card.correct {
+      border-left-color: var(--jamb-green);
+    }
+
+    .review-card.wrong {
+      border-left-color: var(--jamb-red);
+    }
+
+    .review-q-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .status-badge.correct {
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+    }
+
+    .status-badge.wrong {
+      background: var(--jamb-red-light);
+      color: var(--jamb-red-dark);
+    }
+
+    .status-badge.unanswered {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .review-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .rev-opt {
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+    }
+
+    .rev-opt.is-correct {
+      background: var(--jamb-green-light);
+      border-color: var(--jamb-green);
+      color: var(--jamb-green-dark);
+      font-weight: 700;
+    }
+
+    .rev-opt.is-user-wrong {
+      background: var(--jamb-red-light);
+      border-color: var(--jamb-red);
+      color: var(--jamb-red-dark);
+      font-weight: 700;
+    }
+
+    .explanation-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: #0c4a6e;
+      margin-top: 10px;
+    }
+
+    .explanation-box strong {
+      color: #0369a1;
+    }
+
+    /* ==========================================================================
+       LOCALSTORAGE PROGRESS & AREAS FOR IMPROVEMENT DASHBOARD
+       ========================================================================== */
+    .progress-dashboard-card {
+      margin-top: 22px;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: #f8fafc;
+      overflow: hidden;
+    }
+
+    .progress-dash-header {
+      padding: 14px 18px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .progress-dash-header h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--jamb-green-dark);
+    }
+
+    .progress-dash-body {
+      padding: 18px;
+    }
+
+    .progress-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .progress-kpi {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      text-align: center;
+    }
+
+    .progress-kpi span {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .progress-kpi strong {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--jamb-green-dark);
+    }
+
+    .weak-topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .weak-topic-pill {
+      background: #ffffff;
+      border: 1.5px solid #fca5a5;
+      border-left: 4px solid var(--jamb-red);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .weak-topic-pill.moderate {
+      border-color: #fcd34d;
+      border-left-color: var(--jamb-gold);
+    }
+
+    .weak-topic-pill.strong {
+      border-color: var(--jamb-green-border);
+      border-left-color: var(--jamb-green);
+    }
+
+    .weak-topic-meta strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .weak-topic-meta span {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .weak-accuracy-badge {
+      font-size: 0.8rem;
+      font-weight: 900;
+      padding: 4px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      background: var(--jamb-red-light);
+      color: var(--jamb-red-dark);
+    }
+
+    .weak-topic-pill.moderate .weak-accuracy-badge {
+      background: var(--jamb-gold-light);
+      color: #92400e;
+    }
+
+    .weak-topic-pill.strong .weak-accuracy-badge {
+      background: var(--jamb-green-light);
+      color: var(--jamb-green-dark);
+    }
+
+    .history-table-wrap {
+      overflow-x: auto;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+    }
+
+    .history-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    .history-table th,
+    .history-table td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .history-table th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: var(--text-main);
+      text-transform: uppercase;
+      font-size: 0.74rem;
+    }
+
+    @media (max-width: 600px) {
+      .brand-badge {
+        display: none;
+      }
+      .question-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .nav-btn-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      .calc-widget {
+        right: 10px;
+        left: 10px;
+        width: auto;
+        bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. PERSISTENT TOP BRANDING BANNER
+       ======================================================================== -->
+  <header class="brand-header">
+    <div class="brand-container">
+      <div class="brand-identity">
+        <div class="brand-crest" aria-hidden="true">SST</div>
+        <div>
+          <h1 class="brand-title">THE SCIENCE SQUARE TUTORIALS</h1>
+          <p class="brand-motto">"Fostering learning, fueling ambitions."</p>
+        </div>
+      </div>
+      <div class="brand-actions">
+        <button type="button" id="header-dashboard-btn" class="btn-header-dash" title="Return to Dashboard">
+          &larr; Dashboard
+        </button>
+        <div class="brand-badge">UTME JAMB CBT MOCK PORTAL</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. CANDIDATE SETUP & EXAM MODE SELECTION SCREEN
+       ======================================================================== -->
+  <main id="setup-screen" class="screen active">
+    <div class="setup-wrapper">
+      <div class="setup-banner">
+        <div>
+          <h2>Candidate Registration &amp; CBT Mode Setup</h2>
+          <p>Choose your exam mode, subjects, and topics to launch your UTME Computer-Based Test.</p>
+        </div>
+        <div class="data-status-bar">
+          <span id="bank-stats-text" class="source-badge live">Loading Question Bank...</span>
+        </div>
+      </div>
+
+      <div class="setup-body">
+        <!-- Toast Banner for Validation Notices -->
+        <div id="setup-toast" class="toast-banner" role="status" aria-live="polite"></div>
+
+        <!-- Candidate Name -->
+        <div class="form-group">
+          <label for="candidate-name-input" class="form-label">
+            Candidate Full Name <span style="color:var(--jamb-red)">*</span>
+          </label>
+          <input
+            type="text"
+            id="candidate-name-input"
+            class="form-input"
+            placeholder="e.g., Adebayo Chinedu Ibrahim"
+            autocomplete="name"
+          />
+          <div id="name-error" class="error-msg">Please enter your full name before starting the examination.</div>
+        </div>
+
+        <!-- Mode Selector -->
+        <div class="subject-section-title">Select Examination Mode</div>
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="mode-custom-btn" class="mode-card active-custom" role="tab" aria-selected="true">
+            <span class="mode-card-badge">Mode 1 &bull; Custom</span>
+            <h3>Subject &amp; Topic Practice</h3>
+            <p>Pick any subjects, check specific topics (or All Topics), choose question count, and practice with authentic JAMB timing.</p>
+          </button>
+
+          <button type="button" id="mode-quick-btn" class="mode-card" role="tab" aria-selected="false">
+            <span class="mode-card-badge">Mode 2 &bull; Fixed CBT</span>
+            <h3>35-Minute Quick Random CBT</h3>
+            <p>Fixed <strong>50 random questions</strong>: <strong>English, Physics &amp; Chemistry</strong> (fixed) plus your choice of <strong>Mathematics or Biology</strong>. Strictly <strong>35:00</strong>.</p>
+          </button>
+        </div>
+
+        <!-- MODE 1: CUSTOM PRACTICE PANEL -->
+        <div id="custom-mode-panel">
+          <div class="subject-section-title">
+            <span>Choose Subjects &amp; Topics</span>
+            <button type="button" id="select-all-subjects-btn" class="btn btn-secondary btn-sm">Toggle All Subjects</button>
+          </div>
+
+          <div id="subject-picker-list" class="subject-picker-list">
+            <!-- Dynamically populated from questions.json -->
+          </div>
+
+          <div class="custom-controls-row">
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="questions-per-subject-select" class="form-label">Number of Questions (Per Subject)</label>
+              <select id="questions-per-subject-select" class="form-select">
+                <option value="10">10 Questions per subject</option>
+                <option value="20">20 Questions per subject</option>
+                <option value="30">30 Questions per subject</option>
+                <option value="40">40 Questions per subject</option>
+                <option value="all" selected>All Available in Selected Topics</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">JAMB Timing Rule</label>
+              <div style="padding:11px 14px; background:#f8fafc; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:0.9rem; color:var(--text-muted); font-weight:600;">
+                40 sec / question (min. 5 mins)
+              </div>
+            </div>
+          </div>
+
+          <div id="custom-summary-box" class="summary-preview-box">
+            <div class="summary-stat">
+              <span>Selected Subjects</span>
+              <strong id="preview-subject-count">0</strong>
+            </div>
+            <div class="summary-stat">
+              <span>Total Questions</span>
+              <strong id="preview-question-count">0</strong>
+            </div>
+            <div class="summary-stat">
+              <span>JAMB Time Allotted</span>
+              <strong id="preview-time-allotted">05:00</strong>
+            </div>
+          </div>
+          <div id="custom-error" class="error-msg" style="margin-bottom:14px;">
+            Please select at least one subject and one topic with available questions.
+          </div>
+        </div>
+
+        <!-- MODE 2: QUICK RANDOM 50 / 35 MINS PANEL -->
+        <div id="quick-mode-panel" style="display:none;">
+          <div class="subject-section-title">Compulsory Fixed Subjects (3 Pre-Selected)</div>
+          <div class="compulsory-grid">
+            <div class="locked-subject-card">
+              <div class="locked-subject-info">
+                <strong>Use of English</strong>
+                <span>Included in 50 random Qs</span>
+              </div>
+              <span class="lock-pill">FIXED</span>
+            </div>
+            <div class="locked-subject-card">
+              <div class="locked-subject-info">
+                <strong>Physics</strong>
+                <span>Included in 50 random Qs</span>
+              </div>
+              <span class="lock-pill">FIXED</span>
+            </div>
+            <div class="locked-subject-card">
+              <div class="locked-subject-info">
+                <strong>Chemistry</strong>
+                <span>Included in 50 random Qs</span>
+              </div>
+              <span class="lock-pill">FIXED</span>
+            </div>
+          </div>
+
+          <div class="subject-section-title">Choose 4th Subject (Mathematics or Biology) <span style="color:var(--jamb-red)">*</span></div>
+          <div class="elective-grid" role="radiogroup" aria-label="Choose 4th subject for 35-minute quiz">
+            <label class="elective-card selected" id="quick-card-math">
+              <input type="radio" name="quick-fourth-subject" value="Mathematics" checked />
+              <div class="elective-details">
+                <strong>Mathematics</strong>
+                <span>Eng + Phy + Chm + Mathematics</span>
+              </div>
+            </label>
+            <label class="elective-card" id="quick-card-bio">
+              <input type="radio" name="quick-fourth-subject" value="Biology" />
+              <div class="elective-details">
+                <strong>Biology</strong>
+                <span>Eng + Phy + Chm + Biology</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="summary-preview-box gold-theme">
+            <div class="summary-stat">
+              <span>Subjects Included</span>
+              <strong id="quick-subject-count">4 Subjects</strong>
+            </div>
+            <div class="summary-stat">
+              <span>Fixed Questions</span>
+              <strong id="quick-question-count">50</strong>
+            </div>
+            <div class="summary-stat">
+              <span>Strict CBT Timer</span>
+              <strong>35:00 Mins</strong>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:16px;">
+            This mode pulls <strong>50 random questions</strong> evenly across <strong>Use of English, Physics, Chemistry</strong>, and your chosen 4th subject (<strong id="quick-chosen-label">Mathematics</strong>), locked strictly to <strong>35 minutes</strong>.
+          </p>
+        </div>
+
+        <!-- Guidelines -->
+        <div class="exam-instructions-box">
+          <strong>UTME Examination Guidelines:</strong>
+          <ul>
+            <li>The exam submits automatically when the countdown timer reaches <strong>00:00</strong>.</li>
+            <li>Use the on-screen <strong>JAMB Scientific Calculator</strong> for Physics, Chemistry, and Mathematics calculations.</li>
+            <li>Keyboard Shortcuts: Press <strong>A, B, C, D</strong> to select an answer, <strong>N</strong> for Next, <strong>P</strong> for Previous, and <strong>S</strong> to Submit.</li>
+          </ul>
+        </div>
+
+        <button type="button" id="start-exam-btn" class="btn btn-primary" style="width:100%; padding:14px; font-size:1.05rem;">
+          Start UTME Mock Exam &rarr;
+        </button>
+
+        <!-- Persistent localStorage Progress & Areas for Improvement Tracker -->
+        <section id="progress-dashboard" class="progress-dashboard-card" aria-label="Student Progress and Areas for Improvement">
+          <div class="progress-dash-header">
+            <h3>Progress &amp; Areas for Improvement (Saved Locally)</h3>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" id="practice-weak-btn" class="btn btn-outline-green btn-sm" disabled>
+                Practice Weak Topics
+              </button>
+              <button type="button" id="clear-history-btn" class="btn btn-secondary btn-sm">
+                Clear History
+              </button>
+            </div>
+          </div>
+          <div class="progress-dash-body">
+            <div class="progress-kpi-row">
+              <div class="progress-kpi">
+                <span>Exams Completed</span>
+                <strong id="kpi-attempts">0</strong>
+              </div>
+              <div class="progress-kpi">
+                <span>Average Accuracy</span>
+                <strong id="kpi-avg-acc">0%</strong>
+              </div>
+              <div class="progress-kpi">
+                <span>Best Score</span>
+                <strong id="kpi-best-score">0%</strong>
+              </div>
+              <div class="progress-kpi">
+                <span>Weak Topics (&lt;60%)</span>
+                <strong id="kpi-weak-count" style="color:var(--jamb-red);">0</strong>
+              </div>
+            </div>
+
+            <div class="subject-section-title" style="margin-bottom:8px;">
+              <span>Topic Mastery Breakdown (Focus Areas First)</span>
+            </div>
+            <div id="weak-topics-grid" class="weak-topics-grid">
+              <p style="font-size:0.86rem; color:var(--text-muted);">
+                Complete an exam or practice session to track your topic-by-topic accuracy here.
+              </p>
+            </div>
+
+            <div class="subject-section-title" style="margin-bottom:8px;">
+              <span>Recent Exam Attempts</span>
+            </div>
+            <div class="history-table-wrap">
+              <table class="history-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Candidate</th>
+                    <th>Mode</th>
+                    <th>Raw Score</th>
+                    <th>Accuracy</th>
+                  </tr>
+                </thead>
+                <tbody id="history-tbody">
+                  <tr>
+                    <td colspan="5" style="text-align:center; color:var(--text-muted);">No saved attempts yet.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       3. AUTHENTIC JAMB CBT EXAM INTERFACE
+       ======================================================================== -->
+  <section id="exam-screen" class="screen" aria-label="JAMB CBT Examination Workspace">
+    <!-- Top Candidate & Timer Strip -->
+    <div class="cbt-topbar">
+      <div class="candidate-meta">
+        <div class="candidate-avatar" id="candidate-initials">ST</div>
+        <div class="candidate-info-block">
+          <div id="display-candidate-name">CANDIDATE NAME</div>
+          <div id="display-subject-combo">UTME SCIENCE MOCK CANDIDATE</div>
+        </div>
+      </div>
+
+      <div class="cbt-tools-timer">
+        <button type="button" id="exam-dashboard-btn" class="btn btn-secondary btn-sm" title="Back to Dashboard">
+          &larr; Back to Dashboard
+        </button>
+        <button type="button" id="toggle-calc-btn" class="btn btn-outline-green btn-sm" title="Toggle Scientific Calculator">
+          &#128425; Calculator
+        </button>
+        <div id="timer-box" class="timer-box" role="timer" aria-live="polite">
+          <span>TIME LEFT:</span>
+          <span id="timer-display">35:00</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subject Switcher Tabs -->
+    <div class="subject-tabs-bar" id="subject-tabs-bar" role="tablist"></div>
+
+    <!-- Main Split Workspace -->
+    <div class="cbt-workspace">
+      <!-- Left: Active Question Card -->
+      <div class="question-panel">
+        <div class="question-header">
+          <span class="question-number-tag" id="q-number-label">Question 1 of 20</span>
+          <span class="question-topic-tag" id="q-topic-label">Topic</span>
+        </div>
+
+        <div class="question-body">
+          <div id="q-passage-box" class="passage-box" style="display:none;"></div>
+          <div id="q-text" class="question-text">Loading question...</div>
+          <div id="q-options" class="options-list" role="radiogroup"></div>
+        </div>
+
+        <div class="question-footer">
+          <div class="nav-btn-group">
+            <button type="button" id="prev-btn" class="btn btn-secondary">&larr; Previous (P)</button>
+            <button type="button" id="next-btn" class="btn btn-primary">Next (N) &rarr;</button>
+          </div>
+
+          <button type="button" id="submit-exam-btn" class="btn btn-danger">
+            Submit Exam (S)
+          </button>
+        </div>
+
+        <div class="shortcut-hint">
+          <strong>JAMB Keys:</strong>
+          <span class="kbd">A</span> <span class="kbd">B</span> <span class="kbd">C</span> <span class="kbd">D</span> Select Answer &bull;
+          <span class="kbd">N</span> Next &bull;
+          <span class="kbd">P</span> Previous &bull;
+          <span class="kbd">S</span> Submit
+        </div>
+      </div>
+
+      <!-- Right: Question Navigator Grid -->
+      <aside class="navigator-panel" aria-label="Question Navigator">
+        <div class="navigator-title">
+          <span id="nav-subject-title">Subject</span>
+          <span id="nav-answered-count" style="color:var(--jamb-green); font-size:0.82rem;">0/0 Answered</span>
+        </div>
+
+        <div id="navigator-grid" class="navigator-grid"></div>
+
+        <div class="navigator-legend">
+          <div class="legend-row">
+            <span class="legend-swatch" style="background:var(--jamb-green);"></span>
+            <span>Answered Question</span>
+          </div>
+          <div class="legend-row">
+            <span class="legend-swatch" style="background:#f8fafc; border:1.5px solid #cbd5e1;"></span>
+            <span>Unanswered Question</span>
+          </div>
+          <div class="legend-row">
+            <span class="legend-swatch" style="background:#f8fafc; border:2px solid #f59e0b;"></span>
+            <span>Current Question</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       ON-SCREEN SCIENTIFIC CALCULATOR WIDGET
+       ======================================================================== -->
+  <div id="calc-widget" class="calc-widget" role="dialog" aria-label="JAMB Scientific Calculator">
+    <div class="calc-header">
+      <span>JAMB CBT Scientific Calculator</span>
+      <button type="button" id="close-calc-btn" class="calc-close" aria-label="Close calculator">&times;</button>
+    </div>
+    <div class="calc-display-wrap">
+      <div id="calc-history" class="calc-history"></div>
+      <input type="text" id="calc-screen" class="calc-screen" value="0" readonly />
+    </div>
+    <div class="calc-keys">
+      <button type="button" class="calc-btn sci" data-fn="sin">sin</button>
+      <button type="button" class="calc-btn sci" data-fn="cos">cos</button>
+      <button type="button" class="calc-btn sci" data-fn="tan">tan</button>
+      <button type="button" class="calc-btn clr" data-action="clear">AC</button>
+
+      <button type="button" class="calc-btn sci" data-fn="sqrt">&radic;x</button>
+      <button type="button" class="calc-btn sci" data-fn="sq">x&sup2;</button>
+      <button type="button" class="calc-btn sci" data-fn="log">log</button>
+      <button type="button" class="calc-btn sci" data-action="back">DEL</button>
+
+      <button type="button" class="calc-btn" data-val="7">7</button>
+      <button type="button" class="calc-btn" data-val="8">8</button>
+      <button type="button" class="calc-btn" data-val="9">9</button>
+      <button type="button" class="calc-btn op" data-val="/">&divide;</button>
+
+      <button type="button" class="calc-btn" data-val="4">4</button>
+      <button type="button" class="calc-btn" data-val="5">5</button>
+      <button type="button" class="calc-btn" data-val="6">6</button>
+      <button type="button" class="calc-btn op" data-val="*">&times;</button>
+
+      <button type="button" class="calc-btn" data-val="1">1</button>
+      <button type="button" class="calc-btn" data-val="2">2</button>
+      <button type="button" class="calc-btn" data-val="3">3</button>
+      <button type="button" class="calc-btn op" data-val="-">&minus;</button>
+
+      <button type="button" class="calc-btn" data-val="0">0</button>
+      <button type="button" class="calc-btn" data-val=".">.</button>
+      <button type="button" class="calc-btn eq" data-action="equals">=</button>
+      <button type="button" class="calc-btn op" data-val="+">+</button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SUBMIT CONFIRMATION MODAL
+       ======================================================================== -->
+  <div id="submit-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Confirm Examination Submission</h3>
+      <p style="font-size:0.92rem; color:var(--text-muted);">
+        Are you sure you want to submit your UTME Mock Exam? You cannot change your answers after submission.
+      </p>
+
+      <div class="modal-stats">
+        <div class="stat-pill ans">
+          <strong id="modal-answered-count">0</strong>
+          <span>Attempted</span>
+        </div>
+        <div class="stat-pill unans">
+          <strong id="modal-unanswered-count">0</strong>
+          <span>Unanswered</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="cancel-submit-btn" class="btn btn-secondary">Return to Exam</button>
+        <button type="button" id="confirm-submit-btn" class="btn btn-danger">Yes, Submit Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       LEAVE EXAM CONFIRMATION MODAL (BACK TO DASHBOARD)
+       ======================================================================== -->
+  <div id="leave-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="leave-modal-title">
+    <div class="modal-card" style="border-top-color: var(--jamb-gold);">
+      <h3 id="leave-modal-title">Return to Dashboard?</h3>
+      <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:20px;">
+        Are you sure you want to leave this ongoing examination? Your current progress will be cleared and the timer will stop.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="cancel-leave-btn" class="btn btn-secondary">Continue Exam</button>
+        <button type="button" id="confirm-leave-btn" class="btn btn-gold">Yes, Go to Dashboard</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CLEAR HISTORY CONFIRMATION MODAL
+       ======================================================================== -->
+  <div id="clear-history-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="clear-history-title">
+    <div class="modal-card" style="border-top-color: var(--jamb-red);">
+      <h3 id="clear-history-title">Clear Saved Progress?</h3>
+      <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:20px;">
+        This will permanently remove all saved exam attempts and topic accuracy records from this browser's local storage.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="cancel-clear-history-btn" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="confirm-clear-history-btn" class="btn btn-danger">Yes, Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       5. RESULTS & DETAILED REVIEW SCREEN
+       ======================================================================== -->
+  <section id="result-screen" class="screen" aria-label="Examination Results and Corrections">
+    <div class="result-summary-card">
+      <div class="result-hero">
+        <div class="result-candidate-details">
+          <h2 id="res-candidate-name">CANDIDATE NAME</h2>
+          <p id="res-reg-combo">Subjects: ...</p>
+        </div>
+
+        <div class="jamb-aggregate-box">
+          <span id="res-scaled-label">UTME Scaled Score</span>
+          <strong id="res-jamb-score">0 / 400</strong>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-cell">
+          <span>Raw Score</span>
+          <strong id="res-raw-score">0 / 0</strong>
+        </div>
+        <div class="metric-cell">
+          <span>Percentage</span>
+          <strong id="res-percentage">0%</strong>
+        </div>
+        <div class="metric-cell">
+          <span>Time Used</span>
+          <strong id="res-time-used">00m 00s</strong>
+        </div>
+        <div class="metric-cell">
+          <span>Performance Remark</span>
+          <strong id="res-remark" style="color:var(--jamb-green);">Excellent</strong>
+        </div>
+      </div>
+
+      <div class="subject-breakdown-section">
+        <h3>Subject-by-Subject Breakdown (Scaled to 100 per Subject)</h3>
+        <div id="breakdown-grid" class="breakdown-grid"></div>
+      </div>
+
+      <div class="result-actions-bar">
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" id="toggle-review-btn" class="btn btn-primary">
+            Hide Detailed Corrections
+          </button>
+          <button type="button" id="result-dashboard-btn" class="btn btn-secondary">
+            &larr; Back to Dashboard
+          </button>
+        </div>
+        <button type="button" id="retake-exam-btn" class="btn btn-outline-green">
+          Take Another Mock Exam
+        </button>
+      </div>
+    </div>
+
+    <!-- All Active Session Questions Organized by Subject with Explanations -->
+    <div id="review-container" class="review-container"></div>
+  </section>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT APPLICATION LOGIC & FALLBACK JSON QUESTION BANK
+       ======================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /* ======================================================================
+         FALLBACK EMBEDDED JSON (USED IF ./questions.json IS NOT FOUND)
+         To add/edit questions offline, update this object directly or place
+         a questions.json file in the same folder as this HTML file.
+         Supports LaTeX math using $...$ (inline) and $$...$$ (display).
+         ====================================================================== */
+      const DEFAULT_QUESTION_BANK = {
+        passages: {
+          urbanization:
+            "The rapid urbanization of African cities over the last three decades has been nothing short of phenomenal. While cities have traditionally served as engines of economic growth, hubs of innovation, and centers of cultural exchange, the sheer pace at which rural populations are migrating to urban centers has outstripped the capacity of municipal authorities to provide basic infrastructure. Consequently, sprawling informal settlements, often characterized by inadequate sanitation, precarious housing, and limited access to potable water, have become ubiquitous features on the fringes of major metropolises.<br><br>" +
+            "Proponents of urban expansion argue that the concentration of human capital fosters productivity and offers economies of scale that rural areas simply cannot match. Yet, critics point out that without deliberate, forward-looking urban planning, cities risk becoming incubators of social inequality and environmental degradation. Traffic gridlock, perennial flooding caused by blocked drainages, and escalating crime rates are daily reminders of the strains placed on overstretched urban systems. Ultimately, the future prosperity of these cities hinges not on halting migration—an endeavor as futile as trying to hold back the tide—but on proactive governance, sustainable investment in public transit, and inclusive housing policies."
+        },
+        subjects: {
+          "Use of English": [
+            { topic: "Comprehension (Passage)", passageKey: "urbanization", question: "According to the passage, what is the primary cause of the proliferation of informal settlements in African cities?", options: ["The deliberate neglect of rural infrastructure by governments", "The inability of city authorities to match the rapid rate of rural-urban migration with infrastructure", "The preference of rural migrants for life on the fringes of metropolises", "The decline of cities as centers of economic growth and innovation"], answer: 1, explanation: "The passage states that the sheer pace of rural-to-urban migration has outstripped the capacity of municipal authorities to provide basic infrastructure, resulting in informal settlements." },
+            { topic: "Comprehension (Passage)", passageKey: "urbanization", question: "What is the writer's attitude toward attempts to stop rural-urban migration?", options: ["Enthusiastic", "Indifferent", "Skeptical", "Condemnatory"], answer: 2, explanation: "The writer describes halting migration as 'an endeavor as futile as trying to hold back the tide,' showing skepticism about its feasibility." },
+            { topic: "Comprehension (Passage)", passageKey: "urbanization", question: "Which of the following best describes the argument of critics regarding unplanned urban expansion?", options: ["It completely destroys the economic benefits of human capital concentration", "It leads to social disparity and harm to the environment", "It prevents municipal authorities from collecting adequate taxes", "It encourages rural dwellers to return to agricultural production"], answer: 1, explanation: "Critics warn that without deliberate urban planning, cities risk becoming 'incubators of social inequality and environmental degradation.'" },
+            { topic: "Comprehension (Passage)", passageKey: "urbanization", question: "The word 'ubiquitous' as used in the first paragraph means:", options: ["Rare and isolated", "Dangerous and illegal", "Found everywhere", "Rapidly disappearing"], answer: 2, explanation: "'Ubiquitous' means present, appearing, or found everywhere." },
+            { topic: "Comprehension (Passage)", passageKey: "urbanization", question: "'....as futile as trying to hold back the tide...' What figure of speech is used in the expression above?", options: ["Metaphor", "Personification", "Hyperbole", "Simile"], answer: 3, explanation: "The explicit comparison between halting migration and holding back the tide using 'as ... as' is a simile." },
+            { topic: "Sentence Interpretation", question: "Had the management heeded the workers' early warnings, the industrial action would have been averted.", options: ["The management heeded the warnings and prevented the strike.", "The strike occurred because the management ignored the workers' warnings.", "The workers went on strike despite the management's prompt intervention.", "The management is currently considering the workers' warnings to stop the strike."], answer: 1, explanation: "This third-conditional sentence expresses an unfulfilled past condition: management did not heed the warnings, so the strike happened." },
+            { topic: "Sentence Interpretation", question: "By the time the firefighters arrived, the raging inferno had reduced the entire warehouse to ashes.", options: ["The firefighters arrived just in time to save part of the warehouse.", "The warehouse was completely burnt down before the firefighters got there.", "The firefighters watched helplessly as the warehouse caught fire.", "The fire started immediately after the firefighters arrived."], answer: 1, explanation: "The past perfect ('had reduced') shows the destruction was already complete before the firefighters' arrival." },
+            { topic: "Sentence Interpretation", question: "Hardly had the principal stepped out of the assembly hall when the students burst into wild jubilation.", options: ["The students started jubilating long before the principal left the hall.", "The principal left the hall because the students were jubilating loudly.", "The students began jubilating immediately the principal left the hall.", "The principal struggled to leave the hall due to the students' jubilation."], answer: 2, explanation: "'Hardly ... when' indicates that one action happened immediately after another." },
+            { topic: "Sentence Interpretation", question: "Tunde is too street-smart to fall for such a transparent scam.", options: ["Tunde fell for the scam because he was overly confident.", "Tunde was clever enough not to be deceived by the obvious fraud.", "The scam was too complex even for a clever person like Tunde.", "Tunde only avoids scams when they are very obvious."], answer: 1, explanation: "'Too [adjective] to [verb]' means he possessed so much street-smartness that he could not be deceived by the obvious scam." },
+            { topic: "Sentence Interpretation", question: "For all his vaunted wealth, the chief could not afford the medical bill for his surgery.", options: ["Because he was very wealthy, the chief easily paid his medical bill.", "Despite boasting about his riches, the chief lacked the money for his surgery.", "The chief refused to pay his medical bill in order to protect his wealth.", "The chief spent all his wealth on a single medical surgery."], answer: 1, explanation: "'For all' means 'in spite of / despite,' and 'vaunted' means boasted about." },
+            { topic: "Lexis & Structure", question: "Neither the lecturer nor the students ______ aware of the sudden change in the examination timetable.", options: ["was", "were", "is", "has been"], answer: 1, explanation: "With 'neither ... nor', the verb agrees with the nearer subject ('students', plural), requiring 'were'." },
+            { topic: "Lexis & Structure", question: "The suspect was arraigned ______ a magistrate court for alleged embezzlement of public funds.", options: ["in", "at", "before", "on"], answer: 2, explanation: "In standard legal English usage, an accused person is 'arraigned before' a court or magistrate." },
+            { topic: "Lexis & Structure", question: "It is high time the government ______ decisive measures to curb inflation in the country.", options: ["takes", "took", "will take", "has taken"], answer: 1, explanation: "Expressions like 'It is high time' take the past subjunctive verb form ('took') to express urgency in the present." },
+            { topic: "Lexis & Structure", question: "Despite the heavy downpour, the plane ______ safely at the Murtala Muhammed International Airport.", options: ["touched down", "touched off", "touched up", "touched in"], answer: 0, explanation: "The phrasal verb 'touch down' means to land (used for aircraft)." },
+            { topic: "Lexis & Structure", question: "The committee recommended that the erring official ______ suspended indefinitely pending further investigation.", options: ["is", "was", "be", "were"], answer: 2, explanation: "After verbs of recommendation/demand ('recommended that'), the bare subjunctive ('be') is grammatically required." },
+            { topic: "Synonyms", question: "Choose the option nearest in meaning to the word in quotes: The board decided to 'ratify' the agreement reached by the delegates.", options: ["annul", "approve", "postpone", "review"], answer: 1, explanation: "To 'ratify' means to formally confirm, sign, or approve an agreement." },
+            { topic: "Synonyms", question: "Choose the option nearest in meaning to the word in quotes: His 'loquacious' nature made him the life of every social gathering.", options: ["reserved", "talkative", "arrogant", "secretive"], answer: 1, explanation: "'Loquacious' means very talkative or chatty." },
+            { topic: "Synonyms", question: "Choose the option nearest in meaning to the word in quotes: The detective noticed a 'clandestine' meeting taking place behind the warehouse.", options: ["public", "secret", "noisy", "brief"], answer: 1, explanation: "'Clandestine' means kept secret or done surreptitiously." },
+            { topic: "Antonyms", question: "Choose the option opposite in meaning to the word in quotes: While the CEO was 'pragmatic' in his approach, his deputy was overly ______.", options: ["realistic", "idealistic", "cautious", "efficient"], answer: 1, explanation: "'Pragmatic' means practical and realistic; its opposite is 'idealistic'." },
+            { topic: "Antonyms", question: "Choose the option opposite in meaning to the word in quotes: The judge praised the witness for his 'veracity' during cross-examination.", options: ["honesty", "falsehood", "bravery", "clarity"], answer: 1, explanation: "'Veracity' means truthfulness or accuracy; its direct antonym is 'falsehood'." },
+            { topic: "Oral English (Vowels)", question: "Choose the word that has the same vowel sound as the underlined letters in: p'ear'l", options: ["heart", "bird", "bear", "beard"], answer: 1, explanation: "Both 'pearl' /pɜːl/ and 'bird' /bɜːd/ contain the central long vowel /ɜː/." },
+            { topic: "Oral English (Consonants)", question: "Choose the word that has the same consonant sound as the underlined letters in: 'ch'ampagne", options: ["church", "machine", "chemist", "character"], answer: 1, explanation: "In 'champagne' and 'machine', the 'ch' is pronounced as /ʃ/." },
+            { topic: "Oral English (Primary Stress)", question: "Choose the option that carries the correct primary stress (in CAPITAL letters) for: 'dramatic'", options: ["DRA-ma-tic", "dra-MA-tic", "dra-ma-TIC", "DRA-ma-tic"], answer: 1, explanation: "Words ending in '-ic' carry primary stress on the penultimate syllable: dra-MA-tic." },
+            { topic: "Oral English (Emphatic Stress)", question: "Choose the question to which the given sentence is the appropriate answer (stressed word in CAPITALS): The registrar signed the admission letter YESTERDAY.", options: ["Did the dean sign the admission letter yesterday?", "Did the registrar tear the admission letter yesterday?", "Did the registrar sign the admission letter today?", "Did the registrar sign the query letter yesterday?"], answer: 2, explanation: "Emphatic stress on 'YESTERDAY' contrasts the time ('today' vs. 'yesterday')." }
+          ],
+          Physics: [
+            { topic: "Quantities & Vectors", question: "Which of the following is a set of vectors?", options: ["Force, mass and moment", "Acceleration, velocity and moment", "Mass, weight and density", "Mass, volume and density"], answer: 1, explanation: "Acceleration, velocity, and moment (torque) all possess both magnitude and direction." },
+            { topic: "Dimensions", question: "What are the dimensions of power?", options: ["$\\text{ML}^2\\text{T}^{-3}$", "$\\text{MLT}^{-2}$", "$\\text{ML}^2\\text{T}^{-2}$", "$\\text{MLT}^{-3}$"], answer: 0, explanation: "Power $= \\frac{\\text{Work}}{\\text{Time}} = \\frac{\\text{MLT}^{-2} \\times \\text{L}}{\\text{T}} = \\text{ML}^2\\text{T}^{-3}$." },
+            { topic: "Units & Power", question: "Which of the following quantities has the same unit as the watt?", options: ["Force $\\times$ time", "Force $\\times$ distance", "Force $\\times$ acceleration", "Force $\\times$ velocity"], answer: 3, explanation: "Power $= \\frac{\\text{Work}}{\\text{Time}} = \\frac{\\text{Force} \\times \\text{Displacement}}{\\text{Time}} = \\text{Force} \\times \\text{Velocity}$ (watts)." },
+            { topic: "Dimensions", question: "The dimension of pressure is:", options: ["$\\text{ML}^{-1}\\text{T}^{-2}$", "$\\text{MLT}^{-2}$", "$\\text{ML}^2\\text{T}^{-3}$", "$\\text{ML}^{-2}\\text{T}^{-2}$"], answer: 0, explanation: "Pressure $= \\frac{\\text{Force}}{\\text{Area}} = \\frac{\\text{MLT}^{-2}}{\\text{L}^2} = \\text{ML}^{-1}\\text{T}^{-2}$." },
+            { topic: "Linear Motion", question: "A body starts from rest and accelerates uniformly at $5\\text{ m/s}^2$ until it attains a velocity of $25\\text{ m/s}$. Calculate the time taken.", options: ["$2.5\\text{ s}$", "$5.0\\text{ s}$", "$10.0\\text{ s}$", "$125.0\\text{ s}$"], answer: 1, explanation: "Using $v = u + at$: $25 = 0 + 5t \\Rightarrow t = \\frac{25}{5} = 5.0\\text{ s}$." },
+            { topic: "Linear Motion", question: "A car accelerates uniformly from rest at $4\\text{ m/s}^2$. How far will it travel in the fifth complete second?", options: ["$100\\text{ m}$", "$50\\text{ m}$", "$32\\text{ m}$", "$18\\text{ m}$"], answer: 3, explanation: "$s_n = u + \\frac{1}{2}a(2n - 1) = 0 + \\frac{1}{2}(4)(2 \\times 5 - 1) = 18\\text{ m}$." },
+            { topic: "Motion Under Gravity", question: "A ball is thrown vertically upwards with an initial velocity of $50\\text{ m/s}$. What is the total time spent in the air? ($g = 10\\text{ m/s}^2$)", options: ["$2.5\\text{ s}$", "$5.0\\text{ s}$", "$10.0\\text{ s}$", "$15.0\\text{ s}$"], answer: 2, explanation: "Total time of flight $T = \\frac{2u}{g} = \\frac{2 \\times 50}{10} = 10.0\\text{ s}$." },
+            { topic: "Motion Under Gravity", question: "A stone is dropped from the top of a tower of height $45\\text{ m}$. Calculate its velocity just before hitting the ground. ($g = 10\\text{ m/s}^2$)", options: ["$15\\text{ m/s}$", "$30\\text{ m/s}$", "$45\\text{ m/s}$", "$90\\text{ m/s}$"], answer: 1, explanation: "$v^2 = u^2 + 2gh = 0 + 2(10)(45) = 900 \\Rightarrow v = \\sqrt{900} = 30\\text{ m/s}$." },
+            { topic: "Linear Motion & Calculus", question: "A body moves along a straight line such that $s = 3t^2 + 4t + 5$ (metres). Find its instantaneous velocity at $t = 2\\text{ s}$.", options: ["$12\\text{ m/s}$", "$16\\text{ m/s}$", "$25\\text{ m/s}$", "$30\\text{ m/s}$"], answer: 1, explanation: "$v = \\frac{ds}{dt} = 6t + 4$. At $t = 2\\text{ s}$, $v = 6(2) + 4 = 16\\text{ m/s}$." },
+            { topic: "Linear Motion & Calculus", question: "Given $s = 2t^3 - 5t^2 + 3t$, determine the instantaneous acceleration at $t = 3\\text{ s}$.", options: ["$18\\text{ m/s}^2$", "$26\\text{ m/s}^2$", "$36\\text{ m/s}^2$", "$42\\text{ m/s}^2$"], answer: 1, explanation: "$v = \\frac{ds}{dt} = 6t^2 - 10t + 3$, $a = \\frac{dv}{dt} = 12t - 10$. At $t = 3$, $a = 12(3) - 10 = 26\\text{ m/s}^2$." },
+            { topic: "Projectile Motion", question: "A stone is projected at $60^\\circ$ to the horizontal with $u = 20\\text{ m/s}$. Calculate its time of flight. ($g = 10\\text{ m/s}^2$)", options: ["$1.73\\text{ s}$", "$2.00\\text{ s}$", "$3.46\\text{ s}$", "$4.00\\text{ s}$"], answer: 2, explanation: "$T = \\frac{2u\\sin\\theta}{g} = \\frac{2 \\times 20 \\times \\sin 60^\\circ}{10} = 4 \\times 0.866 = 3.46\\text{ s}$." },
+            { topic: "Projectile Motion", question: "A ball is projected horizontally from a hill at $20\\text{ m/s}$. If it reaches the ground $4\\text{ s}$ later, what is the height of the hill? ($g = 10\\text{ m/s}^2$)", options: ["$20\\text{ m}$", "$40\\text{ m}$", "$80\\text{ m}$", "$160\\text{ m}$"], answer: 2, explanation: "$h = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(4^2) = 80\\text{ m}$." },
+            { topic: "Projectile Motion", question: "For a projectile, the maximum range is obtained when the angle of projection is:", options: ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"], answer: 1, explanation: "Range $R = \\frac{u^2\\sin 2\\theta}{g}$ is maximum when $\\sin 2\\theta = 1 \\Rightarrow \\theta = 45^\\circ$." },
+            { topic: "Projectile Motion", question: "A projectile is fired with $u = 100\\text{ m/s}$ at $30^\\circ$ to the horizontal. Calculate the maximum height attained. ($g = 10\\text{ m/s}^2$)", options: ["$125\\text{ m}$", "$250\\text{ m}$", "$500\\text{ m}$", "$866\\text{ m}$"], answer: 0, explanation: "$H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{100^2 \\times (0.5)^2}{2 \\times 10} = 125\\text{ m}$." },
+            { topic: "Projectile Motion", question: "A bullet is fired at $30^\\circ$ to the horizontal with $u = 40\\text{ m/s}$. Calculate its horizontal range. ($g = 10\\text{ m/s}^2$)", options: ["$80.0\\text{ m}$", "$138.6\\text{ m}$", "$160.0\\text{ m}$", "$277.1\\text{ m}$"], answer: 1, explanation: "$R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{40^2 \\times \\sin 60^\\circ}{10} = 160 \\times 0.866 = 138.6\\text{ m}$." },
+            { topic: "Projectile Motion", question: "A body is projected at angle $\\theta$ with velocity $u$. If time of flight is $T$ and max height is $H$, which equation correctly relates $H$ and $T$?", options: ["$H = \\frac{1}{8}gT^2$", "$H = \\frac{1}{4}gT^2$", "$H = \\frac{1}{2}gT^2$", "$H = gT^2$"], answer: 0, explanation: "Since $u\\sin\\theta = \\frac{gT}{2}$, substituting into $H = \\frac{(u\\sin\\theta)^2}{2g}$ gives $H = \\frac{1}{8}gT^2$." },
+            { topic: "Projectile Motion", question: "A cannonball is fired at $45^\\circ$ with kinetic energy $E$. Neglecting air resistance, what is its kinetic energy at the highest point?", options: ["$0$", "$\\frac{E}{4}$", "$\\frac{E}{2}$", "$E$"], answer: 2, explanation: "At the highest point $v = u\\cos 45^\\circ = \\frac{u}{\\sqrt{2}}$, so $KE = \\frac{1}{2}m\\left(\\frac{u}{\\sqrt{2}}\\right)^2 = \\frac{E}{2}$." }
+          ],
+          Chemistry: [
+            { topic: "Separation Techniques", question: "A mixture of iodine and sulphur crystals can be separated by treatment with:", options: ["Water to filter off sulphur", "Carbon(IV) sulphide ($\\text{CS}_2$) to filter off iodine", "Ethanoic acid to filter off sulphur", "Methanol to filter off iodine"], answer: 1, explanation: "Sulphur dissolves in $\\text{CS}_2$ while iodine is insoluble, allowing iodine to be filtered off." },
+            { topic: "Separation Techniques", question: "Which of the following separation techniques is used to obtain pure water from sea water?", options: ["Filtration", "Fractional distillation", "Simple distillation", "Chromatography"], answer: 2, explanation: "Simple distillation evaporates pure water from dissolved salts and condenses it." },
+            { topic: "Gas Laws", question: "A gas occupies $250\\text{ cm}^3$ at $27^\\circ\\text{C}$ and $750\\text{ mmHg}$. What is its volume at s.t.p.?", options: ["$224.5\\text{ cm}^3$", "$246.7\\text{ cm}^3$", "$273.0\\text{ cm}^3$", "$298.5\\text{ cm}^3$"], answer: 0, explanation: "$V_2 = \\frac{P_1 V_1 T_2}{P_2 T_1} = \\frac{750 \\times 250 \\times 273}{760 \\times 300} = 224.5\\text{ cm}^3$." },
+            { topic: "Graham's Law of Diffusion", question: "Gas $X$ diffuses twice as fast as gas $Y$. If $M_X = 16$, calculate the relative molecular mass $M_Y$.", options: ["$8$", "$32$", "$64$", "$128$"], answer: 2, explanation: "$\\frac{R_X}{R_Y} = \\sqrt{\\frac{M_Y}{M_X}} \\Rightarrow 2 = \\sqrt{\\frac{M_Y}{16}} \\Rightarrow M_Y = 64$." },
+            { topic: "Dalton's Law", question: "A gas mixture exerts a total pressure of $800\\text{ mmHg}$. It contains $0.2\\text{ mol}$ $\\text{O}_2$ and $0.6\\text{ mol}$ $\\text{N}_2$. Find the partial pressure of $\\text{O}_2$.", options: ["$160\\text{ mmHg}$", "$200\\text{ mmHg}$", "$400\\text{ mmHg}$", "$600\\text{ mmHg}$"], answer: 1, explanation: "$P_{\\text{O}_2} = \\frac{0.2}{0.2 + 0.6} \\times 800 = 200\\text{ mmHg}$." },
+            { topic: "Water & Hardness", question: "Temporary hardness of water is caused by the presence of dissolved:", options: ["$\\text{CaSO}_4$", "$\\text{MgCl}_2$", "$\\text{Ca(HCO}_3)_2$", "$\\text{Na}_2\\text{CO}_3$"], answer: 2, explanation: "Temporary hardness is caused by dissolved $\\text{Ca(HCO}_3)_2$ or $\\text{Mg(HCO}_3)_2$." },
+            { topic: "Electronic Configuration", question: "Which is the correct ground-state electronic configuration of an element with atomic number $Z = 19$?", options: ["$1s^2 2s^2 2p^6 3s^2 3p^6 3d^1$", "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$", "$1s^2 2s^2 2p^6 3s^2 3p^5 4s^2$", "$1s^2 2s^2 2p^6 3s^2 3p^7$"], answer: 1, explanation: "The $4s$ orbital is lower in energy than $3d$, so Potassium fills $4s^1$." },
+            { topic: "Stoichiometry & Mole Concept", question: "Calculate the volume occupied by $0.25\\text{ mol}$ of $\\text{O}_2$ at s.t.p. (Molar volume $= 22.4\\text{ dm}^3$)", options: ["$2.24\\text{ dm}^3$", "$5.60\\text{ dm}^3$", "$11.20\\text{ dm}^3$", "$44.80\\text{ dm}^3$"], answer: 1, explanation: "$V = n \\times V_m = 0.25 \\times 22.4 = 5.60\\text{ dm}^3$." },
+            { topic: "Stoichiometry & Solutions", question: "What mass of anhydrous $\\text{Na}_2\\text{CO}_3$ is required to prepare $250\\text{ cm}^3$ of a $0.10\\text{ mol dm}^{-3}$ solution? [$\\text{Na}=23, \\text{C}=12, \\text{O}=16$]", options: ["$1.06\\text{ g}$", "$2.65\\text{ g}$", "$5.30\\text{ g}$", "$10.60\\text{ g}$"], answer: 1, explanation: "$M = 106\\text{ g/mol}$, $n = 0.10 \\times 0.25 = 0.025\\text{ mol}$, $m = 0.025 \\times 106 = 2.65\\text{ g}$." },
+            { topic: "Acids, Bases & Salts", question: "What is the pH of a $0.001\\text{ mol dm}^{-3}$ solution of $\\text{HCl}$?", options: ["$1$", "$2$", "$3$", "$11$"], answer: 2, explanation: "$[\\text{H}^+] = 10^{-3}\\text{ mol dm}^{-3} \\Rightarrow \\text{pH} = -\\log_{10}(10^{-3}) = 3$." },
+            { topic: "Redox & Electrochemistry", question: "Determine the oxidation number of chromium in $\\text{Cr}_2\\text{O}_7^{2-}$.", options: ["$+3$", "$+6$", "$+7$", "$+12$"], answer: 1, explanation: "$2x + 7(-2) = -2 \\Rightarrow 2x = +12 \\Rightarrow x = +6$." },
+            { topic: "Electrochemistry", question: "Calculate the mass of copper deposited by $2.0\\text{ A}$ in $965\\text{ s}$ through $\\text{CuSO}_4$. [$\\text{Cu}=64, 1\\text{ F}=96500\\text{ C}$]", options: ["$0.32\\text{ g}$", "$0.64\\text{ g}$", "$1.28\\text{ g}$", "$3.20\\text{ g}$"], answer: 1, explanation: "$m = \\frac{MIt}{nF} = \\frac{64 \\times 2.0 \\times 965}{2 \\times 96500} = 0.64\\text{ g}$." },
+            { topic: "Chemical Equilibrium & Rates", question: "In the Haber process, $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ ($\\Delta H = -92\\text{ kJ/mol}$), ammonia yield is favoured by:", options: ["High temperature and low pressure", "Low temperature and high pressure", "High temperature and high pressure", "Low temperature and low pressure"], answer: 1, explanation: "Exothermic forward reaction and decrease in gas moles ($4 \\to 2$) are favoured by low temperature and high pressure." },
+            { topic: "Organic Chemistry", question: "Which hydrocarbon decolourizes acidified $\\text{KMnO}_4$ solution?", options: ["Ethane", "Propane", "Ethene", "2-methylpropane"], answer: 2, explanation: "Ethene ($\\text{C}_2\\text{H}_4$) is unsaturated with a $\\text{C}=\\text{C}$ double bond." }
+          ],
+          Mathematics: [
+            { topic: "Number Bases", question: "Convert $112_6$ to a number in base three.", options: ["$2211_3$", "$2121_3$", "$1212_3$", "$1122_3$"], answer: 3, explanation: "$112_6 = 36 + 6 + 2 = 44_{10} = 1122_3$." },
+            { topic: "Number Bases", question: "Find the value of $r$ if $6r7_8 = 511_9$.", options: ["$2$", "$3$", "$5$", "$6$"], answer: 1, explanation: "$6(64) + 8r + 7 = 5(81) + 9 + 1 \\Rightarrow 391 + 8r = 415 \\Rightarrow r = 3$." },
+            { topic: "Number Bases", question: "Evaluate $(111_2)^2 - (101_2)^2$ in base two.", options: ["$10_2$", "$100_2$", "$1100_2$", "$11000_2$"], answer: 3, explanation: "$7^2 - 5^2 = 49 - 25 = 24_{10} = 11000_2$." },
+            { topic: "Number Bases", question: "If $23_x + 101_x = 130_x$, find the value of base $x$.", options: ["$4$", "$5$", "$6$", "$7$"], answer: 0, explanation: "$(2x + 3) + (x^2 + 1) = x^2 + 3x \\Rightarrow x = 4$." },
+            { topic: "Fractions", question: "Simplify $\\left(2\\frac{2}{3} \\times 1\\frac{1}{2}\\right) \\div 4\\frac{4}{5}$.", options: ["$1\\frac{1}{4}$", "$1\\frac{1}{6}$", "$\\frac{5}{6}$", "$\\frac{4}{5}$"], answer: 2, explanation: "$\\left(\\frac{8}{3} \\times \\frac{3}{2}\\right) \\div \\frac{24}{5} = 4 \\times \\frac{5}{24} = \\frac{5}{6}$." },
+            { topic: "Approximations", question: "Find the positive difference between $0.007685$ to 3 s.f. and $0.007685$ to 4 d.p.", options: ["$10^{-5}$", "$7 \\times 10^{-4}$", "$8 \\times 10^{-5}$", "$10^{-6}$"], answer: 0, explanation: "$0.00770 - 0.00769 = 0.00001 = 10^{-5}$." },
+            { topic: "Simple Interest", question: "Oke deposited ₦800 at $12\\frac{1}{2}\\%$ simple interest. After some time, the total amount was $1\\frac{1}{2}$ times the principal. Find the time in years.", options: ["$2\\frac{2}{3}$", "$4$", "$5\\frac{1}{3}$", "$8$"], answer: 1, explanation: "$I = ₦400$, so $T = \\frac{100 \\times 400}{800 \\times 12.5} = 4\\text{ years}$." },
+            { topic: "Indices", question: "Solve for $x$ in the equation $5^{x-2} = \\left(\\frac{1}{125}\\right)^{x+3}$.", options: ["$-\\frac{7}{4}$", "$-\\frac{5}{4}$", "$\\frac{7}{4}$", "$\\frac{5}{4}$"], answer: 0, explanation: "$5^{x-2} = 5^{-3(x+3)} \\Rightarrow x - 2 = -3x - 9 \\Rightarrow x = -\\frac{7}{4}$." },
+            { topic: "Standard Form", question: "Express $\\sqrt{0.04}$ in standard form.", options: ["$2 \\times 10^{-1}$", "$2 \\times 10^2$", "$2 \\times 10^{-2}$", "$2 \\times 10^1$"], answer: 0, explanation: "$\\sqrt{0.04} = \\sqrt{4 \\times 10^{-2}} = 2 \\times 10^{-1}$." },
+            { topic: "Logarithms", question: "Simplify $\\log_{10} 25 + \\log_{10} 4$.", options: ["$1$", "$2$", "$10$", "$100$"], answer: 1, explanation: "$\\log_{10}(25 \\times 4) = \\log_{10} 100 = 2$." },
+            { topic: "Logarithms", question: "If $\\log_3 x = 4$, find the value of $x$.", options: ["$12$", "$64$", "$81$", "$243$"], answer: 2, explanation: "$x = 3^4 = 81$." },
+            { topic: "Surds", question: "Rationalize the denominator and simplify $\\frac{3}{\\sqrt{5} - \\sqrt{2}}$.", options: ["$\\sqrt{5} + \\sqrt{2}$", "$\\sqrt{5} - \\sqrt{2}$", "$3(\\sqrt{5} + \\sqrt{2})$", "$\\frac{\\sqrt{5} + \\sqrt{2}}{3}$"], answer: 0, explanation: "$\\frac{3(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5} - \\sqrt{2})(\\sqrt{5} + \\sqrt{2})} = \\frac{3(\\sqrt{5} + \\sqrt{2})}{3} = \\sqrt{5} + \\sqrt{2}$." },
+            { topic: "Set Theory", question: "Given $U = \\{1,2,3,4,5,6,7,8\\}$, $P = \\{1,2,3,4\\}$ and $Q = \\{3,4,5,6\\}$, find $(P \\cup Q)'$.", options: ["$\\{3, 4\\}$", "$\\{7, 8\\}$", "$\\{1, 2, 5, 6\\}$", "$\\{1, 2, 3, 4, 5, 6\\}$"], answer: 1, explanation: "$P \\cup Q = \\{1,2,3,4,5,6\\}$, so its complement is $(P \\cup Q)' = \\{7, 8\\}$." },
+            { topic: "Set Theory", question: "In a class of 40 students, 25 offer Chemistry, 20 offer Physics, and 5 offer neither. How many offer both?", options: ["$5$", "$10$", "$15$", "$30$"], answer: 1, explanation: "$n(C \\cup P) = 40 - 5 = 35 \\Rightarrow n(C \\cap P) = 25 + 20 - 35 = 10$." }
+          ],
+          Biology: [
+            { topic: "Cell Structure", question: "Which of the following structures is present in a plant cell but absent in an animal cell?", options: ["Mitochondrion", "Cell membrane", "Chloroplast", "Ribosome"], answer: 2, explanation: "Chloroplasts are found in green plant cells for photosynthesis, whereas animal cells lack them." },
+            { topic: "Levels of Organization", question: "At which level of organization does *Hydra* exist?", options: ["Cellular", "Tissue", "Organ", "System"], answer: 1, explanation: "Hydra is a diploblastic coelenterate whose specialized cells are organized into tissues." },
+            { topic: "Cell Organelles", question: "Which organelle is responsible for cellular respiration and ATP release?", options: ["Golgi body", "Endoplasmic reticulum", "Mitochondrion", "Lysosome"], answer: 2, explanation: "The mitochondrion is the powerhouse of the cell where aerobic respiration generates ATP." },
+            { topic: "Classification", question: "Which of the following organisms belongs to the kingdom Monera?", options: ["Amoeba", "Spirogyra", "Rhizopus", "Blue-green algae"], answer: 3, explanation: "Blue-green algae (cyanobacteria) are prokaryotic organisms belonging to Monera." },
+            { topic: "Plant Classification", question: "Bryophytes differ from pteridophytes because bryophytes:", options: ["Possess true roots, stems, and leaves", "Lack vascular tissues (xylem and phloem)", "Produce seeds inside cones", "Reproduce solely by binary fission"], answer: 1, explanation: "Bryophytes are non-vascular plants, whereas pteridophytes (ferns) have vascular bundles." },
+            { topic: "Animal Classification", question: "Which group of invertebrates has jointed appendages and a chitinous exoskeleton?", options: ["Annelida", "Mollusca", "Arthropoda", "Nematoda"], answer: 2, explanation: "Arthropods possess segmented bodies, jointed limbs, and a chitinous exoskeleton." },
+            { topic: "Adaptations", question: "In a termite colony, the caste responsible for defending the colony is the:", options: ["King", "Queen", "Worker", "Soldier"], answer: 3, explanation: "Soldiers have enlarged heads and powerful mandibles for defending the termitarium." },
+            { topic: "Adaptations", question: "Which is a behavioural adaptation for surviving dry and hot conditions in lungfish?", options: ["Hibernation", "Aestivation", "Basking", "Migration"], answer: 1, explanation: "Aestivation is dry-season dormancy adopted to survive drought and extreme heat." },
+            { topic: "Plant Supporting Tissues", question: "Which plant tissue consists of dead, lignified cells that provide mechanical strength?", options: ["Parenchyma", "Collenchyma", "Sclerenchyma", "Cambium"], answer: 2, explanation: "Sclerenchyma fibres and sclereids have thick, lignified walls and are dead at maturity." },
+            { topic: "Food Tests", question: "When Millon’s reagent is added to food and heated, a brick-red precipitate indicates:", options: ["Reducing sugar", "Starch", "Protein", "Fats and oils"], answer: 2, explanation: "Millon's reagent reacts with tyrosine in proteins to form a brick-red precipitate." },
+            { topic: "Dentition", question: "The dental formula of an adult human being is:", options: ["i 2/2, c 1/1, pm 2/2, m 3/3", "i 3/3, c 1/1, pm 4/4, m 2/3", "i 0/3, c 0/1, pm 3/3, m 3/3", "i 2/2, c 1/1, pm 3/3, m 3/3"], answer: 0, explanation: "Each half-jaw has 2 incisors, 1 canine, 2 premolars, and 3 molars (32 teeth total)." },
+            { topic: "Vitamins & Deficiency", question: "Deficiency of Vitamin C (ascorbic acid) in the human diet leads to:", options: ["Rickets", "Beriberi", "Scurvy", "Pellagra"], answer: 2, explanation: "Lack of Vitamin C impairs collagen synthesis, causing scurvy." },
+            { topic: "Mammalian Circulation", question: "Which blood vessel carries oxygenated blood from the lungs to the left auricle?", options: ["Pulmonary artery", "Pulmonary vein", "Aorta", "Vena cava"], answer: 1, explanation: "The pulmonary vein is the only vein carrying oxygenated blood in adult mammals." },
+            { topic: "Blood Components", question: "Which component of mammalian blood is primarily responsible for blood clotting?", options: ["Erythrocytes", "Leucocytes", "Thrombocytes (platelets)", "Lymphocytes"], answer: 2, explanation: "Platelets release thrombokinase upon injury to initiate clotting." }
+          ]
+        }
+      };
+
+      /* ======================================================================
+         APPLICATION STATE
+         ====================================================================== */
+      const PROGRESS_STORAGE_KEY = "sst_utme_cbt_progress_v1";
+      let rawBankData = null;
+      let sessionQuestions = {};
+
+      const state = {
+        mode: "custom", // "custom" | "quick"
+        quickFourthSubject: "Mathematics",
+        candidateName: "",
+        activeSubjects: [],
+        currentSubject: "",
+        currentIndexBySubject: {},
+        answers: {},
+        totalDurationSeconds: 35 * 60,
+        remainingSeconds: 35 * 60,
+        timerInterval: null,
+        isSubmitted: false
+      };
+
+      /* ======================================================================
+         DOM ELEMENT REFERENCES
+         ====================================================================== */
+      const setupScreen = document.getElementById("setup-screen");
+      const examScreen = document.getElementById("exam-screen");
+      const resultScreen = document.getElementById("result-screen");
+
+      const headerDashboardBtn = document.getElementById("header-dashboard-btn");
+      const examDashboardBtn = document.getElementById("exam-dashboard-btn");
+      const resultDashboardBtn = document.getElementById("result-dashboard-btn");
+
+      const leaveModal = document.getElementById("leave-modal");
+      const cancelLeaveBtn = document.getElementById("cancel-leave-btn");
+      const confirmLeaveBtn = document.getElementById("confirm-leave-btn");
+
+      const bankStatsText = document.getElementById("bank-stats-text");
+      const setupToast = document.getElementById("setup-toast");
+
+      const nameInput = document.getElementById("candidate-name-input");
+      const nameError = document.getElementById("name-error");
+      const customError = document.getElementById("custom-error");
+      const startExamBtn = document.getElementById("start-exam-btn");
+
+      const modeCustomBtn = document.getElementById("mode-custom-btn");
+      const modeQuickBtn = document.getElementById("mode-quick-btn");
+      const customModePanel = document.getElementById("custom-mode-panel");
+      const quickModePanel = document.getElementById("quick-mode-panel");
+
+      const quickCardMath = document.getElementById("quick-card-math");
+      const quickCardBio = document.getElementById("quick-card-bio");
+      const quickRadios = document.querySelectorAll('input[name="quick-fourth-subject"]');
+      const quickChosenLabel = document.getElementById("quick-chosen-label");
+
+      const subjectPickerList = document.getElementById("subject-picker-list");
+      const selectAllSubjectsBtn = document.getElementById("select-all-subjects-btn");
+      const questionsPerSubjectSelect = document.getElementById("questions-per-subject-select");
+
+      const previewSubjectCount = document.getElementById("preview-subject-count");
+      const previewQuestionCount = document.getElementById("preview-question-count");
+      const previewTimeAllotted = document.getElementById("preview-time-allotted");
+
+      const kpiAttempts = document.getElementById("kpi-attempts");
+      const kpiAvgAcc = document.getElementById("kpi-avg-acc");
+      const kpiBestScore = document.getElementById("kpi-best-score");
+      const kpiWeakCount = document.getElementById("kpi-weak-count");
+      const weakTopicsGrid = document.getElementById("weak-topics-grid");
+      const historyTbody = document.getElementById("history-tbody");
+      const practiceWeakBtn = document.getElementById("practice-weak-btn");
+      const clearHistoryBtn = document.getElementById("clear-history-btn");
+      const clearHistoryModal = document.getElementById("clear-history-modal");
+      const cancelClearHistoryBtn = document.getElementById("cancel-clear-history-btn");
+      const confirmClearHistoryBtn = document.getElementById("confirm-clear-history-btn");
+
+      const subjectTabsBar = document.getElementById("subject-tabs-bar");
+      const qNumberLabel = document.getElementById("q-number-label");
+      const qTopicLabel = document.getElementById("q-topic-label");
+      const qPassageBox = document.getElementById("q-passage-box");
+      const qText = document.getElementById("q-text");
+      const qOptions = document.getElementById("q-options");
+
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const submitExamBtn = document.getElementById("submit-exam-btn");
+
+      const navSubjectTitle = document.getElementById("nav-subject-title");
+      const navAnsweredCount = document.getElementById("nav-answered-count");
+      const navigatorGrid = document.getElementById("navigator-grid");
+
+      const timerBox = document.getElementById("timer-box");
+      const timerDisplay = document.getElementById("timer-display");
+
+      const submitModal = document.getElementById("submit-modal");
+      const modalAnsweredCount = document.getElementById("modal-answered-count");
+      const modalUnansweredCount = document.getElementById("modal-unanswered-count");
+      const cancelSubmitBtn = document.getElementById("cancel-submit-btn");
+      const confirmSubmitBtn = document.getElementById("confirm-submit-btn");
+
+      /* ======================================================================
+         UTILITIES & KATEX MATH RENDERING
+         ====================================================================== */
+      function validateBankSchema(data) {
+        if (!data || typeof data !== "object" || !data.subjects || typeof data.subjects !== "object") {
+          return false;
+        }
+        const subjects = Object.keys(data.subjects);
+        if (subjects.length === 0) return false;
+        return subjects.every((subj) => {
+          const list = data.subjects[subj];
+          if (!Array.isArray(list) || list.length === 0) return false;
+          return list.every(
+            (q) =>
+              q &&
+              typeof q.question === "string" &&
+              Array.isArray(q.options) &&
+              q.options.length >= 2 &&
+              typeof q.answer === "number"
+          );
+        });
+      }
+
+      function getUniqueTopics(subjectName) {
+        const list = (rawBankData && rawBankData.subjects && rawBankData.subjects[subjectName]) || [];
+        const set = new Set();
+        list.forEach((q) => set.add(q.topic || "General"));
+        return Array.from(set);
+      }
+
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function formatTime(secs) {
+        const safe = Math.max(0, Math.floor(secs));
+        const mins = Math.floor(safe / 60);
+        const remSecs = safe % 60;
+        return String(mins).padStart(2, "0") + ":" + String(remSecs).padStart(2, "0");
+      }
+
+      function calculateJambDurationSeconds(totalQuestions) {
+        if (totalQuestions <= 0) return 5 * 60;
+        return Math.max(5 * 60, totalQuestions * 40);
+      }
+
+      function renderMath(container) {
+        if (!container) return;
+        if (typeof window.renderMathInElement === "function") {
+          try {
+            window.renderMathInElement(container, {
+              delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+              ],
+              throwOnError: false
+            });
+          } catch (err) {
+            console.warn("KaTeX render warning:", err);
+          }
+        }
+      }
+
+      function showToast(msg, type = "success") {
+        setupToast.textContent = msg;
+        setupToast.className = `toast-banner show ${type}`;
+        setTimeout(() => {
+          setupToast.classList.remove("show");
+        }, 5000);
+      }
+
+      function setHeaderDashboardVisibility(show) {
+        headerDashboardBtn.classList.toggle("visible", Boolean(show));
+      }
+
+      function goToDashboardImmediate() {
+        clearInterval(state.timerInterval);
+        state.isSubmitted = false;
+        document.getElementById("calc-widget").classList.remove("open");
+        submitModal.classList.remove("open");
+        leaveModal.classList.remove("open");
+
+        examScreen.classList.remove("active");
+        resultScreen.classList.remove("active");
+        setupScreen.classList.add("active");
+        setHeaderDashboardVisibility(false);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function handleBackToDashboardRequest() {
+        if (examScreen.classList.contains("active") && !state.isSubmitted) {
+          leaveModal.classList.add("open");
+        } else {
+          goToDashboardImmediate();
+        }
+      }
+
+      headerDashboardBtn.addEventListener("click", handleBackToDashboardRequest);
+      examDashboardBtn.addEventListener("click", handleBackToDashboardRequest);
+      resultDashboardBtn.addEventListener("click", goToDashboardImmediate);
+
+      cancelLeaveBtn.addEventListener("click", () => {
+        leaveModal.classList.remove("open");
+      });
+      confirmLeaveBtn.addEventListener("click", goToDashboardImmediate);
+
+      /* ======================================================================
+         LOCALSTORAGE PROGRESS & WEAK-TOPIC TRACKING
+         ====================================================================== */
+      function loadProgressStore() {
+        try {
+          const raw = localStorage.getItem(PROGRESS_STORAGE_KEY);
+          if (!raw) return { attempts: [], topicStats: {} };
+          const parsed = JSON.parse(raw);
+          return {
+            attempts: Array.isArray(parsed.attempts) ? parsed.attempts : [],
+            topicStats: parsed.topicStats && typeof parsed.topicStats === "object" ? parsed.topicStats : {}
+          };
+        } catch (err) {
+          console.warn("Unable to read progress from localStorage:", err);
+          return { attempts: [], topicStats: {} };
+        }
+      }
+
+      function saveProgressStore(store) {
+        try {
+          localStorage.setItem(PROGRESS_STORAGE_KEY, JSON.stringify(store));
+        } catch (err) {
+          console.warn("Unable to save progress to localStorage:", err);
+        }
+      }
+
+      function recordExamAttempt(summary) {
+        const store = loadProgressStore();
+
+        store.attempts.unshift({
+          id: Date.now(),
+          date: new Date().toLocaleDateString("en-NG", {
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+          }),
+          candidateName: summary.candidateName,
+          modeLabel: summary.mode === "quick" ? "Quick 50 (35m)" : "Custom",
+          subjects: summary.subjects,
+          correct: summary.totalCorrect,
+          total: summary.totalQuestions,
+          percentage: summary.percentage
+        });
+        store.attempts = store.attempts.slice(0, 25);
+
+        Object.entries(summary.topicDelta).forEach(([key, delta]) => {
+          const prev = store.topicStats[key] || {
+            subject: delta.subject,
+            topic: delta.topic,
+            correct: 0,
+            total: 0
+          };
+          prev.correct += delta.correct;
+          prev.total += delta.total;
+          store.topicStats[key] = prev;
+        });
+
+        saveProgressStore(store);
+        renderProgressDashboard();
+      }
+
+      function renderProgressDashboard() {
+        const store = loadProgressStore();
+        const attempts = store.attempts;
+        const topicEntries = Object.values(store.topicStats).filter((t) => t.total > 0);
+
+        kpiAttempts.textContent = attempts.length;
+        if (attempts.length > 0) {
+          const avg = Math.round(
+            attempts.reduce((sum, a) => sum + a.percentage, 0) / attempts.length
+          );
+          const best = Math.max(...attempts.map((a) => a.percentage));
+          kpiAvgAcc.textContent = `${avg}%`;
+          kpiBestScore.textContent = `${best}%`;
+        } else {
+          kpiAvgAcc.textContent = "0%";
+          kpiBestScore.textContent = "0%";
+        }
+
+        const sortedTopics = topicEntries
+          .map((t) => ({ ...t, accuracy: Math.round((t.correct / t.total) * 100) }))
+          .sort((a, b) => a.accuracy - b.accuracy || b.total - a.total);
+
+        const weakTopics = sortedTopics.filter((t) => t.accuracy < 60);
+        kpiWeakCount.textContent = weakTopics.length;
+        practiceWeakBtn.disabled = weakTopics.length === 0;
+
+        if (sortedTopics.length === 0) {
+          weakTopicsGrid.innerHTML =
+            '<p style="font-size:0.86rem; color:var(--text-muted);">Complete an exam or practice session to track your topic-by-topic accuracy here.</p>';
+        } else {
+          weakTopicsGrid.innerHTML = sortedTopics
+            .slice(0, 8)
+            .map((t) => {
+              const tier = t.accuracy < 60 ? "" : t.accuracy < 75 ? "moderate" : "strong";
+              return `
+                <div class="weak-topic-pill ${tier}">
+                  <div class="weak-topic-meta">
+                    <strong>${t.topic}</strong>
+                    <span>${t.subject} &bull; ${t.correct}/${t.total}</span>
+                  </div>
+                  <span class="weak-accuracy-badge">${t.accuracy}%</span>
+                </div>
+              `;
+            })
+            .join("");
+        }
+
+        if (attempts.length === 0) {
+          historyTbody.innerHTML =
+            '<tr><td colspan="5" style="text-align:center; color:var(--text-muted);">No saved attempts yet.</td></tr>';
+        } else {
+          historyTbody.innerHTML = attempts
+            .slice(0, 8)
+            .map(
+              (a) => `
+                <tr>
+                  <td>${a.date}</td>
+                  <td>${a.candidateName}</td>
+                  <td>${a.modeLabel}</td>
+                  <td>${a.correct} / ${a.total}</td>
+                  <td><strong>${a.percentage}%</strong></td>
+                </tr>
+              `
+            )
+            .join("");
+        }
+      }
+
+      practiceWeakBtn.addEventListener("click", () => {
+        const store = loadProgressStore();
+        const weakBySubject = {};
+        Object.values(store.topicStats).forEach((t) => {
+          if (t.total > 0 && t.correct / t.total < 0.6) {
+            if (!weakBySubject[t.subject]) weakBySubject[t.subject] = new Set();
+            weakBySubject[t.subject].add(t.topic);
+          }
+        });
+
+        const weakSubjects = Object.keys(weakBySubject);
+        if (weakSubjects.length === 0) return;
+
+        // Switch to Custom Practice mode and pre-check only weak subjects & topics
+        modeCustomBtn.click();
+        document.querySelectorAll(".subject-config-card").forEach((card) => {
+          const subj = card.dataset.subject;
+          const subjCb = card.querySelector(".subject-cb");
+          const isWeakSubj = weakSubjects.includes(subj);
+          subjCb.checked = isWeakSubj;
+          card.classList.toggle("selected", isWeakSubj);
+
+          const topicCbs = Array.from(card.querySelectorAll(".topic-cb"));
+          const allTopicsCb = card.querySelector(".all-topics-cb");
+          if (isWeakSubj) {
+            const weakSet = weakBySubject[subj];
+            topicCbs.forEach((cb) => {
+              cb.checked = weakSet.has(cb.value);
+            });
+            allTopicsCb.checked = topicCbs.every((cb) => cb.checked);
+          }
+        });
+
+        updateCustomPreview();
+        showToast("Loaded your weak topics (<60% accuracy) into Custom Practice.", "success");
+        subjectPickerList.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      clearHistoryBtn.addEventListener("click", () => {
+        clearHistoryModal.classList.add("open");
+      });
+      cancelClearHistoryBtn.addEventListener("click", () => {
+        clearHistoryModal.classList.remove("open");
+      });
+      confirmClearHistoryBtn.addEventListener("click", () => {
+        localStorage.removeItem(PROGRESS_STORAGE_KEY);
+        clearHistoryModal.classList.remove("open");
+        renderProgressDashboard();
+        showToast("Saved progress history cleared.", "success");
+      });
+
+      /* ======================================================================
+         LOAD QUESTION BANK (./questions.json OR EMBEDDED FALLBACK)
+         ====================================================================== */
+      async function loadQuestionBank() {
+        let sourceLabel = "Built-in Bank";
+        let sourceClass = "fallback";
+        try {
+          const resp = await fetch("./questions.json", { cache: "no-store" });
+          if (resp.ok) {
+            const json = await resp.json();
+            if (validateBankSchema(json)) {
+              rawBankData = json;
+              sourceLabel = "questions.json Loaded";
+              sourceClass = "live";
+            }
+          }
+        } catch (err) {
+          // Silently fall back to embedded DEFAULT_QUESTION_BANK
+        }
+
+        if (!rawBankData) {
+          rawBankData = DEFAULT_QUESTION_BANK;
+        }
+
+        const totalSubj = Object.keys(rawBankData.subjects).length;
+        const totalQs = Object.values(rawBankData.subjects).reduce(
+          (sum, list) => sum + list.length,
+          0
+        );
+        bankStatsText.textContent = `${sourceLabel} (${totalSubj} Subjects • ${totalQs} Qs)`;
+        bankStatsText.className = `source-badge ${sourceClass}`;
+
+        renderSubjectPicker();
+        updateCustomPreview();
+      }
+
+      /* ======================================================================
+         QUICK MODE 4TH SUBJECT TOGGLE
+         ====================================================================== */
+      quickRadios.forEach((radio) => {
+        radio.addEventListener("change", (e) => {
+          state.quickFourthSubject = e.target.value;
+          quickCardMath.classList.toggle("selected", state.quickFourthSubject === "Mathematics");
+          quickCardBio.classList.toggle("selected", state.quickFourthSubject === "Biology");
+          if (quickChosenLabel) {
+            quickChosenLabel.textContent = state.quickFourthSubject;
+          }
+        });
+      });
+
+      /* ======================================================================
+         MODE SWITCHING
+         ====================================================================== */
+      modeCustomBtn.addEventListener("click", () => {
+        state.mode = "custom";
+        modeCustomBtn.className = "mode-card active-custom";
+        modeQuickBtn.className = "mode-card";
+        modeCustomBtn.setAttribute("aria-selected", "true");
+        modeQuickBtn.setAttribute("aria-selected", "false");
+        customModePanel.style.display = "block";
+        quickModePanel.style.display = "none";
+        startExamBtn.className = "btn btn-primary";
+        startExamBtn.textContent = "Start Custom UTME Practice →";
+      });
+
+      modeQuickBtn.addEventListener("click", () => {
+        state.mode = "quick";
+        modeCustomBtn.className = "mode-card";
+        modeQuickBtn.className = "mode-card active-quick";
+        modeCustomBtn.setAttribute("aria-selected", "false");
+        modeQuickBtn.setAttribute("aria-selected", "true");
+        customModePanel.style.display = "none";
+        quickModePanel.style.display = "block";
+        customError.style.display = "none";
+        startExamBtn.className = "btn btn-gold";
+        startExamBtn.textContent = "Start 35-Minute Quick Random CBT (50 Questions) →";
+      });
+
+      /* ======================================================================
+         SUBJECT & TOPIC PICKER RENDERING
+         ====================================================================== */
+      function renderSubjectPicker() {
+        subjectPickerList.innerHTML = "";
+        const subjectNames = Object.keys(rawBankData.subjects);
+
+        subjectNames.forEach((subj, sIdx) => {
+          const questions = rawBankData.subjects[subj];
+          const topics = getUniqueTopics(subj);
+
+          const card = document.createElement("div");
+          card.className = "subject-config-card selected";
+          card.dataset.subject = subj;
+
+          // Build Topic Checkboxes
+          const topicsHtml = topics
+            .map((topic) => {
+              const count = questions.filter((q) => (q.topic || "General") === topic).length;
+              return `
+                <label class="topic-checkbox-label">
+                  <input type="checkbox" class="topic-cb" data-subject="${subj}" value="${topic}" checked />
+                  <span>${topic} <strong style="color:var(--jamb-green-dark);">(${count})</strong></span>
+                </label>
+              `;
+            })
+            .join("");
+
+          card.innerHTML = `
+            <div class="subject-config-header">
+              <label class="subject-check-label">
+                <input type="checkbox" class="subject-cb" data-subject="${subj}" checked />
+                <span>${subj}</span>
+              </label>
+              <span class="subject-q-count-pill" id="pill-${sIdx}">${questions.length} Qs available</span>
+            </div>
+            <div class="topics-drawer">
+              <div class="all-topics-row">
+                <label class="topic-checkbox-label" style="font-weight:800; background:var(--jamb-green-light); border-color:var(--jamb-green-border);">
+                  <input type="checkbox" class="all-topics-cb" data-subject="${subj}" checked />
+                  <span>All Topics (${topics.length})</span>
+                </label>
+                <span style="font-size:0.78rem; color:var(--text-muted);">Check or uncheck topics to focus your practice</span>
+              </div>
+              <div class="topics-grid">
+                ${topicsHtml}
+              </div>
+            </div>
+          `;
+
+          const subjCb = card.querySelector(".subject-cb");
+          const allTopicsCb = card.querySelector(".all-topics-cb");
+          const topicCbs = Array.from(card.querySelectorAll(".topic-cb"));
+
+          subjCb.addEventListener("change", () => {
+            card.classList.toggle("selected", subjCb.checked);
+            updateCustomPreview();
+          });
+
+          allTopicsCb.addEventListener("change", () => {
+            topicCbs.forEach((cb) => {
+              cb.checked = allTopicsCb.checked;
+            });
+            updateCustomPreview();
+          });
+
+          topicCbs.forEach((cb) => {
+            cb.addEventListener("change", () => {
+              allTopicsCb.checked = topicCbs.every((t) => t.checked);
+              updateCustomPreview();
+            });
+          });
+
+          subjectPickerList.appendChild(card);
+        });
+      }
+
+      selectAllSubjectsBtn.addEventListener("click", () => {
+        const subjectCbs = Array.from(document.querySelectorAll(".subject-cb"));
+        const allChecked = subjectCbs.every((cb) => cb.checked);
+        subjectCbs.forEach((cb) => {
+          cb.checked = !allChecked;
+          cb.closest(".subject-config-card").classList.toggle("selected", cb.checked);
+        });
+        updateCustomPreview();
+      });
+
+      questionsPerSubjectSelect.addEventListener("change", updateCustomPreview);
+
+      function getSelectedCustomConfig() {
+        const perSubjVal = questionsPerSubjectSelect.value;
+        const limit = perSubjVal === "all" ? Infinity : parseInt(perSubjVal, 10);
+        const selection = {};
+
+        document.querySelectorAll(".subject-config-card").forEach((card) => {
+          const subjCb = card.querySelector(".subject-cb");
+          if (!subjCb.checked) return;
+
+          const subj = card.dataset.subject;
+          const checkedTopics = Array.from(card.querySelectorAll(".topic-cb:checked")).map(
+            (cb) => cb.value
+          );
+          if (checkedTopics.length === 0) return;
+
+          const matchingQuestions = rawBankData.subjects[subj].filter((q) =>
+            checkedTopics.includes(q.topic || "General")
+          );
+
+          if (matchingQuestions.length > 0) {
+            selection[subj] = {
+              pool: matchingQuestions,
+              count: Math.min(matchingQuestions.length, limit)
+            };
+          }
+        });
+
+        return selection;
+      }
+
+      function updateCustomPreview() {
+        if (!rawBankData) return;
+        const config = getSelectedCustomConfig();
+        const subjects = Object.keys(config);
+        const totalQuestions = subjects.reduce((sum, s) => sum + config[s].count, 0);
+        const durationSecs = calculateJambDurationSeconds(totalQuestions);
+
+        previewSubjectCount.textContent = subjects.length;
+        previewQuestionCount.textContent = totalQuestions;
+        previewTimeAllotted.textContent = formatTime(durationSecs);
+
+        if (totalQuestions > 0) {
+          customError.style.display = "none";
+        }
+      }
+
+      /* ======================================================================
+         START EXAMINATION (CUSTOM OR QUICK RANDOM 50 / 35 MINS)
+         ====================================================================== */
+      nameInput.addEventListener("input", () => {
+        if (nameInput.value.trim().length > 0) {
+          nameError.style.display = "none";
+        }
+      });
+
+      startExamBtn.addEventListener("click", () => {
+        const enteredName = nameInput.value.trim();
+        if (!enteredName) {
+          nameError.style.display = "block";
+          nameInput.focus();
+          return;
+        }
+
+        state.candidateName = enteredName;
+        state.isSubmitted = false;
+        sessionQuestions = {};
+
+        if (state.mode === "custom") {
+          const config = getSelectedCustomConfig();
+          const subjects = Object.keys(config);
+          if (subjects.length === 0) {
+            customError.style.display = "block";
+            return;
+          }
+
+          let totalQ = 0;
+          subjects.forEach((subj) => {
+            const picked = shuffleArray(config[subj].pool).slice(0, config[subj].count);
+            sessionQuestions[subj] = picked;
+            totalQ += picked.length;
+          });
+
+          state.activeSubjects = subjects;
+          state.totalDurationSeconds = calculateJambDurationSeconds(totalQ);
+          state.remainingSeconds = state.totalDurationSeconds;
+        } else {
+          // MODE 2: Fixed 50 Random Questions (Eng + Phy + Chm + Mathematics/Biology), strictly 35:00
+          const selectedFourth = state.quickFourthSubject || "Mathematics";
+          const chosenSubjects = ["Use of English", "Physics", "Chemistry", selectedFourth].filter(
+            (s) => Array.isArray(rawBankData.subjects[s]) && rawBankData.subjects[s].length > 0
+          );
+
+          const targetTotal = 50;
+          const buckets = {};
+          chosenSubjects.forEach((s) => {
+            buckets[s] = shuffleArray(rawBankData.subjects[s]);
+          });
+
+          // Balanced round-robin random pick up to 50 total
+          const pickedBySubject = {};
+          chosenSubjects.forEach((s) => (pickedBySubject[s] = []));
+          let countPicked = 0;
+          let idx = 0;
+
+          while (countPicked < targetTotal) {
+            let addedInRound = false;
+            for (const s of chosenSubjects) {
+              if (countPicked >= targetTotal) break;
+              if (idx < buckets[s].length) {
+                pickedBySubject[s].push(buckets[s][idx]);
+                countPicked++;
+                addedInRound = true;
+              }
+            }
+            if (!addedInRound) break;
+            idx++;
+          }
+
+          const active = chosenSubjects.filter((s) => pickedBySubject[s].length > 0);
+          active.forEach((s) => {
+            sessionQuestions[s] = shuffleArray(pickedBySubject[s]);
+          });
+
+          state.activeSubjects = active;
+          state.totalDurationSeconds = 35 * 60; // Strictly 35 minutes
+          state.remainingSeconds = 35 * 60;
+        }
+
+        if (state.activeSubjects.length === 0) {
+          showToast("No questions available to start the exam.", "error");
+          return;
+        }
+
+        state.currentSubject = state.activeSubjects[0];
+        state.currentIndexBySubject = {};
+        state.answers = {};
+        state.activeSubjects.forEach((subj) => {
+          state.currentIndexBySubject[subj] = 0;
+          state.answers[subj] = new Array(sessionQuestions[subj].length).fill(null);
+        });
+
+        // Populate Candidate Header Info
+        document.getElementById("display-candidate-name").textContent = state.candidateName;
+        const modeTag = state.mode === "quick" ? "QUICK 50 (35m)" : "CUSTOM PRACTICE";
+        document.getElementById("display-subject-combo").textContent =
+          `${modeTag} • ${state.activeSubjects.map((s) => s.slice(0, 3).toUpperCase()).join(" • ")}`;
+
+        const parts = state.candidateName.split(/\s+/);
+        const initials =
+          parts.length >= 2
+            ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
+            : state.candidateName.slice(0, 2).toUpperCase();
+        document.getElementById("candidate-initials").textContent = initials;
+
+        setupScreen.classList.remove("active");
+        resultScreen.classList.remove("active");
+        examScreen.classList.add("active");
+        setHeaderDashboardVisibility(true);
+
+        renderSubjectTabs();
+        renderCurrentQuestion();
+        startCountdownTimer();
+      });
+
+      /* ======================================================================
+         TIMER LOGIC
+         ====================================================================== */
+      function startCountdownTimer() {
+        clearInterval(state.timerInterval);
+        timerBox.classList.remove("warning");
+        timerDisplay.textContent = formatTime(state.remainingSeconds);
+
+        state.timerInterval = setInterval(() => {
+          state.remainingSeconds--;
+          if (state.remainingSeconds <= 300) {
+            timerBox.classList.add("warning");
+          }
+          if (state.remainingSeconds <= 0) {
+            state.remainingSeconds = 0;
+            timerDisplay.textContent = "00:00";
+            clearInterval(state.timerInterval);
+            finalizeAndGradeExam();
+          } else {
+            timerDisplay.textContent = formatTime(state.remainingSeconds);
+          }
+        }, 1000);
+      }
+
+      /* ======================================================================
+         EXAM RENDERING (TABS, QUESTION, OPTIONS, NAVIGATOR GRID)
+         ====================================================================== */
+      function renderSubjectTabs() {
+        subjectTabsBar.innerHTML = "";
+        state.activeSubjects.forEach((subj) => {
+          const total = sessionQuestions[subj].length;
+          const answered = state.answers[subj].filter((a) => a !== null).length;
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "subject-tab" + (subj === state.currentSubject ? " active" : "");
+          btn.setAttribute("role", "tab");
+          btn.setAttribute("aria-selected", subj === state.currentSubject ? "true" : "false");
+          btn.innerHTML = `
+            <span>${subj}</span>
+            <span class="tab-progress-badge">${answered}/${total}</span>
+          `;
+          btn.addEventListener("click", () => {
+            state.currentSubject = subj;
+            renderSubjectTabs();
+            renderCurrentQuestion();
+          });
+          subjectTabsBar.appendChild(btn);
+        });
+      }
+
+      function resolvePassageHtml(qObj) {
+        if (qObj.passage) return qObj.passage;
+        if (
+          qObj.passageKey &&
+          rawBankData &&
+          rawBankData.passages &&
+          rawBankData.passages[qObj.passageKey]
+        ) {
+          return rawBankData.passages[qObj.passageKey];
+        }
+        return null;
+      }
+
+      function renderCurrentQuestion() {
+        const subj = state.currentSubject;
+        const questions = sessionQuestions[subj];
+        const idx = state.currentIndexBySubject[subj];
+        const qObj = questions[idx];
+        const selectedOption = state.answers[subj][idx];
+
+        const qBodyEl = document.querySelector(".question-body");
+        if (qBodyEl) {
+          qBodyEl.classList.remove("animating");
+          void qBodyEl.offsetWidth; // trigger reflow for smooth transition
+          qBodyEl.classList.add("animating");
+        }
+
+        qNumberLabel.textContent = `${subj} — Question ${idx + 1} of ${questions.length}`;
+        qTopicLabel.textContent = qObj.topic || "General";
+
+        const passageHtml = resolvePassageHtml(qObj);
+        if (passageHtml) {
+          qPassageBox.style.display = "block";
+          qPassageBox.innerHTML = `<strong>Comprehension Passage:</strong><br>${passageHtml}`;
+        } else {
+          qPassageBox.style.display = "none";
+          qPassageBox.innerHTML = "";
+        }
+        qText.innerHTML = qObj.question;
+
+        const letters = ["A", "B", "C", "D"];
+        qOptions.innerHTML = "";
+        qObj.options.forEach((optText, optIdx) => {
+          const label = document.createElement("label");
+          label.className = "option-item" + (selectedOption === optIdx ? " selected" : "");
+          label.innerHTML = `
+            <input type="radio" name="cbt-option" value="${optIdx}" ${
+            selectedOption === optIdx ? "checked" : ""
+          } />
+            <span class="option-key">${letters[optIdx] || optIdx + 1}.</span>
+            <span class="option-label-text">${optText}</span>
+          `;
+          label.addEventListener("click", () => {
+            selectOption(optIdx);
+          });
+          qOptions.appendChild(label);
+        });
+
+        // Render LaTeX math expressions inside passage, question text, and options
+        renderMath(document.querySelector(".question-body"));
+
+        const isFirstOverall = state.activeSubjects.indexOf(subj) === 0 && idx === 0;
+        const isLastOverall =
+          state.activeSubjects.indexOf(subj) === state.activeSubjects.length - 1 &&
+          idx === questions.length - 1;
+
+        prevBtn.disabled = isFirstOverall;
+        nextBtn.disabled = isLastOverall;
+
+        renderNavigatorGrid();
+      }
+
+      function selectOption(optIdx) {
+        if (state.isSubmitted) return;
+        const subj = state.currentSubject;
+        const idx = state.currentIndexBySubject[subj];
+        if (!sessionQuestions[subj][idx].options[optIdx]) return;
+        state.answers[subj][idx] = optIdx;
+        renderSubjectTabs();
+        renderCurrentQuestion();
+      }
+
+      function renderNavigatorGrid() {
+        const subj = state.currentSubject;
+        const questions = sessionQuestions[subj];
+        const currentIdx = state.currentIndexBySubject[subj];
+        const subjAnswers = state.answers[subj];
+
+        const answeredCount = subjAnswers.filter((a) => a !== null).length;
+        navSubjectTitle.textContent = subj;
+        navAnsweredCount.textContent = `${answeredCount}/${questions.length} Answered`;
+
+        navigatorGrid.innerHTML = "";
+        questions.forEach((_, i) => {
+          const numBtn = document.createElement("button");
+          numBtn.type = "button";
+          numBtn.className = "nav-num-btn";
+          if (subjAnswers[i] !== null) numBtn.classList.add("answered");
+          if (i === currentIdx) numBtn.classList.add("current");
+          numBtn.textContent = i + 1;
+          numBtn.setAttribute("aria-label", `Go to question ${i + 1}`);
+          numBtn.addEventListener("click", () => {
+            state.currentIndexBySubject[subj] = i;
+            renderCurrentQuestion();
+          });
+          navigatorGrid.appendChild(numBtn);
+        });
+      }
+
+      function goNextQuestion() {
+        const subj = state.currentSubject;
+        const questions = sessionQuestions[subj];
+        const idx = state.currentIndexBySubject[subj];
+
+        if (idx < questions.length - 1) {
+          state.currentIndexBySubject[subj] = idx + 1;
+          renderCurrentQuestion();
+        } else {
+          const subjPos = state.activeSubjects.indexOf(subj);
+          if (subjPos < state.activeSubjects.length - 1) {
+            state.currentSubject = state.activeSubjects[subjPos + 1];
+            renderSubjectTabs();
+            renderCurrentQuestion();
+          }
+        }
+      }
+
+      function goPrevQuestion() {
+        const subj = state.currentSubject;
+        const idx = state.currentIndexBySubject[subj];
+
+        if (idx > 0) {
+          state.currentIndexBySubject[subj] = idx - 1;
+          renderCurrentQuestion();
+        } else {
+          const subjPos = state.activeSubjects.indexOf(subj);
+          if (subjPos > 0) {
+            const prevSubj = state.activeSubjects[subjPos - 1];
+            state.currentSubject = prevSubj;
+            state.currentIndexBySubject[prevSubj] = sessionQuestions[prevSubj].length - 1;
+            renderSubjectTabs();
+            renderCurrentQuestion();
+          }
+        }
+      }
+
+      prevBtn.addEventListener("click", goPrevQuestion);
+      nextBtn.addEventListener("click", goNextQuestion);
+
+      /* ======================================================================
+         SUBMIT CONFIRMATION MODAL & GRADING ENGINE
+         ====================================================================== */
+      function openSubmitModal() {
+        if (state.isSubmitted) return;
+        let totalQuestions = 0;
+        let totalAnswered = 0;
+
+        state.activeSubjects.forEach((subj) => {
+          totalQuestions += sessionQuestions[subj].length;
+          totalAnswered += state.answers[subj].filter((a) => a !== null).length;
+        });
+
+        modalAnsweredCount.textContent = totalAnswered;
+        modalUnansweredCount.textContent = totalQuestions - totalAnswered;
+        submitModal.classList.add("open");
+      }
+
+      submitExamBtn.addEventListener("click", openSubmitModal);
+      cancelSubmitBtn.addEventListener("click", () => {
+        submitModal.classList.remove("open");
+      });
+
+      confirmSubmitBtn.addEventListener("click", () => {
+        submitModal.classList.remove("open");
+        finalizeAndGradeExam();
+      });
+
+      function finalizeAndGradeExam() {
+        if (state.isSubmitted) return;
+        state.isSubmitted = true;
+        clearInterval(state.timerInterval);
+        document.getElementById("calc-widget").classList.remove("open");
+
+        let totalCorrect = 0;
+        let totalQuestions = 0;
+        let scaledTotal = 0;
+        const maxScaled = state.activeSubjects.length * 100;
+        const topicDelta = {};
+
+        const breakdownGrid = document.getElementById("breakdown-grid");
+        breakdownGrid.innerHTML = "";
+
+        state.activeSubjects.forEach((subj) => {
+          const questions = sessionQuestions[subj];
+          const userAns = state.answers[subj];
+          let subjCorrect = 0;
+
+          questions.forEach((q, idx) => {
+            const isRight = userAns[idx] === q.answer;
+            if (isRight) subjCorrect++;
+
+            const topicName = q.topic || "General";
+            const key = `${subj}::${topicName}`;
+            if (!topicDelta[key]) {
+              topicDelta[key] = { subject: subj, topic: topicName, correct: 0, total: 0 };
+            }
+            topicDelta[key].total += 1;
+            if (isRight) topicDelta[key].correct += 1;
+          });
+
+          totalCorrect += subjCorrect;
+          totalQuestions += questions.length;
+
+          const subjScaled100 = Math.round((subjCorrect / questions.length) * 100);
+          scaledTotal += subjScaled100;
+
+          const card = document.createElement("div");
+          card.className = "subject-score-card";
+          card.innerHTML = `
+            <h4>${subj}</h4>
+            <div class="score-line">
+              <span>Raw: ${subjCorrect} / ${questions.length}</span>
+              <strong>${subjScaled100} / 100</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: ${subjScaled100}%"></div>
+            </div>
+          `;
+          breakdownGrid.appendChild(card);
+        });
+
+        const percentage =
+          totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0;
+        const elapsedSeconds = Math.max(0, state.totalDurationSeconds - state.remainingSeconds);
+        const usedMins = Math.floor(elapsedSeconds / 60);
+        const usedSecs = elapsedSeconds % 60;
+
+        recordExamAttempt({
+          candidateName: state.candidateName,
+          mode: state.mode,
+          subjects: state.activeSubjects.slice(),
+          totalCorrect,
+          totalQuestions,
+          percentage,
+          topicDelta
+        });
+
+        document.getElementById("res-candidate-name").textContent = state.candidateName;
+        document.getElementById("res-reg-combo").textContent =
+          `Mode: ${state.mode === "quick" ? "35-Min Quick Random CBT" : "Custom Practice"} • Subjects: ${state.activeSubjects.join(", ")}`;
+        document.getElementById("res-scaled-label").textContent =
+          state.activeSubjects.length === 4 ? "UTME Scaled Score" : `Scaled Score (${state.activeSubjects.length} Subjects)`;
+        document.getElementById("res-jamb-score").textContent = `${scaledTotal} / ${maxScaled}`;
+        document.getElementById("res-raw-score").textContent = `${totalCorrect} / ${totalQuestions}`;
+        document.getElementById("res-percentage").textContent = `${percentage}%`;
+        document.getElementById("res-time-used").textContent = `${usedMins}m ${usedSecs}s`;
+
+        const remarkEl = document.getElementById("res-remark");
+        if (percentage >= 75) {
+          remarkEl.textContent = "Distinction (Merit Ready)";
+          remarkEl.style.color = "var(--jamb-green)";
+        } else if (percentage >= 60) {
+          remarkEl.textContent = "Very Good (Competitive)";
+          remarkEl.style.color = "var(--jamb-green)";
+        } else if (percentage >= 45) {
+          remarkEl.textContent = "Credit Pass";
+          remarkEl.style.color = "var(--jamb-gold)";
+        } else {
+          remarkEl.textContent = "Needs More Practice";
+          remarkEl.style.color = "var(--jamb-red)";
+        }
+
+        renderDetailedReview();
+
+        examScreen.classList.remove("active");
+        resultScreen.classList.add("active");
+        setHeaderDashboardVisibility(true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderDetailedReview() {
+        const reviewContainer = document.getElementById("review-container");
+        reviewContainer.innerHTML = "";
+        const letters = ["A", "B", "C", "D"];
+
+        state.activeSubjects.forEach((subj) => {
+          const questions = sessionQuestions[subj];
+          const userAns = state.answers[subj];
+
+          const block = document.createElement("div");
+          block.className = "review-subject-block";
+
+          const subjCorrect = questions.reduce(
+            (acc, q, i) => acc + (userAns[i] === q.answer ? 1 : 0),
+            0
+          );
+
+          block.innerHTML = `
+            <div class="review-subject-heading">
+              <span>${subj} — Detailed Corrections</span>
+              <span>${subjCorrect} / ${questions.length} Correct</span>
+            </div>
+          `;
+
+          questions.forEach((q, idx) => {
+            const chosen = userAns[idx];
+            const isCorrect = chosen === q.answer;
+            const statusClass = chosen === null ? "unanswered" : isCorrect ? "correct" : "wrong";
+            const statusLabel =
+              chosen === null ? "Not Answered" : isCorrect ? "Correct" : "Incorrect";
+
+            const card = document.createElement("div");
+            card.className =
+              "review-card " + (chosen === null ? "" : isCorrect ? "correct" : "wrong");
+
+            const optionsHtml = q.options
+              .map((opt, optIdx) => {
+                let cls = "rev-opt";
+                let tag = "";
+                if (optIdx === q.answer) {
+                  cls += " is-correct";
+                  tag = " ✓ (Correct Answer)";
+                } else if (optIdx === chosen && !isCorrect) {
+                  cls += " is-user-wrong";
+                  tag = " ✗ (Your Choice)";
+                }
+                return `<div class="${cls}"><strong>${letters[optIdx] || optIdx + 1}.</strong> ${opt}${tag}</div>`;
+              })
+              .join("");
+
+            card.innerHTML = `
+              <div class="review-q-top">
+                <strong>Question ${idx + 1} (${q.topic || "General"})</strong>
+                <span class="status-badge ${statusClass}">${statusLabel}</span>
+              </div>
+              <p style="font-weight:600; margin-bottom:8px;">${q.question}</p>
+              <div class="review-options">${optionsHtml}</div>
+              <div class="explanation-box">
+                <strong>Explanation:</strong> ${q.explanation || "No explanation provided."}
+              </div>
+            `;
+            block.appendChild(card);
+          });
+
+          reviewContainer.appendChild(block);
+        });
+
+        // Render LaTeX math expressions in all review questions, options & explanations
+        renderMath(reviewContainer);
+      }
+
+      const toggleReviewBtn = document.getElementById("toggle-review-btn");
+      const reviewContainerEl = document.getElementById("review-container");
+      toggleReviewBtn.addEventListener("click", () => {
+        const isHidden = reviewContainerEl.style.display === "none";
+        reviewContainerEl.style.display = isHidden ? "block" : "none";
+        toggleReviewBtn.textContent = isHidden
+          ? "Hide Detailed Corrections"
+          : "Show Detailed Corrections";
+      });
+
+      document.getElementById("retake-exam-btn").addEventListener("click", () => {
+        reviewContainerEl.style.display = "block";
+        toggleReviewBtn.textContent = "Hide Detailed Corrections";
+        goToDashboardImmediate();
+      });
+
+      /* ======================================================================
+         JAMB KEYBOARD SHORTCUTS (A, B, C, D, N, P, S)
+         ====================================================================== */
+      document.addEventListener("keydown", (e) => {
+        if (!examScreen.classList.contains("active") || state.isSubmitted) return;
+        if (leaveModal.classList.contains("open")) {
+          if (e.key === "Escape") leaveModal.classList.remove("open");
+          return;
+        }
+        if (submitModal.classList.contains("open")) {
+          if (e.key === "Escape") submitModal.classList.remove("open");
+          return;
+        }
+        if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+        const key = e.key.toUpperCase();
+        if (key === "A") selectOption(0);
+        else if (key === "B") selectOption(1);
+        else if (key === "C") selectOption(2);
+        else if (key === "D") selectOption(3);
+        else if (key === "N" || e.key === "ArrowRight") goNextQuestion();
+        else if (key === "P" || e.key === "ArrowLeft") goPrevQuestion();
+        else if (key === "S") openSubmitModal();
+      });
+
+      /* ======================================================================
+         ON-SCREEN SCIENTIFIC CALCULATOR LOGIC
+         ====================================================================== */
+      const calcWidget = document.getElementById("calc-widget");
+      const calcScreen = document.getElementById("calc-screen");
+      const calcHistory = document.getElementById("calc-history");
+      let calcExpr = "";
+
+      document.getElementById("toggle-calc-btn").addEventListener("click", () => {
+        calcWidget.classList.toggle("open");
+      });
+
+      document.getElementById("close-calc-btn").addEventListener("click", () => {
+        calcWidget.classList.remove("open");
+      });
+
+      function safeEvalExpression(expr) {
+        const sanitized = expr.replace(/[^0-9+\-*/().]/g, "");
+        if (!sanitized) return 0;
+        const result = Function('"use strict"; return (' + sanitized + ")")();
+        if (!Number.isFinite(result)) throw new Error("Math Error");
+        return Math.round(result * 1e10) / 1e10;
+      }
+
+      document.querySelectorAll(".calc-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.dataset.val;
+          const action = btn.dataset.action;
+          const fn = btn.dataset.fn;
+
+          try {
+            if (val !== undefined) {
+              if (calcScreen.value === "0" && val !== ".") {
+                calcExpr = val;
+              } else {
+                calcExpr += val;
+              }
+              calcScreen.value = calcExpr;
+            } else if (action === "clear") {
+              calcExpr = "";
+              calcHistory.textContent = "";
+              calcScreen.value = "0";
+            } else if (action === "back") {
+              calcExpr = calcExpr.slice(0, -1);
+              calcScreen.value = calcExpr || "0";
+            } else if (action === "equals") {
+              if (!calcExpr) return;
+              const res = safeEvalExpression(calcExpr);
+              calcHistory.textContent = calcExpr + " =";
+              calcExpr = String(res);
+              calcScreen.value = calcExpr;
+            } else if (fn) {
+              const currentNum = parseFloat(calcExpr || calcScreen.value || "0");
+              let res = 0;
+              if (fn === "sin") res = Math.sin((currentNum * Math.PI) / 180);
+              else if (fn === "cos") res = Math.cos((currentNum * Math.PI) / 180);
+              else if (fn === "tan") res = Math.tan((currentNum * Math.PI) / 180);
+              else if (fn === "sqrt") {
+                if (currentNum < 0) throw new Error("Invalid Input");
+                res = Math.sqrt(currentNum);
+              } else if (fn === "sq") {
+                res = currentNum * currentNum;
+              } else if (fn === "log") {
+                if (currentNum <= 0) throw new Error("Invalid Input");
+                res = Math.log10(currentNum);
+              }
+              res = Math.round(res * 1e8) / 1e8;
+              calcHistory.textContent = `${fn}(${currentNum}) =`;
+              calcExpr = String(res);
+              calcScreen.value = calcExpr;
+            }
+          } catch (err) {
+            calcScreen.value = "Error";
+            calcExpr = "";
+          }
+        });
+      });
+
+      /* ======================================================================
+         INITIALIZE APP
+         ====================================================================== */
+      // Ensure the Setup Dashboard is the only visible screen on initial load
+      examScreen.classList.remove("active");
+      resultScreen.classList.remove("active");
+      setupScreen.classList.add("active");
+      setHeaderDashboardVisibility(false);
+
+      renderProgressDashboard();
+      loadQuestionBank();
+    })();
+  </script>
+</body>
+</html>
