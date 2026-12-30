@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "passages": {},
+  "subjects": {
+    "Chemistry": [
+      {
+        "topic": "Electrochemistry",
+        "question": "During the electrolysis of dilute copper(II) sulphate solution using platinum electrodes, the main reaction at the anode is:",
+        "options": [
+          "Deposition of copper metal",
+          "Evolution of oxygen gas",
+          "Evolution of hydrogen gas",
+          "Dissolution of the platinum anode"
+        ],
+        "answer": 1,
+        "explanation": "In dilute $\\text{CuSO}_4$ solution, hydroxide ions ($\\text{OH}^-$) are preferentially discharged over sulphate ions ($\\text{SO}_4^{2-}$) at the inert platinum anode: $4\\text{OH}^- \\rightarrow 2\\text{H}_2\\text{O} + \\text{O}_2 + 4e^-$, evolving oxygen gas."
+      },
+      {
+        "topic": "Periodic Table & Periodicity",
+        "question": "Which of the following elements has the highest first ionization energy?",
+        "options": [
+          "Sodium",
+          "Magnesium",
+          "Aluminium",
+          "Chlorine"
+        ],
+        "answer": 3,
+        "explanation": "Ionization energy generally increases across a period from left to right due to increasing nuclear charge and decreasing atomic radius. Chlorine, being on the far right of Period 3, has the highest first ionization energy among the options."
+      },
+      {
+        "topic": "Chemical Equilibrium",
+        "question": "For the endothermic reaction $\\text{N}_2\\text{O}_{4(g)} \\rightleftharpoons 2\\text{NO}_{2(g)}$, an increase in temperature will:",
+        "options": [
+          "Shift the equilibrium position to the left",
+          "Shift the equilibrium position to the right",
+          "Have no effect on the equilibrium position",
+          "Decrease the equilibrium constant $K_c$"
+        ],
+        "answer": 1,
+        "explanation": "According to Le Chatelier's principle, increasing the temperature of an endothermic reaction ($\\Delta H > 0$) causes the system to shift in the forward direction (to the right) to absorb excess heat."
+      },
+      {
+        "topic": "Stoichiometry & Mole Concept",
+        "question": "What volume of oxygen at s.t.p. is required for the complete combustion of $2.0\\text{ dm}^3$ of propane ($\\text{C}_3\\text{H}_8$) gas?",
+        "options": [
+          "$2.0\\text{ dm}^3$",
+          "$5.0\\text{ dm}^3$",
+          "$10.0\\text{ dm}^3$",
+          "$22.4\\text{ dm}^3$"
+        ],
+        "answer": 2,
+        "explanation": "The balanced chemical equation is $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$. By Gay-Lussac's Law of Combining Volumes, $1\\text{ volume}$ of propane requires $5\\text{ volumes}$ of oxygen. Therefore, $2.0\\text{ dm}^3 \\times 5 = 10.0\\text{ dm}^3$ of $\\text{O}_2$."
+      },
+      {
+        "topic": "Separation Techniques",
+        "question": "Which technique is best suited to separate a mixture of two miscible liquids with boiling points $78^\\circ\\text{C}$ and $100^\\circ\\text{C}$?",
+        "options": [
+          "Simple distillation",
+          "Fractional distillation",
+          "Filtration",
+          "Evaporation"
+        ],
+        "answer": 1,
+        "explanation": "Fractional distillation is used to separate miscible liquids whose boiling points differ by less than $40^\\circ\\text{C}$ to $50^\\circ\\text{C}$ using a fractionating column."
+      },
+      {
+        "topic": "Rates of Chemical Reactions",
+        "question": "Adding a catalyst to a chemical system increases the rate of reaction by:",
+        "options": [
+          "Increasing the activation energy",
+          "Lowering the activation energy",
+          "Increasing the enthalpy change $\\Delta H$",
+          "Increasing the total number of molecular collisions"
+        ],
+        "answer": 1,
+        "explanation": "A catalyst provides an alternative reaction pathway with a lower activation energy ($E_a$), allowing a larger fraction of reactant molecules to possess sufficient energy to react upon collision."
+      },
+      {
+        "topic": "Radioactivity & Nuclear Chemistry",
+        "question": "When a radioactive nucleus emits a beta particle ($\\beta^-$), its atomic mass number:",
+        "options": [
+          "Decreases by 4",
+          "Increases by 1",
+          "Remains unchanged",
+          "Decreases by 2"
+        ],
+        "answer": 2,
+        "explanation": "Beta decay involves a neutron converting into a proton and an electron ($\\beta^-$ particle). The mass number ($A$) remains unchanged, while the atomic number ($Z$) increases by 1."
+      },
+      {
+        "topic": "Metals & Extraction",
+        "question": "In the blast furnace extraction of iron, limestone ($\\text{CaCO}_3$) is added primarily to:",
+        "options": [
+          "Act as a reducing agent",
+          "Remove acidic impurities like silica as slag",
+          "Oxidize iron ore to haematite",
+          "Lower the furnace operating temperature"
+        ],
+        "answer": 1,
+        "explanation": "Limestone decomposes on heating to form $\\text{CaO}$ and $\\text{CO}_2$. Quicklime ($\\text{CaO}$) reacts with silica ($\\text{SiO}_2$) impurities to form molten calcium silicate slag ($\\text{CaSiO}_3$), which floats on top of molten iron."
+      },
+      {
+        "topic": "Water & Solubility",
+        "question": "Temporary hardness of water is caused by the presence of dissolved:",
+        "options": [
+          "$\\text{CaSO}_4$",
+          "$\\text{MgSO}_4$",
+          "$\\text{Ca(HCO}_3)_2$",
+          "$\\text{CaCl}_2$"
+        ],
+        "answer": 2,
+        "explanation": "Temporary hardness is caused by dissolved hydrogen carbonates of calcium and magnesium, $\\text{Ca(HCO}_3)_2$ and $\\text{Mg(HCO}_3)_2$, which decompose on boiling to form insoluble carbonates."
+      },
+      {
+        "topic": "Non-Metals & Their Compounds",
+        "question": "Haber process for the synthesis of ammonia operates under optimal conditions of:",
+        "options": [
+          "Low pressure and high temperature",
+          "High pressure, moderate temperature, and an iron catalyst",
+          "Low pressure, low temperature, and a platinum catalyst",
+          "High pressure and high temperature without catalyst"
+        ],
+        "answer": 1,
+        "explanation": "The Haber process ($\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$, $\\Delta H < 0$) uses high pressure ($\u0007pprox 200\\text{ atm}$), moderate temperature ($\u0007pprox 450^\\circ\\text{C}$), and a finely divided iron catalyst to maximize both yield and reaction rate."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Which of the following functional groups is present in alkanoates (esters)?",
+        "options": [
+          "$-\\text{COOH}$",
+          "$-\\text{CHO}$",
+          "$-\\text{COO}-$",
+          "$-\\text{OH}$"
+        ],
+        "answer": 2,
+        "explanation": "Alkanoates (esters) contain the ester linkage functional group $-\\text{COO}-$, formed by condensation between a carboxylic acid and an alcohol."
+      },
+      {
+        "topic": "Acid-Base Titration",
+        "question": "The suitable indicator for the titration of a weak acid (e.g. $\\text{CH}_3\\text{COOH}$) against a strong base (e.g. $\\text{NaOH}$) is:",
+        "options": [
+          "Methyl orange",
+          "Phenolphthalein",
+          "Litmus solution",
+          "Methyl red"
+        ],
+        "answer": 1,
+        "explanation": "The equivalence point of a weak acid–strong base titration occurs at an alkaline pH (8–10) due to anion hydrolysis. Phenolphthalein (pH range 8.3–10.0) changes colour sharply at this equivalence point."
+      },
+      {
+        "topic": "Electrochemistry",
+        "question": "How many Faraday ($F$) of electricity are required to deposit $108\\text{ g}$ of silver from a silver nitrate solution? [$\\text{Ag} = 108\\text{ g/mol}$]",
+        "options": [
+          "$0.5\\text{ F}$",
+          "$1.0\\text{ F}$",
+          "$2.0\\text{ F}$",
+          "$4.0\\text{ F}$"
+        ],
+        "answer": 1,
+        "explanation": "The reduction half-reaction is $\\text{Ag}^+ + e^- \\rightarrow \\text{Ag}$. 1 mole of $\\text{Ag}$ ($108\\text{ g}$) requires 1 mole of electrons ($1\\text{ Faraday}$). Thus, depositing $108\\text{ g}$ requires $1.0\\text{ F}$."
+      },
+      {
+        "topic": "Atomic Structure",
+        "question": "An atom with electronic configuration $1s^2 2s^2 2p^6 3s^2 3p^4$ belongs to Group _____ and Period _____ of the Periodic Table.",
+        "options": [
+          "Group 4, Period 3",
+          "Group 6, Period 3",
+          "Group 6, Period 4",
+          "Group 3, Period 6"
+        ],
+        "answer": 1,
+        "explanation": "The highest principal quantum number is $n = 3$ (Period 3). The valence electrons in the 3rd shell total $2 + 4 = 6$ electrons (Group 6 / Group 16)."
+      },
+      {
+        "topic": "Polymers & Plastics",
+        "question": "Which of the following polymers is a synthetic addition polymer?",
+        "options": [
+          "Nylon-6,6",
+          "Polyethene",
+          "Terylene",
+          "Starch"
+        ],
+        "answer": 1,
+        "explanation": "Polyethene is formed by addition polymerization of ethene monomers without loss of small molecules. Nylon-6,6 and Terylene are condensation polymers, while starch is a natural polymer."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "The primary cause of global warming is the excessive concentration of which greenhouse gas in the atmosphere?",
+        "options": [
+          "Sulphur dioxide",
+          "Carbon dioxide",
+          "Chlorofluorocarbons",
+          "Nitrogen gas"
+        ],
+        "answer": 1,
+        "explanation": "Carbon dioxide ($\\text{CO}_2$) is the predominant greenhouse gas emitted by fossil fuel combustion, trapping thermal infrared radiation in the lower atmosphere."
+      },
+      {
+        "topic": "Solutions & Solubility",
+        "question": "A solution that holds maximum solute at a given temperature in the presence of undissolved solute is said to be:",
+        "options": [
+          "Unsaturated",
+          "Saturated",
+          "Supersaturated",
+          "Concentrated"
+        ],
+        "answer": 1,
+        "explanation": "A saturated solution is one in dynamic equilibrium with undissolved solute, holding the maximum dissolved concentration at that specific temperature."
+      },
+      {
+        "topic": "Stoichiometry & Mole Concept",
+        "question": "What is the empirical formula of a compound containing $40\\%$ carbon, $6.7\\%$ hydrogen, and $53.3\\%$ oxygen by mass? [$\\text{C}=12, \\text{H}=1, \\text{O}=16$]",
+        "options": [
+          "$\\text{CHO}$",
+          "$\\text{CH}_2\\text{O}$",
+          "$\\text{C}_2\\text{H}_4\\text{O}_2$",
+          "$\\text{CH}_3\\text{O}$"
+        ],
+        "answer": 1,
+        "explanation": "Moles: $\\text{C} = \\frac{40}{12} = 3.33$, $\\text{H} = \\frac{6.7}{1} = 6.7$, $\\text{O} = \\frac{53.3}{16} = 3.33$. Dividing by $3.33$ yields molar ratio $\\text{C}:\\text{H}:\\text{O} = 1:2:1$, giving empirical formula $\\text{CH}_2\\text{O}$."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Fermentation of glucose using yeast enzymes yields ethanol and which gas?",
+        "options": [
+          "Oxygen",
+          "Hydrogen",
+          "Carbon dioxide",
+          "Methane"
+        ],
+        "answer": 2,
+        "explanation": "Zymase enzyme in yeast breaks down glucose into ethanol and carbon dioxide gas: $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2(g)$."
+      },
+      {
+        "topic": "Kinetic Theory of Matter",
+        "question": "Which state of matter exhibits fixed volume but takes the shape of its container?",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "Plasma"
+        ],
+        "answer": 1,
+        "explanation": "Liquids have definite volume due to cohesive intermolecular forces, but lack a rigid shape, allowing them to take the shape of whatever vessel holds them."
+      }
+    ]
+  }
+}
