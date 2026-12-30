@@ -485,6 +485,366 @@
         ],
         "answer": 1,
         "explanation": "Liquids have definite volume due to cohesive intermolecular forces, but lack a rigid shape, allowing them to take the shape of whatever vessel holds them."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Environmental pollution is worsened by the release from automobile exhausts of",
+        "options": [
+          "water vapour",
+          "steam",
+          "smoke",
+          "heavy metals"
+        ],
+        "answer": 3,
+        "explanation": "Automobile exhausts (especially using leaded fuel or worn engine parts) emit toxic heavy metals like lead as well as particulate matter into the atmosphere."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "A consequence of global warming is",
+        "options": [
+          "air pollution",
+          "water pollution",
+          "increased humidity",
+          "flooding"
+        ],
+        "answer": 3,
+        "explanation": "Global warming causes thermal expansion of oceans and melting of polar ice caps and glaciers, leading to rising sea levels and widespread coastal flooding."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "What is the best method to disperse crude oil spilled into lakes and rivers?",
+        "options": [
+          "Allowing it to evaporate naturally",
+          "Adding organic solvents",
+          "Driving ships repeatedly across the area",
+          "Applying detergents"
+        ],
+        "answer": 3,
+        "explanation": "Detergents act as emulsifying agents that break up large crude oil slicks into fine droplets, dispersing them into the water column for faster microbial degradation."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Overusing agricultural chemicals mainly contaminates",
+        "options": [
+          "the upper atmosphere",
+          "outer space",
+          "freshwater bodies",
+          "deep rock layers"
+        ],
+        "answer": 2,
+        "explanation": "Rainfall and surface runoff wash excessive agricultural fertilizers and pesticides into nearby streams, rivers, and lakes, causing freshwater pollution and eutrophication."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which pollutant can spread across air, water, and soil simultaneously?",
+        "options": [
+          "Carbon(II) oxide",
+          "Noise",
+          "Sulphur(IV) oxide",
+          "Smoke"
+        ],
+        "answer": 2,
+        "explanation": "Sulphur(IV) oxide ($\\text{SO}_2$) pollutes the air directly, dissolves in atmospheric water to form acid rain, and subsequently washes into soil and water bodies, altering their pH."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "What represents the primary pollutant affecting Nigeria's marine waters?",
+        "options": [
+          "Industrial pesticides",
+          "Domestic sewage",
+          "Crude oil",
+          "Metal scraps"
+        ],
+        "answer": 2,
+        "explanation": "Crude oil spillage from petroleum exploration, pipeline sabotage, and refining activities is the major marine pollutant in Nigeria's coastal and Niger Delta regions."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Solid waste recycling cannot be applied to",
+        "options": [
+          "glass bottles",
+          "metal scraps",
+          "organic waste",
+          "plastic containers"
+        ],
+        "answer": 2,
+        "explanation": "Organic waste (like food scraps and yard waste) undergoes biological decomposition or composting rather than mechanical recycling processes used for glass, metals, and plastics."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "How can you quickly determine pollution levels in a nearby stream?",
+        "options": [
+          "Test for dissolved oxygen",
+          "Measure ammonia concentration",
+          "Check water alkalinity",
+          "Measure carbon(IV) oxide levels"
+        ],
+        "answer": 0,
+        "explanation": "Dissolved Oxygen (DO) and Biochemical Oxygen Demand (BOD) are standard rapid indicators of aquatic health; low DO levels indicate high organic pollution."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which gas is primarily linked to the formation of acid rain?",
+        "options": [
+          "Ozone",
+          "Nitrogen(IV) oxide",
+          "Fluorine",
+          "Carbon(IV) oxide"
+        ],
+        "answer": 1,
+        "explanation": "Nitrogen(IV) oxide ($\\text{NO}_2$) and Sulphur(IV) oxide ($\\text{SO}_2$) react with atmospheric moisture and oxygen to form nitric acid and sulphuric acid, resulting in acid rain."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which toxic component in generator exhaust leads to suffocation?",
+        "options": [
+          "Carbon(IV) oxide",
+          "Nitrogen gas",
+          "Carbon(II) oxide",
+          "Water vapour"
+        ],
+        "answer": 2,
+        "explanation": "Carbon(II) oxide (CO) binds preferentially to haemoglobin in human blood to form carboxyhaemoglobin, preventing oxygen transport and causing rapid asphyxiation."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which substance destroys the atmospheric ozone layer?",
+        "options": [
+          "Carbon(IV) oxide",
+          "Chlorofluorocarbons",
+          "Sulphur(IV) oxide",
+          "Hydrocarbons"
+        ],
+        "answer": 1,
+        "explanation": "Chlorofluorocarbons (CFCs) release free chlorine radicals under UV radiation, which catalytically break down stratospheric ozone ($\\text{O}_3$) molecules."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Why is the release of chlorofluorocarbons into the air dangerous?",
+        "options": [
+          "It traps excess infrared heat",
+          "It corrodes human skin directly",
+          "It lets harmful ultraviolet rays reach Earth",
+          "It makes rainwater strongly acidic"
+        ],
+        "answer": 2,
+        "explanation": "Ozone depletion by CFCs thins the protective ozone shield, allowing dangerous ultraviolet-B (UV-B) radiation to reach Earth's surface."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which waste material is normally excluded from recycling programs?",
+        "options": [
+          "Aluminium cans",
+          "Glass bottles",
+          "Nuclear waste",
+          "Paper products"
+        ],
+        "answer": 2,
+        "explanation": "Nuclear/radioactive waste cannot be recycled through municipal programs due to hazardous radiation; it requires specialized long-term containment and disposal."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "All these processes cause environmental pollution EXCEPT",
+        "options": [
+          "cement manufacturing",
+          "photosynthesis",
+          "ammonia production",
+          "fuel combustion"
+        ],
+        "answer": 1,
+        "explanation": "Photosynthesis is an environmentally beneficial natural process that absorbs carbon dioxide gas and releases oxygen into the atmosphere."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which energy source contributes significantly to the greenhouse effect?",
+        "options": [
+          "Solar power",
+          "Wind energy",
+          "Nuclear power",
+          "Natural gas"
+        ],
+        "answer": 3,
+        "explanation": "Natural gas consists mainly of methane ($\\text{CH}_4$) and liberates carbon dioxide ($\\text{CO}_2$) upon combustion, both of which are potent greenhouse gases."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which gas pair commonly pollutes the air from vehicle exhausts?",
+        "options": [
+          "Carbon(II) oxide and oxygen",
+          "Carbon(IV) oxide and nitrogen",
+          "Nitrogen(II) oxide and carbon(IV) oxide",
+          "Carbon(II) oxide and sulphur(IV) oxide"
+        ],
+        "answer": 2,
+        "explanation": "Automobile combustion produces nitrogen oxides (such as $\\text{NO}$ and $\\text{NO}_2$) alongside carbon dioxide ($\\text{CO}_2$) and carbon monoxide ($\\text{CO}$)."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Passing air sequentially through caustic potash and pyrogallol leaves behind noble gases alongside",
+        "options": [
+          "oxygen and carbon(IV) oxide",
+          "nitrogen and water vapour",
+          "oxygen and nitrogen",
+          "water vapour and carbon(IV) oxide"
+        ],
+        "answer": 1,
+        "explanation": "Caustic potash (KOH) removes carbon dioxide ($\\text{CO}_2$), and alkaline pyrogallol absorbs oxygen ($\\text{O}_2$). The remaining unabsorbed air mixture consists primarily of nitrogen, noble gases, and residual water vapour."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "What compound makes up the scum produced when soap reacts with hard water?",
+        "options": [
+          "Calcium trioxocarbonate(IV)",
+          "Calcium octadecanoate",
+          "Sodium trioxocarbonate(IV)",
+          "Magnesium sulphate"
+        ],
+        "answer": 1,
+        "explanation": "Soap (sodium stearate / sodium octadecanoate) reacts with $\\text{Ca}^{2+}$ ions in hard water to precipitate insoluble calcium octadecanoate (calcium stearate) scum."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "Why is water passed over sand beds during municipal purification?",
+        "options": [
+          "To kill harmful bacteria",
+          "To remove dissolved hardness",
+          "To filter out suspended particles",
+          "To eliminate bad odours"
+        ],
+        "answer": 2,
+        "explanation": "Rapid or slow sand filtration physically traps and removes fine suspended solids, silt, and insoluble precipitates from water."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "What role does chlorine play in town water treatment?",
+        "options": [
+          "Coagulant",
+          "Decolorizer",
+          "Germicide",
+          "Antioxidant"
+        ],
+        "answer": 2,
+        "explanation": "Chlorine gas or hypochlorite is added as a chemical germicide/disinfectant to kill pathogenic bacteria and microorganisms."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "Soap fails to lather well in hard water because it",
+        "options": [
+          "changes the water's surface tension",
+          "reacts to form insoluble calcium and magnesium salts",
+          "is manufactured from animal fats",
+          "decomposes in mineral water"
+        ],
+        "answer": 1,
+        "explanation": "Hard water contains dissolved $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions which precipitate soluble soap molecules as insoluble calcium and magnesium carboxylates."
+      },
+      {
+        "topic": "Acid-Base & Environmental Chemistry",
+        "question": "River water polluted by alkaline industrial effluent will likely show a pH near",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "9"
+        ],
+        "answer": 3,
+        "explanation": "Alkaline solutions have pH values greater than 7. A pH of 9 indicates basic/alkaline water pollution."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "How can temporary hard water be made in a school laboratory?",
+        "options": [
+          "Dissolving calcium chloride in pure water",
+          "Bubbling excess carbon(IV) oxide into limewater",
+          "Mixing calcium hydroxide with distilled water",
+          "Adding washing soda to tap water"
+        ],
+        "answer": 1,
+        "explanation": "Passing excess $\\text{CO}_2$ gas into limewater ($\\text{Ca(OH)}_2$) converts the initial insoluble $\\text{CaCO}_3$ precipitate into soluble calcium hydrogen trioxocarbonate(IV) [$\\text{Ca(HCO}_3)_2$]."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "Softening hard water chemically involves adding",
+        "options": [
+          "insoluble sodium salts that precipitate calcium ions",
+          "soluble sodium compounds that form insoluble calcium precipitates",
+          "soluble calcium salts that dissolve magnesium ions",
+          "insoluble compounds that form clear solutions"
+        ],
+        "answer": 1,
+        "explanation": "Adding soluble sodium compounds such as washing soda ($\\text{Na}_2\\text{CO}_3$) or caustic soda ($\\text{NaOH}$) precipitates dissolved $\\text{Ca}^{2+}$ ions as insoluble $\\text{CaCO}_3$ or $\\text{Ca(OH)}_2$."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "How can permanent water hardness be eliminated?",
+        "options": [
+          "Simple filtration",
+          "Boiling the water",
+          "Adding caustic soda",
+          "Adding slaked lime"
+        ],
+        "answer": 2,
+        "explanation": "Permanent hardness (caused by $\\text{CaSO}_4$ or $\\text{CaCl}_2$) cannot be removed by boiling; adding caustic soda ($\\text{NaOH}$) or washing soda ($\\text{Na}_2\\text{CO}_3$) chemically precipitates the $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which specific element inside CFC molecules breaks down ozone?",
+        "options": [
+          "Carbon",
+          "Fluorine",
+          "Chlorine",
+          "Hydrogen"
+        ],
+        "answer": 2,
+        "explanation": "Chlorine free radicals ($\\text{Cl}^\\bullet$), cleaved from CFC molecules by solar UV radiation, act as catalysts in breaking down ozone ($\\text{O}_3 \\rightarrow \\text{O}_2 + \\text{O}$)."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which gas easily erodes limestone statues and buildings?",
+        "options": [
+          "Ammonia",
+          "Carbon(II) oxide",
+          "Methane",
+          "Sulphur(IV) oxide"
+        ],
+        "answer": 3,
+        "explanation": "Sulphur(IV) oxide ($\\text{SO}_2$) forms sulphurous and sulphuric acid in rain, which reacts with calcium carbonate ($\\text{CaCO}_3$) in limestone, eroding structures."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which toxic gas is converted into harmless products by a car's catalytic converter?",
+        "options": [
+          "Carbon(II) oxide",
+          "Carbon(IV) oxide",
+          "Steam",
+          "Nitrogen"
+        ],
+        "answer": 0,
+        "explanation": "A vehicle's catalytic converter oxidizes highly poisonous carbon(II) oxide (CO) into harmless carbon(IV) oxide ($\\text{CO}_2$)."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which pair of processes releases carbon(IV) oxide back into the atmosphere?",
+        "options": [
+          "Photosynthesis and respiration",
+          "Respiration and fermentation",
+          "Photosynthesis and fermentation",
+          "Photosynthesis only"
+        ],
+        "answer": 1,
+        "explanation": "Both cellular respiration in living organisms and anaerobic fermentation by yeast/microbes release carbon(IV) oxide ($\\text{CO}_2$) as a metabolic byproduct."
+      },
+      {
+        "topic": "Water Chemistry",
+        "question": "Which compound is added during water purification to clump fine suspended dirt together?",
+        "options": [
+          "Chlorine",
+          "Slaked lime",
+          "Potash alum",
+          "Sodium chloride"
+        ],
+        "answer": 2,
+        "explanation": "Potash alum [potassium aluminium sulphate, $\\text{KAl(SO}_4)_2 \\cdot 12\\text{H}_2\\text{O}$] acts as a coagulant/flocculant, causing fine colloidal particles to clump into larger settleable flocs."
       }
     ],
     "Physics": [
