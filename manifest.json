@@ -1,7 +1,6 @@
 {
   "files": [
     "questions.json",
-    "utme_chemistry_chunk1.json",
-    "utme_chemistry_chunk2.json"
+    "utme_master_question_bank.json"
   ]
 }

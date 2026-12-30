@@ -1,0 +1,1463 @@
+{
+  "version": "1.0",
+  "passages": {
+    "life_changer_summary": "Khadija Abubakar Jalli's novel 'The Life Changer' follows Ummi as she narrates her campus experiences and life lessons to her children (Omar, Teemah, Jamila, and Bint) while preparing Omar for university admission.",
+    "english_comp_passage_1": "Decades of industrial expansion without environmental safeguards have severely degraded tropical forest ecosystems. While economic growth provided short-term prosperity, the long-term ecological debt—manifested in soil erosion, loss of biodiversity, and altered microclimates—threatens agricultural sustainability and human wellbeing."
+  },
+  "subjects": {
+    "Chemistry": [
+      {
+        "topic": "Gas Laws",
+        "question": "If pressure ($P$) of a gas is increased while its temperature ($T$) remains constant, what happens to its volume ($V$)?",
+        "options": [
+          "Volume increases",
+          "Volume remains constant",
+          "Volume decreases",
+          "Volume becomes zero"
+        ],
+        "answer": 2,
+        "explanation": "According to Boyle's Law ($P \\propto \\frac{1}{V}$ at constant temperature), increasing the pressure of a fixed mass of gas results in a proportional decrease in volume."
+      },
+      {
+        "topic": "Acid-Base & pH",
+        "question": "If the pH of a substance is 3, what is the concentration of $\\text{H}_3\\text{O}^+$?",
+        "options": [
+          "$1 \\times 10^{-3}\\text{ mol/dm}^3$",
+          "$1 \\times 10^{-4}\\text{ mol/dm}^3$",
+          "$1 \\times 10^3\\text{ mol/dm}^3$",
+          "$3 \\times 10^{-1}\\text{ mol/dm}^3$"
+        ],
+        "answer": 0,
+        "explanation": "pH is defined as $-\\log_{10}[\\text{H}_3\\text{O}^+]$. Therefore, $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}} = 10^{-3} = 1 \\times 10^{-3}\\text{ mol/dm}^3$."
+      },
+      {
+        "topic": "Redox Reactions",
+        "question": "What colour change occurs when potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$) reacts with a reducing agent?",
+        "options": [
+          "Orange to green",
+          "Green to orange",
+          "Red to blue",
+          "Yellow to brown"
+        ],
+        "answer": 0,
+        "explanation": "Potassium dichromate is an oxidizing agent with an orange colour due to $\\text{Cr}_2\\text{O}_7^{2-}$. When reduced to chromium(III) ions ($\\text{Cr}^{3+}$), it changes colour from orange to green."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which oxide pollutant causes irritation of the eyes, nose, and respiratory tract?",
+        "options": [
+          "Carbon monoxide",
+          "Nitrogen oxide",
+          "Sulphur dioxide",
+          "Ozone"
+        ],
+        "answer": 2,
+        "explanation": "Sulphur dioxide ($\\text{SO}_2$) is an acidic gas and major atmospheric pollutant that reacts with moisture on mucous membranes, causing severe irritation to the eyes, nose, and respiratory tract."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "What is the IUPAC name of the compound $\\text{C}_6\\text{H}_5\\text{OH}$?",
+        "options": [
+          "Benzyl alcohol",
+          "Phenol",
+          "Benzene hydroxide",
+          "Hydroxybenzene"
+        ],
+        "answer": 1,
+        "explanation": "The IUPAC name for an aromatic benzene ring attached directly to a hydroxyl group ($\\text{-OH}$) is phenol (also systematically named hydroxybenzene, but IUPAC retains Phenol as the preferred IUPAC name)."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "What is the main product formed when an alkene undergoes hydration in the presence of concentrated $\\text{H}_2\\text{SO}_4$?",
+        "options": [
+          "Alcohol",
+          "Alkane",
+          "Ketone",
+          "Ester"
+        ],
+        "answer": 0,
+        "explanation": "Hydration of an alkene involves the addition of a water molecule across the carbon-carbon double bond in the presence of an acid catalyst (like conc. $\\text{H}_2\\text{SO}_4$), forming an alkanol (alcohol)."
+      },
+      {
+        "topic": "Carbohydrates & Biomolecules",
+        "question": "Acid hydrolysis of maltose produces:",
+        "options": [
+          "Fructose",
+          "Mannose",
+          "Glucose",
+          "Galactose"
+        ],
+        "answer": 2,
+        "explanation": "Maltose is a disaccharide composed of two $\\alpha$-glucose units connected by an $\\alpha(1\\rightarrow 4)$ glycosidic linkage. Complete acid hydrolysis yields two molecules of glucose."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "How many isomers does $\\text{C}_4\\text{H}_{10}$ have?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "explanation": "Butane ($\\text{C}_4\\text{H}_{10}$) has 2 structural isomers: n-butane (butane) and isobutane (2-methylpropane)."
+      },
+      {
+        "topic": "Inorganic Chemistry",
+        "question": "What is formed when calcium reacts with water?",
+        "options": [
+          "Calcium oxide",
+          "Calcium hydroxide",
+          "Calcium carbonate",
+          "Calcium nitrate"
+        ],
+        "answer": 1,
+        "explanation": "Calcium reacts steadily with cold water according to the reaction $\\text{Ca} + 2\\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2 + \\text{H}_2$, producing calcium hydroxide and hydrogen gas."
+      },
+      {
+        "topic": "Chemical Bonding",
+        "question": "What is the hybridization of the central atom in methane ($\\text{CH}_4$)?",
+        "options": [
+          "sp",
+          "sp²",
+          "sp³",
+          "sp³d"
+        ],
+        "answer": 2,
+        "explanation": "The central carbon atom in methane forms 4 single $\\sigma$-bonds arranged tetrahedrally, requiring $\\text{sp}^3$ hybridization."
+      },
+      {
+        "topic": "Metals & Industrial Chemistry",
+        "question": "Why is aluminium used in the construction of airplanes?",
+        "options": [
+          "It is malleable and heavy",
+          "It resists water",
+          "It is light and does not corrode easily",
+          "It is magnetic and shiny"
+        ],
+        "answer": 2,
+        "explanation": "Aluminium has a low density (lightweight) and rapidly forms a protective oxide layer ($\\text{Al}_2\\text{O}_3$) that prevents further corrosion, making it ideal for aircraft construction."
+      },
+      {
+        "topic": "Gas Laws",
+        "question": "Which formula is used to calculate the number of moles using pressure, volume, and temperature?",
+        "options": [
+          "$PV = nRT$",
+          "$V = nRTC$",
+          "$n = \\frac{PV}{RT}$",
+          "$n = \\frac{RT}{PV}$"
+        ],
+        "answer": 2,
+        "explanation": "From the ideal gas law $PV = nRT$, rearranging for the number of moles ($n$) yields $n = \\frac{PV}{RT}$."
+      },
+      {
+        "topic": "Inorganic Chemistry",
+        "question": "Thermal decomposition of potassium nitrate ($\\text{KNO}_3$) produces:",
+        "options": [
+          "Potassium oxide and oxygen",
+          "Potassium nitrite and oxygen",
+          "Potassium nitrate and nitrogen",
+          "Potassium and nitrogen dioxide"
+        ],
+        "answer": 1,
+        "explanation": "Group 1 nitrates (except $\\text{LiNO}_3$) decompose on heating to yield the metal nitrite and oxygen gas: $2\\text{KNO}_3(s) \\rightarrow 2\\text{KNO}_2(s) + \\text{O}_2(g)$."
+      },
+      {
+        "topic": "Redox Reactions",
+        "question": "Which of the following is a redox reaction?",
+        "options": [
+          "$\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$",
+          "$\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$",
+          "$\\text{BaCl}_2 + \\text{Na}_2\\text{SO}_4 \\rightarrow \\text{BaSO}_4 + 2\\text{NaCl}$",
+          "$\\text{AgNO}_3 + \\text{HCl} \\rightarrow \\text{AgCl} + \\text{HNO}_3$"
+        ],
+        "answer": 1,
+        "explanation": "In $\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$, zinc loses electrons (oxidation, $0 \\rightarrow +2$) while copper ions gain electrons (reduction, $+2 \\rightarrow 0$), making it a redox reaction."
+      },
+      {
+        "topic": "Thermodynamics",
+        "question": "For the reaction $2\\text{SO}_{2(g)} + \\text{O}_{2(g)} \\rightarrow 2\\text{SO}_{3(g)}$, the standard heats of formation of $\\text{SO}_{2(g)}$ and $\\text{SO}_{3(g)}$ are $-297\\text{ kJ mol}^{-1}$ and $-396\\text{ kJ mol}^{-1}$ respectively. What is the heat change of the reaction?",
+        "options": [
+          "$-99\\text{ kJ mol}^{-1}$",
+          "$-198\\text{ kJ mol}^{-1}$",
+          "$+198\\text{ kJ mol}^{-1}$",
+          "$+683\\text{ kJ mol}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta H_{\\text{rxn}} = \\sum \\Delta H_f^\\circ(\\text{products}) - \\sum \\Delta H_f^\\circ(\\text{reactants}) = [2(-396)] - [2(-297) + 0] = -792 - (-594) = -198\\text{ kJ mol}^{-1}$."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Which of the following produces effervescence with sodium hydrogen carbonate ($\\text{NaHCO}_3$)?",
+        "options": [
+          "Ethanoic acid",
+          "Ethane",
+          "Bromine water",
+          "Propene"
+        ],
+        "answer": 0,
+        "explanation": "Carboxylic acids like ethanoic acid ($\\text{CH}_3\\text{COOH}$) react with hydrogen carbonates to liberate carbon dioxide gas ($\\text{CO}_2$), producing visible effervescence."
+      },
+      {
+        "topic": "Thermodynamics",
+        "question": "The only factor that affects the internal energy of an ideal gas is:",
+        "options": [
+          "Pressure",
+          "Temperature",
+          "Volume",
+          "Number of moles"
+        ],
+        "answer": 1,
+        "explanation": "According to Joule's law for ideal gases, the internal energy of an ideal gas depends solely on its absolute temperature ($U = U(T)$)."
+      },
+      {
+        "topic": "Separation Techniques",
+        "question": "In the food processing industry, the separation technique used for analytical purposes is:",
+        "options": [
+          "Crystallization",
+          "Distillation",
+          "Chromatography",
+          "Centrifugation"
+        ],
+        "answer": 2,
+        "explanation": "Chromatography is widely used for qualitative and quantitative analysis to separate, identify, and measure complex mixtures of compounds in food products."
+      },
+      {
+        "topic": "States of Matter",
+        "question": "An example of a solid-gas mixture is:",
+        "options": [
+          "Smoke",
+          "Foam",
+          "Fog",
+          "Mist"
+        ],
+        "answer": 0,
+        "explanation": "Smoke consists of fine solid carbon/ash particles dispersed in air (a solid-in-gas aerosol)."
+      },
+      {
+        "topic": "Acid-Base & pH",
+        "question": "Which of the following will dissolve in water to give a solution with a pH greater than 7?",
+        "options": [
+          "$\\text{NaCl}$",
+          "$\\text{Na}_2\\text{CO}_3$",
+          "$\\text{Na}_2\\text{SO}_4$",
+          "$\\text{NaHSO}_4$"
+        ],
+        "answer": 1,
+        "explanation": "$\\text{Na}_2\\text{CO}_3$ is a salt formed from a strong base ($\\text{NaOH}$) and a weak acid ($\\text{H}_2\\text{CO}_3$). Its carbonate ion undergoes hydrolysis to form $\\text{OH}^-$ ions, yielding an alkaline solution ($\\text{pH} > 7$)."
+      },
+      {
+        "topic": "Electrochemistry",
+        "question": "During the electrolysis of dilute copper(II) sulphate solution using platinum electrodes, the main reaction at the anode is:",
+        "options": [
+          "Deposition of copper metal",
+          "Evolution of oxygen gas",
+          "Evolution of hydrogen gas",
+          "Dissolution of the platinum anode"
+        ],
+        "answer": 1,
+        "explanation": "In dilute $\\text{CuSO}_4$ solution, hydroxide ions ($\\text{OH}^-$) are preferentially discharged over sulphate ions ($\\text{SO}_4^{2-}$) at the inert platinum anode: $4\\text{OH}^- \\rightarrow 2\\text{H}_2\\text{O} + \\text{O}_2 + 4e^-$, evolving oxygen gas."
+      },
+      {
+        "topic": "Periodic Table & Periodicity",
+        "question": "Which of the following elements has the highest first ionization energy?",
+        "options": [
+          "Sodium",
+          "Magnesium",
+          "Aluminium",
+          "Chlorine"
+        ],
+        "answer": 3,
+        "explanation": "Ionization energy generally increases across a period from left to right due to increasing nuclear charge and decreasing atomic radius. Chlorine, being on the far right of Period 3, has the highest first ionization energy among the options."
+      },
+      {
+        "topic": "Chemical Equilibrium",
+        "question": "For the endothermic reaction $\\text{N}_2\\text{O}_{4(g)} \\rightleftharpoons 2\\text{NO}_{2(g)}$, an increase in temperature will:",
+        "options": [
+          "Shift the equilibrium position to the left",
+          "Shift the equilibrium position to the right",
+          "Have no effect on the equilibrium position",
+          "Decrease the equilibrium constant $K_c$"
+        ],
+        "answer": 1,
+        "explanation": "According to Le Chatelier's principle, increasing the temperature of an endothermic reaction ($\\Delta H > 0$) causes the system to shift in the forward direction (to the right) to absorb excess heat."
+      },
+      {
+        "topic": "Stoichiometry & Mole Concept",
+        "question": "What volume of oxygen at s.t.p. is required for the complete combustion of $2.0\\text{ dm}^3$ of propane ($\\text{C}_3\\text{H}_8$) gas?",
+        "options": [
+          "$2.0\\text{ dm}^3$",
+          "$5.0\\text{ dm}^3$",
+          "$10.0\\text{ dm}^3$",
+          "$22.4\\text{ dm}^3$"
+        ],
+        "answer": 2,
+        "explanation": "The balanced chemical equation is $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$. By Gay-Lussac's Law of Combining Volumes, $1\\text{ volume}$ of propane requires $5\\text{ volumes}$ of oxygen. Therefore, $2.0\\text{ dm}^3 \\times 5 = 10.0\\text{ dm}^3$ of $\\text{O}_2$."
+      },
+      {
+        "topic": "Separation Techniques",
+        "question": "Which technique is best suited to separate a mixture of two miscible liquids with boiling points $78^\\circ\\text{C}$ and $100^\\circ\\text{C}$?",
+        "options": [
+          "Simple distillation",
+          "Fractional distillation",
+          "Filtration",
+          "Evaporation"
+        ],
+        "answer": 1,
+        "explanation": "Fractional distillation is used to separate miscible liquids whose boiling points differ by less than $40^\\circ\\text{C}$ to $50^\\circ\\text{C}$ using a fractionating column."
+      },
+      {
+        "topic": "Rates of Chemical Reactions",
+        "question": "Adding a catalyst to a chemical system increases the rate of reaction by:",
+        "options": [
+          "Increasing the activation energy",
+          "Lowering the activation energy",
+          "Increasing the enthalpy change $\\Delta H$",
+          "Increasing the total number of molecular collisions"
+        ],
+        "answer": 1,
+        "explanation": "A catalyst provides an alternative reaction pathway with a lower activation energy ($E_a$), allowing a larger fraction of reactant molecules to possess sufficient energy to react upon collision."
+      },
+      {
+        "topic": "Radioactivity & Nuclear Chemistry",
+        "question": "When a radioactive nucleus emits a beta particle ($\\beta^-$), its atomic mass number:",
+        "options": [
+          "Decreases by 4",
+          "Increases by 1",
+          "Remains unchanged",
+          "Decreases by 2"
+        ],
+        "answer": 2,
+        "explanation": "Beta decay involves a neutron converting into a proton and an electron ($\\beta^-$ particle). The mass number ($A$) remains unchanged, while the atomic number ($Z$) increases by 1."
+      },
+      {
+        "topic": "Metals & Extraction",
+        "question": "In the blast furnace extraction of iron, limestone ($\\text{CaCO}_3$) is added primarily to:",
+        "options": [
+          "Act as a reducing agent",
+          "Remove acidic impurities like silica as slag",
+          "Oxidize iron ore to haematite",
+          "Lower the furnace operating temperature"
+        ],
+        "answer": 1,
+        "explanation": "Limestone decomposes on heating to form $\\text{CaO}$ and $\\text{CO}_2$. Quicklime ($\\text{CaO}$) reacts with silica ($\\text{SiO}_2$) impurities to form molten calcium silicate slag ($\\text{CaSiO}_3$), which floats on top of molten iron."
+      },
+      {
+        "topic": "Water & Solubility",
+        "question": "Temporary hardness of water is caused by the presence of dissolved:",
+        "options": [
+          "$\\text{CaSO}_4$",
+          "$\\text{MgSO}_4$",
+          "$\\text{Ca(HCO}_3)_2$",
+          "$\\text{CaCl}_2$"
+        ],
+        "answer": 2,
+        "explanation": "Temporary hardness is caused by dissolved hydrogen carbonates of calcium and magnesium, $\\text{Ca(HCO}_3)_2$ and $\\text{Mg(HCO}_3)_2$, which decompose on boiling to form insoluble carbonates."
+      },
+      {
+        "topic": "Non-Metals & Their Compounds",
+        "question": "Haber process for the synthesis of ammonia operates under optimal conditions of:",
+        "options": [
+          "Low pressure and high temperature",
+          "High pressure, moderate temperature, and an iron catalyst",
+          "Low pressure, low temperature, and a platinum catalyst",
+          "High pressure and high temperature without catalyst"
+        ],
+        "answer": 1,
+        "explanation": "The Haber process ($\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$, $\\Delta H < 0$) uses high pressure ($\u0007pprox 200\\text{ atm}$), moderate temperature ($\u0007pprox 450^\\circ\\text{C}$), and a finely divided iron catalyst to maximize both yield and reaction rate."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Which of the following functional groups is present in alkanoates (esters)?",
+        "options": [
+          "$-\\text{COOH}$",
+          "$-\\text{CHO}$",
+          "$-\\text{COO}-$",
+          "$-\\text{OH}$"
+        ],
+        "answer": 2,
+        "explanation": "Alkanoates (esters) contain the ester linkage functional group $-\\text{COO}-$, formed by condensation between a carboxylic acid and an alcohol."
+      },
+      {
+        "topic": "Acid-Base Titration",
+        "question": "The suitable indicator for the titration of a weak acid (e.g. $\\text{CH}_3\\text{COOH}$) against a strong base (e.g. $\\text{NaOH}$) is:",
+        "options": [
+          "Methyl orange",
+          "Phenolphthalein",
+          "Litmus solution",
+          "Methyl red"
+        ],
+        "answer": 1,
+        "explanation": "The equivalence point of a weak acid–strong base titration occurs at an alkaline pH (8–10) due to anion hydrolysis. Phenolphthalein (pH range 8.3–10.0) changes colour sharply at this equivalence point."
+      },
+      {
+        "topic": "Electrochemistry",
+        "question": "How many Faraday ($F$) of electricity are required to deposit $108\\text{ g}$ of silver from a silver nitrate solution? [$\\text{Ag} = 108\\text{ g/mol}$]",
+        "options": [
+          "$0.5\\text{ F}$",
+          "$1.0\\text{ F}$",
+          "$2.0\\text{ F}$",
+          "$4.0\\text{ F}$"
+        ],
+        "answer": 1,
+        "explanation": "The reduction half-reaction is $\\text{Ag}^+ + e^- \\rightarrow \\text{Ag}$. 1 mole of $\\text{Ag}$ ($108\\text{ g}$) requires 1 mole of electrons ($1\\text{ Faraday}$). Thus, depositing $108\\text{ g}$ requires $1.0\\text{ F}$."
+      },
+      {
+        "topic": "Atomic Structure",
+        "question": "An atom with electronic configuration $1s^2 2s^2 2p^6 3s^2 3p^4$ belongs to Group _____ and Period _____ of the Periodic Table.",
+        "options": [
+          "Group 4, Period 3",
+          "Group 6, Period 3",
+          "Group 6, Period 4",
+          "Group 3, Period 6"
+        ],
+        "answer": 1,
+        "explanation": "The highest principal quantum number is $n = 3$ (Period 3). The valence electrons in the 3rd shell total $2 + 4 = 6$ electrons (Group 6 / Group 16)."
+      },
+      {
+        "topic": "Polymers & Plastics",
+        "question": "Which of the following polymers is a synthetic addition polymer?",
+        "options": [
+          "Nylon-6,6",
+          "Polyethene",
+          "Terylene",
+          "Starch"
+        ],
+        "answer": 1,
+        "explanation": "Polyethene is formed by addition polymerization of ethene monomers without loss of small molecules. Nylon-6,6 and Terylene are condensation polymers, while starch is a natural polymer."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "The primary cause of global warming is the excessive concentration of which greenhouse gas in the atmosphere?",
+        "options": [
+          "Sulphur dioxide",
+          "Carbon dioxide",
+          "Chlorofluorocarbons",
+          "Nitrogen gas"
+        ],
+        "answer": 1,
+        "explanation": "Carbon dioxide ($\\text{CO}_2$) is the predominant greenhouse gas emitted by fossil fuel combustion, trapping thermal infrared radiation in the lower atmosphere."
+      },
+      {
+        "topic": "Solutions & Solubility",
+        "question": "A solution that holds maximum solute at a given temperature in the presence of undissolved solute is said to be:",
+        "options": [
+          "Unsaturated",
+          "Saturated",
+          "Supersaturated",
+          "Concentrated"
+        ],
+        "answer": 1,
+        "explanation": "A saturated solution is one in dynamic equilibrium with undissolved solute, holding the maximum dissolved concentration at that specific temperature."
+      },
+      {
+        "topic": "Stoichiometry & Mole Concept",
+        "question": "What is the empirical formula of a compound containing $40\\%$ carbon, $6.7\\%$ hydrogen, and $53.3\\%$ oxygen by mass? [$\\text{C}=12, \\text{H}=1, \\text{O}=16$]",
+        "options": [
+          "$\\text{CHO}$",
+          "$\\text{CH}_2\\text{O}$",
+          "$\\text{C}_2\\text{H}_4\\text{O}_2$",
+          "$\\text{CH}_3\\text{O}$"
+        ],
+        "answer": 1,
+        "explanation": "Moles: $\\text{C} = \\frac{40}{12} = 3.33$, $\\text{H} = \\frac{6.7}{1} = 6.7$, $\\text{O} = \\frac{53.3}{16} = 3.33$. Dividing by $3.33$ yields molar ratio $\\text{C}:\\text{H}:\\text{O} = 1:2:1$, giving empirical formula $\\text{CH}_2\\text{O}$."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Fermentation of glucose using yeast enzymes yields ethanol and which gas?",
+        "options": [
+          "Oxygen",
+          "Hydrogen",
+          "Carbon dioxide",
+          "Methane"
+        ],
+        "answer": 2,
+        "explanation": "Zymase enzyme in yeast breaks down glucose into ethanol and carbon dioxide gas: $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2(g)$."
+      },
+      {
+        "topic": "Kinetic Theory of Matter",
+        "question": "Which state of matter exhibits fixed volume but takes the shape of its container?",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "Plasma"
+        ],
+        "answer": 1,
+        "explanation": "Liquids have definite volume due to cohesive intermolecular forces, but lack a rigid shape, allowing them to take the shape of whatever vessel holds them."
+      }
+    ],
+    "Physics": [
+      {
+        "topic": "Optics",
+        "question": "An object is placed $20\\text{ cm}$ in front of a concave mirror of focal length $15\\text{ cm}$. Find the image distance ($v$).",
+        "options": [
+          "$30\\text{ cm}$",
+          "$60\\text{ cm}$",
+          "$12\\text{ cm}$",
+          "$40\\text{ cm}$"
+        ],
+        "answer": 1,
+        "explanation": "Using the mirror formula $\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v}$, we have $\\frac{1}{15} = \\frac{1}{20} + \\frac{1}{v}$. Rearranging gives $\\frac{1}{v} = \\frac{1}{15} - \\frac{1}{20} = \\frac{4 - 3}{60} = \\frac{1}{60}$, hence $v = 60\\text{ cm}$."
+      },
+      {
+        "topic": "Simple Harmonic Motion (SHM)",
+        "question": "The period ($T$) of a simple pendulum executing SHM is given by $T = 2\\pi \\sqrt{\\frac{L}{g}}$. If the length ($L$) of the pendulum is quadrupled, the new period becomes:",
+        "options": [
+          "Half the initial period",
+          "Equal to the initial period",
+          "Twice the initial period",
+          "Four times the initial period"
+        ],
+        "answer": 2,
+        "explanation": "Since $T \\propto \\sqrt{L}$, quadrupling the length ($4L$) yields $T' = 2\\pi \\sqrt{\\frac{4L}{g}} = 2 \\times \\left(2\\pi \\sqrt{\\frac{L}{g}}\\right) = 2T$. Thus, the period doubles."
+      },
+      {
+        "topic": "Current Electricity",
+        "question": "Three resistors of $2\\ \\Omega$, $3\\ \\Omega$, and $6\\ \\Omega$ are connected in parallel across a $12\\text{ V}$ battery. What is the total current drawn from the battery?",
+        "options": [
+          "$2\\text{ A}$",
+          "$4\\text{ A}$",
+          "$6\\text{ A}$",
+          "$12\\text{ A}$"
+        ],
+        "answer": 3,
+        "explanation": "The equivalent resistance $R_p$ is $\\frac{1}{R_p} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3+2+1}{6} = 1\\ \\Omega \\Rightarrow R_p = 1\\ \\Omega$. By Ohm's Law, $I = \\frac{V}{R_p} = \\frac{12\\text{ V}}{1\\ \\Omega} = 12\\text{ A}$."
+      },
+      {
+        "topic": "Thermodynamics",
+        "question": "What is the efficiency of a Carnot heat engine operating between a hot reservoir at $500\\text{ K}$ and a cold reservoir at $300\\text{ K}$?",
+        "options": [
+          "$20\\%$",
+          "$40\\%$",
+          "$60\\%$",
+          "$80\\%$"
+        ],
+        "answer": 1,
+        "explanation": "Carnot engine efficiency $\\eta = \\left(1 - \\frac{T_C}{T_H}\\right) \\times 100\\% = \\left(1 - \\frac{300}{500}\\right) \\times 100\\% = 0.40 \\times 100\\% = 40\\%$."
+      },
+      {
+        "topic": "Electrostatics",
+        "question": "The electrostatic force between two point charges $q_1$ and $q_2$ separated by distance $r$ is $F$. If the distance between them is reduced to $\\frac{r}{2}$, the new force is:",
+        "options": [
+          "$\\frac{F}{4}$",
+          "$\\frac{F}{2}$",
+          "$2F$",
+          "$4F$"
+        ],
+        "answer": 3,
+        "explanation": "According to Coulomb's Law, $F \\propto \\frac{1}{r^2}$. Halving the distance ($r' = \\frac{r}{2}$) makes $F' = \\frac{k q_1 q_2}{(r/2)^2} = \\frac{k q_1 q_2}{r^2/4} = 4F$."
+      },
+      {
+        "topic": "Motion & Kinematics",
+        "question": "A car accelerates uniformly from rest at a rate of $2\\text{ m/s}^2$ for $10\\text{ s}$. Calculate the total distance covered during this interval.",
+        "options": [
+          "$20\\text{ m}$",
+          "$100\\text{ m}$",
+          "$200\\text{ m}$",
+          "$400\\text{ m}$"
+        ],
+        "answer": 1,
+        "explanation": "Using the equation of motion $s = ut + \\frac{1}{2}at^2$, with initial velocity $u = 0$, $a = 2\\text{ m/s}^2$, and $t = 10\\text{ s}$: $s = 0 + \\frac{1}{2}(2)(10^2) = 100\\text{ m}$."
+      },
+      {
+        "topic": "Waves & Sound",
+        "question": "A sound wave of frequency $500\\text{ Hz}$ travels through air at a speed of $340\\text{ m/s}$. What is the wavelength of the wave?",
+        "options": [
+          "$0.68\\text{ m}$",
+          "$1.47\\text{ m}$",
+          "$6.80\\text{ m}$",
+          "$170\\text{ m}$"
+        ],
+        "answer": 0,
+        "explanation": "From the wave equation $v = f\\lambda$, rearranging for wavelength yields $\\lambda = \\frac{v}{f} = \\frac{340\\text{ m/s}}{500\\text{ Hz}} = 0.68\\text{ m}$."
+      },
+      {
+        "topic": "Gravitation",
+        "question": "What is the value of acceleration due to gravity ($g'$) at an altitude $h$ equal to the radius of the Earth ($R$)?",
+        "options": [
+          "$\\frac{g}{2}$",
+          "$\\frac{g}{4}$",
+          "$2g$",
+          "$\\frac{g}{8}$"
+        ],
+        "answer": 1,
+        "explanation": "Gravity varies with altitude according to $g' = g \\left(\\frac{R}{R+h}\\right)^2$. Setting $h = R$ gives $g' = g \\left(\\frac{R}{2R}\\right)^2 = g \\left(\\frac{1}{2}\\right)^2 = \\frac{g}{4}$."
+      },
+      {
+        "topic": "Electromagnetic Induction",
+        "question": "According to Faraday's law of electromagnetic induction, the magnitude of the induced electromotive force (e.m.f.) in a conductor is directly proportional to the:",
+        "options": [
+          "Total magnetic flux linking the conductor",
+          "Rate of change of magnetic flux linkage",
+          "Resistance of the conductor",
+          "Cross-sectional area of the conductor"
+        ],
+        "answer": 1,
+        "explanation": "Faraday's Law states that the magnitude of induced e.m.f. $\\mathcal{E}$ is directly proportional to the rate of change of magnetic flux linkage: $\\mathcal{E} = -N \\frac{d\\Phi}{dt}$."
+      },
+      {
+        "topic": "Work, Energy & Power",
+        "question": "An object of mass $5\\text{ kg}$ is dropped from a height of $20\\text{ m}$. Neglecting air resistance, what is its kinetic energy just before hitting the ground? [$g = 10\\text{ m/s}^2$]",
+        "options": [
+          "$100\\text{ J}$",
+          "$500\\text{ J}$",
+          "$1000\\text{ J}$",
+          "$2000\\text{ J}$"
+        ],
+        "answer": 2,
+        "explanation": "By conservation of mechanical energy, maximum kinetic energy at impact equals the initial potential energy at release: $E_k = E_p = mgh = 5\\text{ kg} \\times 10\\text{ m/s}^2 \\times 20\\text{ m} = 1000\\text{ J}$."
+      },
+      {
+        "topic": "Hydrostatics & Density",
+        "question": "A solid object of mass $200\\text{ g}$ displaces $50\\text{ cm}^3$ of water when fully submerged. What is the relative density of the object?",
+        "options": [
+          "$0.25$",
+          "$2.0$",
+          "$4.0$",
+          "$10.0$"
+        ],
+        "answer": 2,
+        "explanation": "Relative Density (RD) $= \\frac{\\text{Mass of object}}{\\text{Mass of equal volume of water}} = \\frac{200\\text{ g}}{50\\text{ g}} = 4.0$ (since density of water $= 1\\text{ g/cm}^3$)."
+      },
+      {
+        "topic": "Radioactivity & Modern Physics",
+        "question": "A radioactive element has a half-life of $4$ days. What fraction of the original sample remains undecayed after $12$ days?",
+        "options": [
+          "$\\frac{1}{2}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{8}$",
+          "$\\frac{1}{16}$"
+        ],
+        "answer": 2,
+        "explanation": "Number of half-lives elapsed $n = \\frac{12\\text{ days}}{4\\text{ days}} = 3$. The fraction remaining undecayed is $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$."
+      },
+      {
+        "topic": "Magnetism",
+        "question": "The angle between the magnetic meridian and the geographic meridian at a given point on Earth's surface is known as the angle of:",
+        "options": [
+          "Dip (Inclination)",
+          "Declination",
+          "Variation",
+          "Latitude"
+        ],
+        "answer": 1,
+        "explanation": "Magnetic declination (or magnetic variation) is the horizontal angle between geographic true north (geographic meridian) and magnetic north (magnetic meridian)."
+      },
+      {
+        "topic": "Heat & Temperature Measurement",
+        "question": "At what numerical temperature do the Celsius and Fahrenheit temperature scales coincide?",
+        "options": [
+          "$-40^\\circ$",
+          "$0^\\circ$",
+          "$32^\\circ$",
+          "$100^\\circ$"
+        ],
+        "answer": 0,
+        "explanation": "Using $C = \\frac{5}{9}(F - 32)$ and substituting $C = F = x$: $x = \\frac{5}{9}(x - 32) \\Rightarrow 9x = 5x - 160 \\Rightarrow 4x = -160 \\Rightarrow x = -40^\\circ$."
+      },
+      {
+        "topic": "Circular Motion",
+        "question": "A body of mass $2\\text{ kg}$ moves along a circular track of radius $4\\text{ m}$ with a constant speed of $6\\text{ m/s}$. The centripetal force acting on the body is:",
+        "options": [
+          "$3\\text{ N}$",
+          "$9\\text{ N}$",
+          "$18\\text{ N}$",
+          "$36\\text{ N}$"
+        ],
+        "answer": 2,
+        "explanation": "Centripetal force $F_c = \\frac{m v^2}{r} = \\frac{2\\text{ kg} \\times (6\\text{ m/s})^2}{4\\text{ m}} = \\frac{2 \\times 36}{4} = 18\\text{ N}$."
+      },
+      {
+        "topic": "Photoelectric Effect",
+        "question": "In a photoelectric experiment, increasing the intensity of monochromatic light above the threshold frequency results in an increase in:",
+        "options": [
+          "Maximum kinetic energy of photoelectrons",
+          "Stopping potential",
+          "Photoelectric current (rate of electron emission)",
+          "Work function of the photosensitive surface"
+        ],
+        "answer": 2,
+        "explanation": "Light intensity is proportional to the number of photons striking the surface per second. Above threshold frequency, higher intensity yields more emitted photoelectrons per second, increasing photoelectric current."
+      },
+      {
+        "topic": "Simple Machines",
+        "question": "A machine with a velocity ratio of $5$ operates at an efficiency of $80\\%$. What effort is required to lift a load of $400\\text{ N}$?",
+        "options": [
+          "$80\\text{ N}$",
+          "$100\\text{ N}$",
+          "$200\\text{ N}$",
+          "$500\\text{ N}$"
+        ],
+        "answer": 1,
+        "explanation": "Mechanical Advantage (MA) $= \\text{Efficiency} \\times \\text{VR} = 0.80 \\times 5 = 4$. Since $\\text{MA} = \\frac{\\text{Load}}{\\text{Effort}}$, $\\text{Effort} = \\frac{400\\text{ N}}{4} = 100\\text{ N}$."
+      },
+      {
+        "topic": "Thermal Expansion",
+        "question": "A brass rod of initial length $100\\text{ cm}$ at $20^\\circ\\text{C}$ expands by $0.12\\text{ cm}$ when heated to $120^\\circ\\text{C}$. What is the linear expansivity ($\\alpha$) of brass?",
+        "options": [
+          "$1.2 \\times 10^{-5}\\text{ K}^{-1}$",
+          "$2.4 \\times 10^{-5}\\text{ K}^{-1}$",
+          "$1.2 \\times 10^{-4}\\text{ K}^{-1}$",
+          "$6.0 \\times 10^{-5}\\text{ K}^{-1}$"
+        ],
+        "answer": 0,
+        "explanation": "Linear expansivity $\\alpha = \\frac{\\Delta L}{L_0 \\Delta T} = \\frac{0.12\\text{ cm}}{100\\text{ cm} \\times (120 - 20)^\\circ\\text{C}} = \\frac{0.12}{10000} = 1.2 \\times 10^{-5}\\text{ K}^{-1}$."
+      },
+      {
+        "topic": "Capacitors & AC Circuits",
+        "question": "The capacitive reactance ($X_C$) of a capacitor connected in an AC circuit is inversely proportional to:",
+        "options": [
+          "The supply voltage only",
+          "Both the frequency of the AC supply and the capacitance",
+          "The inductance of the circuit",
+          "The internal resistance of the power supply"
+        ],
+        "answer": 1,
+        "explanation": "Capacitive reactance is calculated as $X_C = \\frac{1}{2\\pi f C}$, showing that $X_C$ is inversely proportional to both the supply frequency ($f$) and the capacitance ($C$)."
+      },
+      {
+        "topic": "Elasticity of Solids",
+        "question": "Young's modulus of elasticity ($Y$) is defined as the ratio of:",
+        "options": [
+          "Tensile stress to tensile strain",
+          "Tensile strain to tensile stress",
+          "Shear stress to shear strain",
+          "Force to cross-sectional area"
+        ],
+        "answer": 0,
+        "explanation": "Young's modulus ($Y = \\frac{\\text{Stress}}{\\text{Strain}}$) measures the mechanical stiffness of a solid material, defined as the ratio of tensile stress to tensile strain within the elastic limit."
+      },
+      {
+        "topic": "Mechanics & Projectiles",
+        "question": "A projectile is launched with an initial velocity of $40\\text{ m/s}$ at an angle of $30^\\circ$ to the horizontal. Calculate its maximum height ($H$). [$g = 10\\text{ m/s}^2$]",
+        "options": [
+          "$20\\text{ m}$",
+          "$40\\text{ m}$",
+          "$80\\text{ m}$",
+          "$160\\text{ m}$"
+        ],
+        "answer": 0,
+        "explanation": "Maximum height $H = \\frac{u^2 \\sin^2 \\theta}{2g} = \\frac{(40)^2 \\sin^2 30^\\circ}{2(10)} = \\frac{1600 \\times (0.5)^2}{20} = \\frac{1600 \\times 0.25}{20} = \\frac{400}{20} = 20\\text{ m}$."
+      },
+      {
+        "topic": "Newton's Laws of Motion",
+        "question": "A force of $50\\text{ N}$ acts on a body of mass $10\\text{ kg}$ resting on a smooth horizontal surface. What is the acceleration produced?",
+        "options": [
+          "$0.2\\text{ m/s}^2$",
+          "$5\\text{ m/s}^2$",
+          "$50\\text{ m/s}^2$",
+          "$500\\text{ m/s}^2$"
+        ],
+        "answer": 1,
+        "explanation": "According to Newton's Second Law of Motion, $F = ma \\Rightarrow a = \\frac{F}{m} = \\frac{50\\text{ N}}{10\\text{ kg}} = 5\\text{ m/s}^2$."
+      },
+      {
+        "topic": "Fluids & Pressure",
+        "question": "Calculate the pressure exerted at a depth of $10\\text{ m}$ in water. [Density of water $= 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$]",
+        "options": [
+          "$1 \\times 10^4\\text{ Pa}$",
+          "$1 \\times 10^5\\text{ Pa}$",
+          "$1 \\times 10^6\\text{ Pa}$",
+          "$5 \\times 10^4\\text{ Pa}$"
+        ],
+        "answer": 1,
+        "explanation": "Liquid pressure is given by $P = \\rho g h = 1000\\text{ kg/m}^3 \\times 10\\text{ m/s}^2 \\times 10\\text{ m} = 100,000\\text{ Pa} = 1 \\times 10^5\\text{ Pa}$."
+      },
+      {
+        "topic": "Heat Transfer & Radiation",
+        "question": "Which mode of heat transfer does NOT require a material medium?",
+        "options": [
+          "Conduction",
+          "Convection",
+          "Radiation",
+          "Evaporation"
+        ],
+        "answer": 2,
+        "explanation": "Radiation transfers energy via electromagnetic waves, allowing heat to travel through a vacuum without needing any material medium."
+      },
+      {
+        "topic": "Wave Motion & Optics",
+        "question": "The total internal reflection of light occurs when light travels from:",
+        "options": [
+          "An optically less dense medium to a denser medium at an angle less than the critical angle",
+          "An optically denser medium to a less dense medium at an angle greater than the critical angle",
+          "A vacuum into glass at normal incidence",
+          "Air into water at an angle equal to $90^\\circ$"
+        ],
+        "answer": 1,
+        "explanation": "Total internal reflection occurs only when light moves from a denser medium to a less dense medium, and the angle of incidence exceeds the critical angle ($i > c$)."
+      },
+      {
+        "topic": "Semiconductor Physics",
+        "question": "An n-type semiconductor is created by doping pure silicon or germanium with an atom having how many valence electrons?",
+        "options": [
+          "3 (Trivalent)",
+          "4 (Tetravalent)",
+          "5 (Pentavalent)",
+          "6 (Hexavalent)"
+        ],
+        "answer": 2,
+        "explanation": "Doping a Group IV semiconductor with a pentavalent impurity (5 valence electrons, e.g. Phosphorus or Arsenic) introduces free donor electrons, forming an n-type semiconductor."
+      },
+      {
+        "topic": "Current Electricity",
+        "question": "If a current of $2.5\\text{ A}$ flows through a conductor for $4\\text{ minutes}$, calculate the total electrical charge passed.",
+        "options": [
+          "$10\\text{ C}$",
+          "$600\\text{ C}$",
+          "$1000\\text{ C}$",
+          "$2400\\text{ C}$"
+        ],
+        "answer": 1,
+        "explanation": "Charge $Q = I \\times t$. Converting time to seconds: $t = 4 \\times 60 = 240\\text{ s}$. Thus, $Q = 2.5\\text{ A} \\times 240\\text{ s} = 600\\text{ C}$."
+      },
+      {
+        "topic": "Nuclear Physics",
+        "question": "Which type of ionizing radiation possesses the highest penetrating power?",
+        "options": [
+          "Alpha particles ($\\alpha$)",
+          "Beta particles ($\\beta$)",
+          "Gamma rays ($\\gamma$)",
+          "X-rays"
+        ],
+        "answer": 2,
+        "explanation": "Gamma rays ($\\gamma$) are high-energy electromagnetic photons with zero charge and mass, giving them extremely high penetrating ability compared to alpha and beta particles."
+      },
+      {
+        "topic": "Rotational Dynamics & Equilibrium",
+        "question": "A uniform metre rule of weight $2\\text{ N}$ is pivoted at the $30\\text{ cm}$ mark. What downward force applied at the $0\\text{ cm}$ mark will keep the rule horizontal?",
+        "options": [
+          "$0.67\\text{ N}$",
+          "$1.33\\text{ N}$",
+          "$2.00\\text{ N}$",
+          "$3.00\\text{ N}$"
+        ],
+        "answer": 1,
+        "explanation": "The center of gravity of the metre rule is at $50\\text{ cm}$. Pivot is at $30\\text{ cm}$, so distance to center of gravity $= 50 - 30 = 20\\text{ cm}$. Clockwise moment $= 2\\text{ N} \\times 20\\text{ cm} = 40\\text{ N cm}$. For balance, force $F$ at $0\\text{ cm}$ is at distance $30\\text{ cm}$. Anticlockwise moment $= F \\times 30\\text{ cm} = 40 \\Rightarrow F = \\frac{40}{30} = 1.33\\text{ N}$."
+      },
+      {
+        "topic": "Magnetic Fields",
+        "question": "The direction of the magnetic field around a straight current-carrying wire is given by:",
+        "options": [
+          "Fleming's Left-Hand Rule",
+          "Right-Hand Grip Rule",
+          "Lenz's Law",
+          "Faraday's Law"
+        ],
+        "answer": 1,
+        "explanation": "The Right-Hand Grip Rule states that if you point your thumb in the direction of conventional current, your curled fingers indicate the direction of concentric magnetic field lines around the conductor."
+      },
+      {
+        "topic": "Sound Waves & Resonance",
+        "question": "A closed organ pipe has a fundamental frequency of $200\\text{ Hz}$. What is the frequency of its first overtone (third harmonic)?",
+        "options": [
+          "$400\\text{ Hz}$",
+          "$600\\text{ Hz}$",
+          "$800\\text{ Hz}$",
+          "$1000\\text{ Hz}$"
+        ],
+        "answer": 1,
+        "explanation": "A pipe closed at one end produces odd harmonics only ($f_1, 3f_1, 5f_1$). The first overtone corresponds to the 3rd harmonic: $f = 3 \\times f_1 = 3 \\times 200\\text{ Hz} = 600\\text{ Hz}$."
+      },
+      {
+        "topic": "Electromagnetic Waves",
+        "question": "Which of the following electromagnetic waves has the shortest wavelength?",
+        "options": [
+          "Radio waves",
+          "Ultraviolet rays",
+          "Gamma rays",
+          "Infrared radiation"
+        ],
+        "answer": 2,
+        "explanation": "Gamma rays have the highest frequency ($> 10^{19}\\text{ Hz}$) and shortest wavelength ($< 10^{-11}\\text{ m}$) in the electromagnetic spectrum."
+      },
+      {
+        "topic": "Gas Laws & Kinetic Theory",
+        "question": "At constant volume, the pressure of a given mass of gas is directly proportional to its absolute temperature. This statement is:",
+        "options": [
+          "Boyle's Law",
+          "Charles's Law",
+          "Pressure (Pressure-Temperature / Gay-Lussac's) Law",
+          "Dalton's Law"
+        ],
+        "answer": 2,
+        "explanation": "Pressure Law (or Gay-Lussac's Law of pressure-temperature) states that $P \\propto T$ at constant volume for a fixed mass of gas."
+      },
+      {
+        "topic": "Optics & Lenses",
+        "question": "A converging lens of focal length $10\\text{ cm}$ produces a real image twice the size of the object. How far is the object from the lens?",
+        "options": [
+          "$5\\text{ cm}$",
+          "$15\\text{ cm}$",
+          "$20\\text{ cm}$",
+          "$30\\text{ cm}$"
+        ],
+        "answer": 1,
+        "explanation": "Linear magnification $m = \\frac{v}{u} = 2 \\Rightarrow v = 2u$. Substituting into $\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v}$: $\\frac{1}{10} = \\frac{1}{u} + \\frac{1}{2u} = \\frac{3}{2u} \\Rightarrow 2u = 30 \\Rightarrow u = 15\\text{ cm}$."
+      },
+      {
+        "topic": "Electrostatics",
+        "question": "The electric field intensity ($E$) at a distance $d$ from a point charge $Q$ is proportional to:",
+        "options": [
+          "$d$",
+          "$\\frac{1}{d}$",
+          "$\\frac{1}{d^2}$",
+          "$d^2$"
+        ],
+        "answer": 2,
+        "explanation": "The electric field intensity due to a point charge is given by $E = \\frac{k Q}{d^2}$, which follows an inverse-square law with respect to distance $d$."
+      },
+      {
+        "topic": "Work, Energy & Power",
+        "question": "What power is developed by an electric motor lifting a mass of $100\\text{ kg}$ vertically through a height of $12\\text{ m}$ in $20\\text{ seconds}$? [$g = 10\\text{ m/s}^2$]",
+        "options": [
+          "$600\\text{ W}$",
+          "$1200\\text{ W}$",
+          "$6000\\text{ W}$",
+          "$24000\\text{ W}$"
+        ],
+        "answer": 0,
+        "explanation": "Work done $W = mgh = 100 \\times 10 \\times 12 = 12,000\\text{ J}$. Power $P = \\frac{W}{t} = \\frac{12,000\\text{ J}}{20\\text{ s}} = 600\\text{ W}$."
+      },
+      {
+        "topic": "Gravitational Fields",
+        "question": "The escape velocity ($v_e$) from the surface of a planet of mass $M$ and radius $R$ is given by:",
+        "options": [
+          "$\\sqrt{\\frac{GM}{R}}$",
+          "$\\sqrt{\\frac{2GM}{R}}$",
+          "$\\sqrt{2gR^2}$",
+          "$\\frac{GM}{R^2}$"
+        ],
+        "answer": 1,
+        "explanation": "The minimum speed needed for an object to escape a planet's gravitational pull is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      },
+      {
+        "topic": "AC Circuits",
+        "question": "In a series RLC resonance circuit, the impedance ($Z$) of the circuit is equal to:",
+        "options": [
+          "Zero",
+          "The capacitive reactance ($X_C$)",
+          "The inductive reactance ($X_L$)",
+          "The resistance ($R$)"
+        ],
+        "answer": 3,
+        "explanation": "At electrical resonance, $X_L = X_C$. The impedance formula $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ simplifies directly to $Z = \\sqrt{R^2} = R$ (minimum impedance)."
+      },
+      {
+        "topic": "Simple Harmonic Motion (SHM)",
+        "question": "For a particle undergoing simple harmonic motion, at which point is its acceleration maximum?",
+        "options": [
+          "At the equilibrium position",
+          "At maximum displacement (extreme positions)",
+          "Midway between equilibrium and extreme positions",
+          "Acceleration is constant throughout"
+        ],
+        "answer": 1,
+        "explanation": "In SHM, acceleration $a = -\\omega^2 x$. Thus, acceleration magnitude is directly proportional to displacement $x$ and reaches its maximum value at maximum displacement (the amplitude/extreme points)."
+      },
+      {
+        "topic": "Thermal Properties of Matter",
+        "question": "The heat required to change $1\\text{ kg}$ of a substance from liquid to gas at its boiling point without a change in temperature is called:",
+        "options": [
+          "Specific heat capacity",
+          "Specific latent heat of fusion",
+          "Specific latent heat of vaporization",
+          "Heat capacity"
+        ],
+        "answer": 2,
+        "explanation": "Specific latent heat of vaporization ($l_v$) is the amount of heat energy required to transform $1\\text{ kg}$ of liquid into gas at constant boiling temperature."
+      }
+    ],
+    "Use of English": [
+      {
+        "topic": "Prescribed Text - The Life Changer",
+        "passageKey": "life_changer_summary",
+        "question": "In *The Life Changer*, what major achievement prompted the celebration in Ummi's household at the opening of the story?",
+        "options": [
+          "Bint winning a school quiz",
+          "Omar gaining admission into the university to study Law",
+          "Teemah graduating from secondary school",
+          "Ummi completing her Master's degree"
+        ],
+        "answer": 1,
+        "explanation": "The story opens with excitement in the household because Omar has just secured admission to study Law at Ahmadu Bello University (ABU), Zaria."
+      },
+      {
+        "topic": "Prescribed Text - The Life Changer",
+        "passageKey": "life_changer_summary",
+        "question": "What nickname did Bint's French teacher acquire after Bint answered his question in class?",
+        "options": [
+          "Monsieur Pierre",
+          "Mallam Salihu",
+          "Master French",
+          "The Polyglot"
+        ],
+        "answer": 1,
+        "explanation": "Mallam Salihu was Bint's Social Studies teacher who attempted to show off basic French greetings but was outsmarted by Bint with help from her sister."
+      },
+      {
+        "topic": "Prescribed Text - The Life Changer",
+        "passageKey": "life_changer_summary",
+        "question": "Why did Salma refuse to sign the registration form given to her by the HOD initially?",
+        "options": [
+          "She found the HOD rude and overly strict",
+          "She believed the HOD was making unwanted romantic advances",
+          "She lost her admission letter",
+          "She wanted to change her course of study"
+        ],
+        "answer": 1,
+        "explanation": "Salma misconstrued the HOD's stern manner and close questioning as inappropriate personal interest and romantic advances, which turned out to be a complete misunderstanding."
+      },
+      {
+        "topic": "Comprehension",
+        "passageKey": "english_comp_passage_1",
+        "question": "According to the passage, the primary cause of tropical forest degradation is:",
+        "options": [
+          "Overpopulation in urban centres",
+          "Unchecked industrial growth lacking environmental controls",
+          "Natural climate changes over decades",
+          "Agricultural expansion by smallholder farmers"
+        ],
+        "answer": 1,
+        "explanation": "The passage explicitly states that 'industrial expansion without environmental safeguards' severely degraded tropical forest ecosystems."
+      },
+      {
+        "topic": "Comprehension",
+        "passageKey": "english_comp_passage_1",
+        "question": "The phrase 'long-term ecological debt' in the passage refers to:",
+        "options": [
+          "Financial loans taken to fund forest conservation",
+          "Accumulated environmental damage and loss of natural capital",
+          "The cost of replanting commercial trees",
+          "Taxes levied on polluting industries"
+        ],
+        "answer": 1,
+        "explanation": "'Ecological debt' metaphorically describes the accumulated environmental damage (soil erosion, loss of biodiversity) resulting from unsustainable exploitation."
+      },
+      {
+        "topic": "Synonyms",
+        "question": "Choose the option nearest in meaning to the underlined word: The minister gave an **evasive** answer during the press briefing.",
+        "options": [
+          "Frank",
+          "Elusive",
+          "Detailed",
+          "Categorical"
+        ],
+        "answer": 1,
+        "explanation": "'Evasive' means avoiding a direct answer or commitment; 'elusive' or non-committal captures this exact meaning."
+      },
+      {
+        "topic": "Synonyms",
+        "question": "Choose the option nearest in meaning to the underlined word: Her **meticulous** preparation ensured a flawless performance.",
+        "options": [
+          "Careless",
+          "Painstaking",
+          "Hasty",
+          "Casual"
+        ],
+        "answer": 1,
+        "explanation": "'Meticulous' means showing great attention to detail and thoroughness, which is synonymous with 'painstaking'."
+      },
+      {
+        "topic": "Antonyms",
+        "question": "Choose the option opposite in meaning to the underlined word: The chairman's opening remarks were **ephemeral**.",
+        "options": [
+          "Transient",
+          "Fleeting",
+          "Permanent",
+          "Brief"
+        ],
+        "answer": 2,
+        "explanation": "'Ephemeral' means lasting for a very short time. Its opposite in meaning is 'permanent'."
+      },
+      {
+        "topic": "Antonyms",
+        "question": "Choose the option opposite in meaning to the underlined word: The suspect remained **frugal** despite his sudden wealth.",
+        "options": [
+          "Thrifty",
+          "Extravagant",
+          "Economical",
+          "Prudent"
+        ],
+        "answer": 1,
+        "explanation": "'Frugal' means economical and sparing regarding money. The opposite is 'extravagant' (wasteful/lavish spending)."
+      },
+      {
+        "topic": "Lexis and Structure",
+        "question": "Neither the principal nor the teachers _____ present at the emergency board meeting yesterday.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "Under the rule of proximity for subjects joined by 'neither... nor', the verb agrees with the subject closest to it ('the teachers', plural past tense $\\rightarrow$ 'were')."
+      },
+      {
+        "topic": "Lexis and Structure",
+        "question": "The boy as well as his parents _____ invited to the award ceremony.",
+        "options": [
+          "were",
+          "was",
+          "have been",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "When two subjects are connected by 'as well as', the verb agrees with the first subject ('The boy', singular $\\rightarrow$ 'was')."
+      },
+      {
+        "topic": "Lexis and Structure",
+        "question": "Had I known about the road closure, I _____ taken an alternative route.",
+        "options": [
+          "will have",
+          "would have",
+          "should",
+          "would"
+        ],
+        "answer": 1,
+        "explanation": "This is a third conditional structure expressing past unfulfilled possibility: 'Had I known... I would have taken...'."
+      },
+      {
+        "topic": "Lexis and Structure",
+        "question": "The police _____ investigating the cause of the fire outbreak.",
+        "options": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "answer": 1,
+        "explanation": "'Police' is a plural collective noun requiring a plural verb ('are')."
+      },
+      {
+        "topic": "Emphatic Stress",
+        "question": "In the following question, the word in CAPITAL LETTERS has the emphatic stress. Choose the option that best fits the sentence: Janet bought a RED car yesterday.",
+        "options": [
+          "Did Janet buy a red house yesterday?",
+          "Did Janet buy a blue car yesterday?",
+          "Did Mary buy a red car yesterday?",
+          "Did Janet sell a red car yesterday?"
+        ],
+        "answer": 1,
+        "explanation": "Emphatic stress on 'RED' highlights the colour in contrast to other colours. The appropriate question pointing out this contrast is 'Did Janet buy a blue car yesterday?'."
+      },
+      {
+        "topic": "Emphatic Stress",
+        "question": "Choose the option that best fits the sentence: Tunde visited his UNCLE in Lagos last week.",
+        "options": [
+          "Did Tunde visit his aunt in Lagos last week?",
+          "Did Tunde visit his uncle in Ibadan last week?",
+          "Did Ade visit his uncle in Lagos last week?",
+          "Did Tunde call his uncle in Lagos last week?"
+        ],
+        "answer": 0,
+        "explanation": "Stress on 'UNCLE' contrasts the relative visited (uncle vs. aunt). Thus, 'Did Tunde visit his aunt in Lagos last week?' is the correct matching question."
+      },
+      {
+        "topic": "Oral English - Vowels & Consonants",
+        "question": "Choose the word that has the same vowel sound as the one represented by the letter(s) underlined: **s\\underline{ea}t**",
+        "options": [
+          "sit",
+          "key",
+          "set",
+          "cat"
+        ],
+        "answer": 1,
+        "explanation": "The underlined sound in 'seat' is the long vowel /i:/. 'Key' /ki:/ contains the exact same /i:/ sound."
+      },
+      {
+        "topic": "Oral English - Vowels & Consonants",
+        "question": "Choose the word that has the same consonant sound as the one represented by the letter(s) underlined: **\\underline{ph}oto**",
+        "options": [
+          "dough",
+          "laugh",
+          "plough",
+          "vow"
+        ],
+        "answer": 1,
+        "explanation": "The 'ph' in 'photo' represents the voiceless labiodental fricative /f/. 'Laugh' /lɑːf/ also ends with the /f/ sound."
+      },
+      {
+        "topic": "Idioms & Sentence Interpretation",
+        "question": "The candidate decided to **burn the midnight oil** before the final examination. This means the candidate:",
+        "options": [
+          "Wasted fuel during the night",
+          "Studied late into the night",
+          "Set his books on fire",
+          " Slept early to rest his mind"
+        ],
+        "answer": 1,
+        "explanation": "The idiom 'burn the midnight oil' means to work or study late into the night."
+      },
+      {
+        "topic": "Idioms & Sentence Interpretation",
+        "question": "When asked about the missing funds, the treasurer was **caught empty-handed**. This means he:",
+        "options": [
+          "Had no money in his hands",
+          "Was caught with no evidence to defend himself",
+          "Was caught in the act of stealing",
+          "Had clean hands"
+        ],
+        "answer": 1,
+        "explanation": "Being caught empty-handed means having no proof, explanation, or evidence to offer when confronted."
+      },
+      {
+        "topic": "Prescribed Text - The Life Changer",
+        "passageKey": "life_changer_summary",
+        "question": "In *The Life Changer*, what important lesson does Ummi emphasize to her children regarding university life?",
+        "options": [
+          "Academic intelligence is the only requirement for success",
+          "Freedom in the university requires self-discipline and caution against bad company",
+          "Students should avoid making any friends on campus",
+          "Lecturers are always right and must never be approached"
+        ],
+        "answer": 1,
+        "explanation": "Ummi's central narrative advice to Omar highlights that university freedom comes with great responsibility, requiring wisdom, self-discipline, and avoidance of bad peer influence."
+      }
+    ],
+    "Biology": [
+      {
+        "topic": "Cell Biology & Organization",
+        "question": "Which organelle is referred to as the 'powerhouse' of the eukaryotic cell due to its role in ATP synthesis via aerobic respiration?",
+        "options": [
+          "Ribosome",
+          "Mitochondrion",
+          "Golgi apparatus",
+          "Endoplasmic reticulum"
+        ],
+        "answer": 1,
+        "explanation": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP) through cellular respiration, making them the metabolic powerhouses of eukaryotic cells."
+      },
+      {
+        "topic": "Plant Physiology & Photosynthesis",
+        "question": "During the light-dependent stage of photosynthesis, photolysis of water produces oxygen, protons, and:",
+        "options": [
+          "Electrons",
+          "Glucose",
+          "Carbon dioxide",
+          "Starch"
+        ],
+        "answer": 0,
+        "explanation": "Photolysis splits water ($2\\text{H}_2\\text{O} \\rightarrow 4\\text{H}^+ + 4e^- + \\text{O}_2$), yielding oxygen gas, protons ($\text{H}^+$), and electrons ($e^-$) that replace lost electrons in photosystem II."
+      },
+      {
+        "topic": "Genetics & Heredity",
+        "question": "In Mendelian inheritance, a monohybrid cross between two heterozygous tall pea plants ($Tt \\times Tt$) results in a phenotypic ratio of:",
+        "options": [
+          "1 tall : 1 dwarf",
+          "3 tall : 1 dwarf",
+          "1 tall : 2 medium : 1 dwarf",
+          "9 tall : 3 dwarf"
+        ],
+        "answer": 1,
+        "explanation": "Crossing $Tt \\times Tt$ yields genotypes $1TT : 2Tt : 1tt$. Since tallness ($T$) is dominant over dwarfness ($t$), the phenotypic ratio is 3 tall plants to 1 dwarf plant."
+      },
+      {
+        "topic": "Human Anatomy & Transport System",
+        "question": "Which blood vessel carries oxygenated blood from the lungs directly into the left atrium of the human heart?",
+        "options": [
+          "Pulmonary artery",
+          "Vena cava",
+          "Pulmonary vein",
+          "Aorta"
+        ],
+        "answer": 2,
+        "explanation": "Unlike typical veins, the pulmonary vein carries freshly oxygenated blood from the lungs back to the left atrium of the heart."
+      },
+      {
+        "topic": "Ecology & Ecosystems",
+        "question": "The structural and functional role played by an organism within its ecological community is termed its:",
+        "options": [
+          "Habitat",
+          "Ecological niche",
+          "Biome",
+          "Trophic level"
+        ],
+        "answer": 1,
+        "explanation": "An ecological niche encompasses all interactions of a species with its biotic and abiotic environment, including its feeding habits, habitat preferences, and functional role."
+      },
+      {
+        "topic": "Enzymes & Metabolism",
+        "question": "Enzymes function as biological catalysts primarily by:",
+        "options": [
+          "Increasing the temperature of cellular reactions",
+          "Lowering the activation energy of the reaction",
+          "Shifting the equilibrium position toward products",
+          "Consuming themselves during substrate conversion"
+        ],
+        "answer": 1,
+        "explanation": "Enzymes speed up metabolic reactions without being consumed by lowering the activation energy barrier required for reactants to reach the transition state."
+      },
+      {
+        "topic": "Excretion & Osmoregulation",
+        "question": "The functional microscopic unit of the mammalian kidney responsible for filtration and reabsorption is the:",
+        "options": [
+          "Neuron",
+          "Nephron",
+          "Alveolus",
+          "Glomerulus"
+        ],
+        "answer": 1,
+        "explanation": "The nephron is the basic structural and functional unit of the kidney, comprising Bowman's capsule, glomerulus, and renal tubules."
+      },
+      {
+        "topic": "Evolution & Adaptation",
+        "question": "Which evolutionary mechanism proposed by Jean-Baptiste Lamarck was later disproved by modern genetics?",
+        "options": [
+          "Inheritance of acquired characteristics",
+          "Survival of the fittest",
+          "Natural selection",
+          "Genetic drift"
+        ],
+        "answer": 0,
+        "explanation": "Lamarck proposed that physical changes acquired by an organism during its lifetime could be inherited by offspring, a concept disproved by Mendelian and molecular genetics."
+      },
+      {
+        "topic": "Microbiology & Diseases",
+        "question": "The causative pathogen responsible for Malaria in humans is a protozoan belonging to the genus:",
+        "options": [
+          "Trypanosoma",
+          "Plasmodium",
+          "Entamoeba",
+          "Ascaris"
+        ],
+        "answer": 1,
+        "explanation": "Malaria is caused by unicellular protozoan parasites of the genus *Plasmodium* (e.g., *P. falciparum*), transmitted via female *Anopheles* mosquitoes."
+      },
+      {
+        "topic": "Reproduction & Development",
+        "question": "The process by which an unfertilized egg develops into a complete living organism without fertilization by sperm is known as:",
+        "options": [
+          "Budding",
+          "Parthenogenesis",
+          "Fragmentation",
+          "Sporulation"
+        ],
+        "answer": 1,
+        "explanation": "Parthenogenesis is a form of asexual reproduction where an embryo develops directly from an unfertilized ovum (common in honeybees, aphids, and some reptiles)."
+      },
+      {
+        "topic": "Human Physiology & Nervous System",
+        "question": "Which part of the human brain is principally responsible for maintaining balance, posture, and muscular coordination?",
+        "options": [
+          "Cerebrum",
+          "Cerebellum",
+          "Medulla oblongata",
+          "Hypothalamus"
+        ],
+        "answer": 1,
+        "explanation": "The cerebellum coordinates voluntary motor movement, fine balance, gait, and muscular posture."
+      },
+      {
+        "topic": "Nutrition & Digestion",
+        "question": "Emulsification of dietary fats in the duodenum is brought about by:",
+        "options": [
+          "Lipase enzyme",
+          "Bile salts",
+          "Hydrochloric acid",
+          "Trypsin"
+        ],
+        "answer": 1,
+        "explanation": "Bile salts (produced by the liver and stored in the gallbladder) break large fat globules into microscopic droplets (emulsification), increasing surface area for lipase digestion."
+      },
+      {
+        "topic": "Plant Physiology & Transport",
+        "question": "Translocation of manufactured organic food substances from leaves to sink tissues in vascular plants occurs through the:",
+        "options": [
+          "Xylem",
+          "Phloem",
+          "Cambium",
+          "Epidermis"
+        ],
+        "answer": 1,
+        "explanation": "Phloem tissue (sieve tube elements and companion cells) is responsible for translocating sucrose and organic nutrients throughout the plant."
+      },
+      {
+        "topic": "Genetics & DNA Structure",
+        "question": "According to the Chargaff rule of base pairing in DNA, adenine ($A$) pairs with _____ via _____ hydrogen bonds.",
+        "options": [
+          "Guanine, 2",
+          "Thymine, 2",
+          "Cytosine, 3",
+          "Uracil, 2"
+        ],
+        "answer": 1,
+        "explanation": "In DNA, Adenine ($A$) pairs specifically with Thymine ($T$) through 2 hydrogen bonds, while Guanine ($G$) pairs with Cytosine ($C$) via 3 hydrogen bonds."
+      },
+      {
+        "topic": "Human Physiology & Respiration",
+        "question": "During inhalation in human respiration, the diaphragm contracts and moves _____ while the rib cage moves _____.",
+        "options": [
+          "Upward, inward",
+          "Downward, upward and outward",
+          "Downward, inward",
+          "Upward, downward"
+        ],
+        "answer": 1,
+        "explanation": "Inspiration involves contraction of the diaphragm (flattening/moving downward) and external intercostal muscles (pulling the ribcage upward and outward), increasing thoracic cavity volume."
+      },
+      {
+        "topic": "Classification & Diversity",
+        "question": "Which of the following phyla consists of unsegmented roundworms with a pseudocoelom?",
+        "options": [
+          "Annelida",
+          "Nematoda",
+          "Platyhelminthes",
+          "Arthropoda"
+        ],
+        "answer": 1,
+        "explanation": "Nematodes (phylum Nematoda) are unsegmented, cylindrical roundworms possessing a body cavity known as a pseudocoelom."
+      },
+      {
+        "topic": "Endocrine System & Hormones",
+        "question": "Insulin hormone, which regulates blood glucose concentration, is secreted by which specific cells of the pancreas?",
+        "options": [
+          "Alpha cells of Islets of Langerhans",
+          "Beta cells of Islets of Langerhans",
+          "Acinar exocrine cells",
+          "Chief cells"
+        ],
+        "answer": 1,
+        "explanation": "Beta cells located within the Islets of Langerhans in the pancreas secrete insulin to lower blood glucose levels."
+      },
+      {
+        "topic": "Plant Biology & Growth",
+        "question": "The response of plant shoots growing toward a directional light source is known as positive:",
+        "options": [
+          "Geotropism",
+          "Phototropism",
+          "Hydrotropism",
+          "Thigmotropism"
+        ],
+        "answer": 1,
+        "explanation": "Positive phototropism is the growth movement of plant aerial shoots toward light, mediated by auxin redistribution to the shaded side."
+      },
+      {
+        "topic": "Ecological Relationships",
+        "question": "A symbiotic relationship in which one organism benefits while the host is neither helped nor harmed is termed:",
+        "options": [
+          "Mutualism",
+          "Parasitism",
+          "Commensalism",
+          "Predation"
+        ],
+        "answer": 2,
+        "explanation": "Commensalism is a (+ / 0) biological interaction where one species gains benefit (e.g. shelter or transportation) without affecting the host."
+      },
+      {
+        "topic": "Tissue Systems & Movement",
+        "question": "Which type of muscle tissue is involuntary, non-striated, and found in the walls of hollow internal organs such as the gut?",
+        "options": [
+          "Skeletal muscle",
+          "Smooth muscle",
+          "Cardiac muscle",
+          "Voluntary muscle"
+        ],
+        "answer": 1,
+        "explanation": "Smooth muscle consists of spindle-shaped, non-striated, single-nucleated cells operating under involuntary control in organ walls."
+      }
+    ]
+  }
+}
