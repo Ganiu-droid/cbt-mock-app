@@ -810,6 +810,69 @@
       gap: 8px;
     }
 
+    .topic-search-wrap {
+      position: relative;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .topic-search-input {
+      width: 100%;
+      padding: 10px 38px 10px 14px;
+      font-size: 0.92rem;
+      border: 2px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      outline: none;
+      background: #ffffff;
+      color: var(--text-main);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .topic-search-input:focus {
+      border-color: var(--jamb-green);
+      box-shadow: 0 0 0 3px rgba(0, 107, 53, 0.12);
+    }
+
+    .topic-search-clear {
+      position: absolute;
+      right: 10px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .topic-search-clear:hover {
+      color: var(--jamb-red);
+      background: #f1f5f9;
+    }
+
+    .topic-search-clear.visible {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .no-topics-msg {
+      display: none;
+      text-align: center;
+      padding: 18px;
+      background: #f8fafc;
+      border: 1.5px dashed var(--border-color);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
     .custom-controls-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -1979,6 +2042,22 @@
             <button type="button" id="select-all-subjects-btn" class="btn btn-secondary btn-sm">Toggle All Subjects</button>
           </div>
 
+          <div class="topic-search-wrap">
+            <input
+              type="text"
+              id="topic-search-input"
+              class="topic-search-input"
+              placeholder="Search for a topic or subject (e.g., Gas Laws, Indices, Oral English)..."
+              aria-label="Search topics"
+              autocomplete="off"
+            />
+            <button type="button" id="topic-search-clear" class="topic-search-clear" title="Clear search" aria-label="Clear search">&times;</button>
+          </div>
+
+          <div id="no-topics-msg" class="no-topics-msg">
+            No topics match your search. Try a different keyword.
+          </div>
+
           <div id="subject-picker-list" class="subject-picker-list">
             <!-- Dynamically populated from questions.json -->
           </div>
@@ -2604,6 +2683,9 @@
       const subjectPickerList = document.getElementById("subject-picker-list");
       const selectAllSubjectsBtn = document.getElementById("select-all-subjects-btn");
       const questionsPerSubjectSelect = document.getElementById("questions-per-subject-select");
+      const topicSearchInput = document.getElementById("topic-search-input");
+      const topicSearchClear = document.getElementById("topic-search-clear");
+      const noTopicsMsg = document.getElementById("no-topics-msg");
 
       const previewSubjectCount = document.getElementById("preview-subject-count");
       const previewQuestionCount = document.getElementById("preview-question-count");
@@ -3199,6 +3281,40 @@
           cb.closest(".subject-config-card").classList.toggle("selected", cb.checked);
         });
         updateCustomPreview();
+      });
+
+      function filterTopicsBySearch() {
+        const query = topicSearchInput.value.trim().toLowerCase();
+        topicSearchClear.classList.toggle("visible", query.length > 0);
+
+        let visibleCards = 0;
+        document.querySelectorAll(".subject-config-card").forEach((card) => {
+          const subjName = (card.dataset.subject || "").toLowerCase();
+          const subjMatches = query.length > 0 && subjName.includes(query);
+          const topicLabels = Array.from(card.querySelectorAll(".topics-grid .topic-checkbox-label"));
+          let visibleTopics = 0;
+
+          topicLabels.forEach((label) => {
+            const cb = label.querySelector(".topic-cb");
+            const topicText = (cb ? cb.value : label.textContent).toLowerCase();
+            const isMatch = !query || subjMatches || topicText.includes(query);
+            label.style.display = isMatch ? "flex" : "none";
+            if (isMatch) visibleTopics++;
+          });
+
+          const showCard = !query || visibleTopics > 0;
+          card.style.display = showCard ? "block" : "none";
+          if (showCard) visibleCards++;
+        });
+
+        noTopicsMsg.style.display = query && visibleCards === 0 ? "block" : "none";
+      }
+
+      topicSearchInput.addEventListener("input", filterTopicsBySearch);
+      topicSearchClear.addEventListener("click", () => {
+        topicSearchInput.value = "";
+        filterTopicsBySearch();
+        topicSearchInput.focus();
       });
 
       questionsPerSubjectSelect.addEventListener("change", updateCustomPreview);
