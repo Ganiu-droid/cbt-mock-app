@@ -1,0 +1,10 @@
+{
+  "files": [
+    "questions.json",
+    "utme_chemistry_chunk1",
+    "physics_extra.json",
+    "chemistry_extra.json",
+    "mathematics_extra.json",
+    "biology_extra.json"
+  ]
+}

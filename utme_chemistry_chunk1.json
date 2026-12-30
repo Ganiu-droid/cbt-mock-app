@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "passages": {},
+  "subjects": {
+    "Chemistry": [
+      {
+        "topic": "Gas Laws",
+        "question": "If pressure ($P$) of a gas is increased while its temperature ($T$) remains constant, what happens to its volume ($V$)?",
+        "options": [
+          "Volume increases",
+          "Volume remains constant",
+          "Volume decreases",
+          "Volume becomes zero"
+        ],
+        "answer": 2,
+        "explanation": "According to Boyle's Law ($P \\propto \\frac{1}{V}$ at constant temperature), increasing the pressure of a fixed mass of gas results in a proportional decrease in volume."
+      },
+      {
+        "topic": "Acid-Base & pH",
+        "question": "If the pH of a substance is 3, what is the concentration of $\\text{H}_3\\text{O}^+$?",
+        "options": [
+          "$1 \\times 10^{-3}\\text{ mol/dm}^3$",
+          "$1 \\times 10^{-4}\\text{ mol/dm}^3$",
+          "$1 \\times 10^3\\text{ mol/dm}^3$",
+          "$3 \\times 10^{-1}\\text{ mol/dm}^3$"
+        ],
+        "answer": 0,
+        "explanation": "pH is defined as $-\\log_{10}[\\text{H}_3\\text{O}^+]$. Therefore, $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}} = 10^{-3} = 1 \\times 10^{-3}\\text{ mol/dm}^3$."
+      },
+      {
+        "topic": "Redox Reactions",
+        "question": "What colour change occurs when potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$) reacts with a reducing agent?",
+        "options": [
+          "Orange to green",
+          "Green to orange",
+          "Red to blue",
+          "Yellow to brown"
+        ],
+        "answer": 0,
+        "explanation": "Potassium dichromate is an oxidizing agent with an orange colour due to $\\text{Cr}_2\\text{O}_7^{2-}$. When reduced to chromium(III) ions ($\\text{Cr}^{3+}$), it changes colour from orange to green."
+      },
+      {
+        "topic": "Environmental Chemistry",
+        "question": "Which oxide pollutant causes irritation of the eyes, nose, and respiratory tract?",
+        "options": [
+          "Carbon monoxide",
+          "Nitrogen oxide",
+          "Sulphur dioxide",
+          "Ozone"
+        ],
+        "answer": 2,
+        "explanation": "Sulphur dioxide ($\\text{SO}_2$) is an acidic gas and major atmospheric pollutant that reacts with moisture on mucous membranes, causing severe irritation to the eyes, nose, and respiratory tract."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "What is the IUPAC name of the compound $\\text{C}_6\\text{H}_5\\text{OH}$?",
+        "options": [
+          "Benzyl alcohol",
+          "Phenol",
+          "Benzene hydroxide",
+          "Hydroxybenzene"
+        ],
+        "answer": 1,
+        "explanation": "The IUPAC name for an aromatic benzene ring attached directly to a hydroxyl group ($\\text{-OH}$) is phenol (also systematically named hydroxybenzene, but IUPAC retains Phenol as the preferred IUPAC name)."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "What is the main product formed when an alkene undergoes hydration in the presence of concentrated $\\text{H}_2\\text{SO}_4$?",
+        "options": [
+          "Alcohol",
+          "Alkane",
+          "Ketone",
+          "Ester"
+        ],
+        "answer": 0,
+        "explanation": "Hydration of an alkene involves the addition of a water molecule across the carbon-carbon double bond in the presence of an acid catalyst (like conc. $\\text{H}_2\\text{SO}_4$), forming an alkanol (alcohol)."
+      },
+      {
+        "topic": "Carbohydrates & Biomolecules",
+        "question": "Acid hydrolysis of maltose produces:",
+        "options": [
+          "Fructose",
+          "Mannose",
+          "Glucose",
+          "Galactose"
+        ],
+        "answer": 2,
+        "explanation": "Maltose is a disaccharide composed of two $\\alpha$-glucose units connected by an $\\alpha(1\\rightarrow 4)$ glycosidic linkage. Complete acid hydrolysis yields two molecules of glucose."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "How many isomers does $\\text{C}_4\\text{H}_{10}$ have?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "explanation": "Butane ($\\text{C}_4\\text{H}_{10}$) has 2 structural isomers: n-butane (butane) and isobutane (2-methylpropane)."
+      },
+      {
+        "topic": "Inorganic Chemistry",
+        "question": "What is formed when calcium reacts with water?",
+        "options": [
+          "Calcium oxide",
+          "Calcium hydroxide",
+          "Calcium carbonate",
+          "Calcium nitrate"
+        ],
+        "answer": 1,
+        "explanation": "Calcium reacts steadily with cold water according to the reaction $\\text{Ca} + 2\\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2 + \\text{H}_2$, producing calcium hydroxide and hydrogen gas."
+      },
+      {
+        "topic": "Chemical Bonding",
+        "question": "What is the hybridization of the central atom in methane ($\\text{CH}_4$)?",
+        "options": [
+          "sp",
+          "sp\u00b2",
+          "sp\u00b3",
+          "sp\u00b3d"
+        ],
+        "answer": 2,
+        "explanation": "The central carbon atom in methane forms 4 single $\\sigma$-bonds arranged tetrahedrally, requiring $\\text{sp}^3$ hybridization."
+      },
+      {
+        "topic": "Metals & Industrial Chemistry",
+        "question": "Why is aluminium used in the construction of airplanes?",
+        "options": [
+          "It is malleable and heavy",
+          "It resists water",
+          "It is light and does not corrode easily",
+          "It is magnetic and shiny"
+        ],
+        "answer": 2,
+        "explanation": "Aluminium has a low density (lightweight) and rapidly forms a protective oxide layer ($\\text{Al}_2\\text{O}_3$) that prevents further corrosion, making it ideal for aircraft construction."
+      },
+      {
+        "topic": "Gas Laws",
+        "question": "Which formula is used to calculate the number of moles using pressure, volume, and temperature?",
+        "options": [
+          "$PV = nRT$",
+          "$V = nRTC$",
+          "$n = \\frac{PV}{RT}$",
+          "$n = \\frac{RT}{PV}$"
+        ],
+        "answer": 2,
+        "explanation": "From the ideal gas law $PV = nRT$, rearranging for the number of moles ($n$) yields $n = \\frac{PV}{RT}$."
+      },
+      {
+        "topic": "Inorganic Chemistry",
+        "question": "Thermal decomposition of potassium nitrate ($\\text{KNO}_3$) produces:",
+        "options": [
+          "Potassium oxide and oxygen",
+          "Potassium nitrite and oxygen",
+          "Potassium nitrate and nitrogen",
+          "Potassium and nitrogen dioxide"
+        ],
+        "answer": 1,
+        "explanation": "Group 1 nitrates (except $\\text{LiNO}_3$) decompose on heating to yield the metal nitrite and oxygen gas: $2\\text{KNO}_3(s) \\rightarrow 2\\text{KNO}_2(s) + \\text{O}_2(g)$."
+      },
+      {
+        "topic": "Redox Reactions",
+        "question": "Which of the following is a redox reaction?",
+        "options": [
+          "$\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$",
+          "$\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$",
+          "$\\text{BaCl}_2 + \\text{Na}_2\\text{SO}_4 \\rightarrow \\text{BaSO}_4 + 2\\text{NaCl}$",
+          "$\\text{AgNO}_3 + \\text{HCl} \\rightarrow \\text{AgCl} + \\text{HNO}_3$"
+        ],
+        "answer": 1,
+        "explanation": "In $\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$, zinc loses electrons (oxidation, $0 \\rightarrow +2$) while copper ions gain electrons (reduction, $+2 \\rightarrow 0$), making it a redox reaction."
+      },
+      {
+        "topic": "Thermodynamics",
+        "question": "For the reaction $2\\text{SO}_{2(g)} + \\text{O}_{2(g)} \\rightarrow 2\\text{SO}_{3(g)}$, the standard heats of formation of $\\text{SO}_{2(g)}$ and $\\text{SO}_{3(g)}$ are $-297\\text{ kJ mol}^{-1}$ and $-396\\text{ kJ mol}^{-1}$ respectively. What is the heat change of the reaction?",
+        "options": [
+          "$-99\\text{ kJ mol}^{-1}$",
+          "$-198\\text{ kJ mol}^{-1}$",
+          "$+198\\text{ kJ mol}^{-1}$",
+          "$+683\\text{ kJ mol}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta H_{\\text{rxn}} = \\sum \\Delta H_f^\\circ(\\text{products}) - \\sum \\Delta H_f^\\circ(\\text{reactants}) = [2(-396)] - [2(-297) + 0] = -792 - (-594) = -198\\text{ kJ mol}^{-1}$."
+      },
+      {
+        "topic": "Organic Chemistry",
+        "question": "Which of the following produces effervescence with sodium hydrogen carbonate ($\\text{NaHCO}_3$)?",
+        "options": [
+          "Ethanoic acid",
+          "Ethane",
+          "Bromine water",
+          "Propene"
+        ],
+        "answer": 0,
+        "explanation": "Carboxylic acids like ethanoic acid ($\\text{CH}_3\\text{COOH}$) react with hydrogen carbonates to liberate carbon dioxide gas ($\\text{CO}_2$), producing visible effervescence."
+      },
+      {
+        "topic": "Thermodynamics",
+        "question": "The only factor that affects the internal energy of an ideal gas is:",
+        "options": [
+          "Pressure",
+          "Temperature",
+          "Volume",
+          "Number of moles"
+        ],
+        "answer": 1,
+        "explanation": "According to Joule's law for ideal gases, the internal energy of an ideal gas depends solely on its absolute temperature ($U = U(T)$)."
+      },
+      {
+        "topic": "Separation Techniques",
+        "question": "In the food processing industry, the separation technique used for analytical purposes is:",
+        "options": [
+          "Crystallization",
+          "Distillation",
+          "Chromatography",
+          "Centrifugation"
+        ],
+        "answer": 2,
+        "explanation": "Chromatography is widely used for qualitative and quantitative analysis to separate, identify, and measure complex mixtures of compounds in food products."
+      },
+      {
+        "topic": "States of Matter",
+        "question": "An example of a solid-gas mixture is:",
+        "options": [
+          "Smoke",
+          "Foam",
+          "Fog",
+          "Mist"
+        ],
+        "answer": 0,
+        "explanation": "Smoke consists of fine solid carbon/ash particles dispersed in air (a solid-in-gas aerosol)."
+      },
+      {
+        "topic": "Acid-Base & pH",
+        "question": "Which of the following will dissolve in water to give a solution with a pH greater than 7?",
+        "options": [
+          "$\\text{NaCl}$",
+          "$\\text{Na}_2\\text{CO}_3$",
+          "$\\text{Na}_2\\text{SO}_4$",
+          "$\\text{NaHSO}_4$"
+        ],
+        "answer": 1,
+        "explanation": "$\\text{Na}_2\\text{CO}_3$ is a salt formed from a strong base ($\\text{NaOH}$) and a weak acid ($\\text{H}_2\\text{CO}_3$). Its carbonate ion undergoes hydrolysis to form $\\text{OH}^-$ ions, yielding an alkaline solution ($\\text{pH} > 7$)."
+      }
+    ]
+  }
+}
