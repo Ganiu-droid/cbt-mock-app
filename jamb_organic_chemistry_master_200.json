@@ -4,7 +4,7 @@
   "subjects": {
     "Chemistry": [
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "The ability of carbon atoms to form long chains and rings with themselves is known as",
         "options": [
           "isomerism",
@@ -17,31 +17,31 @@
       },
       {
         "topic": "Atomic Structure & Quantum Numbers",
-        "question": "What is the hybridization of the carbon atoms in methane (CH_4), ethene (C_2H_4), and ethyne (C_2H_2) re$\\text{sp}$ectively?",
+        "question": "What is the hybridization of the carbon atoms in methane ($\\\\text{C}\\\\text{H}_4$), ethene ($\\\\text{C}_2\\\\text{H}_4$), and ethyne ($\\\\text{C}_2\\\\text{H}_2$) respectively?",
         "options": [
-          "$\\text{sp}$^3, $\\text{sp}$^2, $\\text{sp}$",
-          "$\\text{sp}$, $\\text{sp}$^2, $\\text{sp}$^3",
-          "$\\text{sp}$^2, $\\text{sp}$^3, $\\text{sp}$",
-          "$\\text{sp}$^3, $\\text{sp}$, $\\text{sp}$^2"
+          "sp^3, sp^2, sp",
+          "sp, sp^2, sp^3",
+          "sp^2, sp^3, sp",
+          "sp^3, sp, sp^2"
         ],
         "answer": 0,
         "explanation": "In methane ($\\text{CH}_4$), carbon is $\\text{sp}^3$ hybridized (4 single $\\sigma$ bonds). In ethene ($\\text{C}_2\\text{H}_4$), carbon is $\\text{sp}^2$ hybridized (1 double bond). In ethyne ($\\text{C}_2\\text{H}_2$), carbon is $\\text{sp}$ hybridized (1 triple bond)."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the bond angle and geometry around an $\\text{sp}$^2-hybridized carbon atom?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the bond angle and geometry around an sp^2-hybridized carbon atom?",
         "options": [
-          "$109.5^\\circ$, tetrahedral",
-          "$120^\\circ$, trigonal planar",
-          "$180^\\circ$, linear",
-          "$90^\\circ$, square planar"
+          "109.5^\\circ, tetrahedral",
+          "120^\\circ, trigonal planar",
+          "180^\\circ, linear",
+          "90^\\circ, square planar"
         ],
         "answer": 1,
-        "explanation": "An $\\text{$\\text{sp}$}^2$-hybridized carbon atom has three bonding orbitals arranged in a trigonal planar geometry with a bond angle of $120^\\circ$."
+        "explanation": "An $\\text{sp}^2$-hybridized carbon atom has trigonal planar geometry with bond angles of $120^\\circ$."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
-        "question": "How many sigma (σ) and pi (π) bonds are present in a molecule of ethyne ($\text{H}-\text{C}\\equiv\text{C}-\text{H}$)?",
+        "topic": "Hydrocarbons: Alkynes & Aromatics",
+        "question": "How many sigma (σ) and pi (π) bonds are present in a molecule of ethyne ($\\text{H}-\\text{C}\\equiv\\text{C}-\\text{H}$)?",
         "options": [
           "3σ and 2π",
           "2σ and 3π",
@@ -49,22 +49,22 @@
           "4σ and 1π"
         ],
         "answer": 0,
-        "explanation": "Ethyne ($\\text{H}-\\text{C}\\equiv\\text{C}-\\text{H}$) contains 3 single $\\sigma$ bonds ($2 \\times \\text{C}-\\text{H}$ and $1 \\times \\text{C}-\\text{C}$) and 2 $\\pi$ bonds in the $\\text{C}\\equiv\\text{C}$ triple bond."
+        "explanation": "Ethyne ($\\text{H}-\\text{C}\\equiv\\text{C}-\\text{H}$) contains $3\\sigma$ bonds (2 $\\text{C}-\\text{H}$ and 1 $\\text{C}-\\text{C}$) and $2\\pi$ bonds in the triple bond."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which of the following is NOT a characteristic of a homologous series?",
         "options": [
           "Members share the same general molecular formula",
-          "Consecutive members differ by a -$\\text{CH}_2$- unit (molar mass 14)",
+          "Consecutive members differ by a -$\\\\text{C}\\\\text{H}_2$- unit (molar mass 14)",
           "Members have identical physical properties",
           "Members show similar chemical properties"
         ],
         "answer": 2,
-        "explanation": "Members of a homologous series have varying physical properties (e.g. boiling point increases with molar mass), whereas chemical properties remain similar."
+        "explanation": "Members of a homologous series show a gradual gradation (change) in physical properties (boiling point, density), not identical physical properties."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which of the following pairs of compounds are functional group isomers?",
         "options": [
           "But-1-ene and but-2-ene",
@@ -73,11 +73,11 @@
           "Propan-1-ol and propan-2-ol"
         ],
         "answer": 1,
-        "explanation": "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$) and propan-2-one ($\\text{CH}_3\\text{COCH}_3$) both share the molecular formula $\\text{C}_3\\text{H}_6\\text{O}$ but contain different functional groups (aldehyde vs. ketone)."
+        "explanation": "Propanal (an aldehyde, $\\text{C}_3\\text{H}_6\\text{O}$) and propan-2-one (a ketone, $\\text{C}_3\\text{H}_6\\text{O}$) have the same molecular formula but different functional groups, making them functional group isomers."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "How many structural isomers does hexane (C_6H_1_4) have?",
+        "question": "How many structural isomers does hexane ($\\\\text{C}_6\\\\text{H}_1_4$) have?",
         "options": [
           "3",
           "4",
@@ -88,7 +88,7 @@
         "explanation": "Hexane ($\\text{C}_6\\text{H}_{14}$) has 5 structural isomers: n-hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, and 2,3-dimethylbutane."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Geometric (cis-trans) isomerism is possible in",
         "options": [
           "propene",
@@ -97,10 +97,10 @@
           "ethyne"
         ],
         "answer": 1,
-        "explanation": "1,2-Dichloroethene ($\\text{CHCl}=\\text{CHCl}$) exhibits cis-trans (geometric) isomerism because each carbon of the double bond is attached to two different atoms ($-\\text{H}$ and $-\\text{Cl}$)."
+        "explanation": "1,2-dichloroethene has restricted rotation around the $\\text{C}=\\text{C}$ double bond and different groups on each double-bonded carbon, exhibiting cis-trans isomerism."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "A compound will exhibit optical isomerism if it contains",
         "options": [
           "a carbon-carbon double bond",
@@ -109,31 +109,31 @@
           "a benzene ring"
         ],
         "answer": 1,
-        "explanation": "Optical isomerism requires a chiral (asymmetric) carbon atom bonded to four completely different atoms or groups of atoms."
+        "explanation": "Optical isomerism requires an asymmetric (chiral) carbon atom attached to four non-identical atoms or groups."
       },
       {
         "topic": "Atomic Structure & Quantum Numbers",
         "question": "What is the empirical formula of an organic compound containing 40.0% carbon, 6.7% hydrogen, and 53.3% oxygen by mass? (C=12, H=1, O=16)",
         "options": [
           "CHO",
-          "$\\text{CH}_2$O",
-          "C_2H_4O_2",
-          "$\\text{CH}_3$O"
+          "$\\\\text{C}\\\\text{H}_2\\\\text{O}$",
+          "$\\\\text{C}_2\\\\text{H}_4\\\\text{O}_2$",
+          "$\\\\text{C}\\\\text{H}_3\\\\text{O}$"
         ],
         "answer": 1,
-        "explanation": "Moles: $\\text{C} = \\frac{40.0}{12} = 3.33$, $\\text{H} = \\frac{6.7}{1} = 6.7$, $\\text{O} = \\frac{53.3}{16} = 3.33$. Ratio $\\text{C}:\\text{H}:\\text{O} = 1:2:1$, giving the empirical formula $\\text{CH}_2\\text{O}$."
+        "explanation": "Moles: $\\text{C} = 40.0/12 = 3.33$, $\\text{H} = 6.7/1 = 6.7$, $\\text{O} = 53.3/16 = 3.33$. Ratio $\\text{C}:\\text{H}:\\text{O} = 1:2:1 \\Rightarrow \\text{CH}_2\\text{O}$."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "If the compound in Question 10 has a vapour density of 30, what is its molecular formula?",
         "options": [
-          "$\\text{CH}_2$O",
-          "C_2H_4O_2",
-          "C_3H_6O_3",
-          "C_4H_8O_4"
+          "$\\\\text{C}\\\\text{H}_2\\\\text{O}$",
+          "$\\\\text{C}_2\\\\text{H}_4\\\\text{O}_2$",
+          "$\\\\text{C}_3\\\\text{H}_6\\\\text{O}_3$",
+          "$\\\\text{C}_4\\\\text{H}_8\\\\text{O}_4$"
         ],
         "answer": 1,
-        "explanation": "Molar mass $= 2 \\times \\text{Vapour Density} = 2 \\times 30 = 60\\text{ g/mol}$. Empirical mass of $\\text{CH}_2\\text{O} = 12 + 2 + 16 = 30$. $n = \\frac{60}{30} = 2$, so molecular formula $= (\\text{CH}_2\\text{O})_2 = \\text{C}_2\\text{H}_4\\text{O}_2$."
+        "explanation": "Molar Mass $= 2 \\times \\text{Vapour Density} = 2 \\times 30 = 60\\text{ g/mol}$. Empirical formula mass of $\\text{CH}_2\\text{O} = 30$. $n = 60/30 = 2 \\Rightarrow (\\text{CH}_2\\text{O})_2 = \\text{C}_2\\text{H}_4\\text{O}_2$."
       },
       {
         "topic": "Separation Techniques & Purification",
@@ -145,23 +145,23 @@
           "Sublimation"
         ],
         "answer": 2,
-        "explanation": "Distillation under reduced pressure (vacuum distillation) lowers the boiling point of thermally sensitive liquids, preventing decomposition prior to boiling."
+        "explanation": "Distillation under reduced pressure lowers the boiling point of liquids, preventing thermal decomposition."
       },
       {
         "topic": "Separation Techniques & Purification",
-        "question": "Which element is detected in an organic compound by fusing it with sodium metal and adding freshly prepared FeSO_4 followed by FeCl_3 and dilute H_2SO_4 to get a Prussian blue precipitate?",
+        "question": "Which element is detected in an organic compound by fusing it with sodium metal and adding freshly prepared $\\\\text{Fe}\\\\text{S}\\\\text{O}_4$ followed by $\\\\text{Fe}\\\\text{Cl}_3$ and dilute H_2SO_4 to get a Prussian blue precipitate?",
         "options": [
           "Sulphur",
           "Nitrogen",
           "Chlorine",
-          "Pho$\\text{sp}$horus"
+          "Phosphorus"
         ],
         "answer": 1,
-        "explanation": "Lassaigne's test for Nitrogen involves fusing the organic compound with sodium metal to form $\\text{NaCN}$, which reacts with $\\text{FeSO}_4$, $\\text{FeCl}_3$, and dilute $\\text{H}_2\\text{SO}_4$ to yield a Prussian blue precipitate of $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$."
+        "explanation": "Lassaigne's test for nitrogen involves sodium fusion forming $\\text{NaCN}$, which reacts with $\\text{FeSO}_4/\\text{FeCl}_3$ to yield Prussian blue $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\text{CH}_3\text{CH(Cl)CH(CH}_3\text{)CH}_2\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(Cl)CH(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "2-chloro-3-methylpentane",
           "4-chloro-3-methylpentane",
@@ -169,11 +169,11 @@
           "2-ethyl-3-chlorobutane"
         ],
         "answer": 0,
-        "explanation": "Numbering from the left gives substituents at positions 2 and 3: 2-chloro-3-methylpentane."
+        "explanation": "Numbering from left gives lowest locants to substituents: 2-chloro-3-methylpentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\text{CH}_3\text{CH=CH}-\text{C}\\equiv\text{CH}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH=CH}-\\text{C}\\equiv\\text{CH}$.",
         "options": [
           "Pent-3-en-1-yne",
           "Pent-2-en-4-yne",
@@ -184,8 +184,8 @@
         "explanation": "Numbering begins from the triple bond end to give functional groups lower locants: pent-3-en-1-yne."
       },
       {
-        "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "What is the IUPAC name of $\text{HOCH}_2\text{CH(CH}_3\text{)COOH}$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{HOCH}_2\\text{CH(CH}_3\\text{)COOH}$?",
         "options": [
           "3-hydroxy-2-methylpropanoic acid",
           "1-hydroxy-2-methylpropanoic acid",
@@ -193,19 +193,19 @@
           "2-(hydroxymethyl)propanoic acid"
         ],
         "answer": 0,
-        "explanation": "The carboxylic acid group ($-\\text{COOH}$) has top priority (C1). The $-\\text{OH}$ is at C3 and $-\\text{CH}_3$ at C2: 3-hydroxy-2-methylpropanoic acid."
+        "explanation": "The $-\\text{COOH}$ group has highest priority (C1). $-\\text{OH}$ is at C3, $-\\text{CH}_3$ at C2: 3-hydroxy-2-methylpropanoic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which of the following has the highest priority when numbering a polyfunctional organic compound?",
         "options": [
-          "$-\\text{OH}$",
-          "$-\\text{CHO}$",
-          "$-\\text{COOH}$",
-          "-$\\text{NH}_2$"
+          "-OH",
+          "-CHO",
+          "-COOH",
+          "-NH_2"
         ],
         "answer": 2,
-        "explanation": "The $-\\text{COOH}$ (carboxylic acid) group has the highest priority in IUPAC polyfunctional nomenclature."
+        "explanation": "According to IUPAC priority rules: $-\\text{COOH} > -\\text{CHO} > -\\text{OH} > -\\text{NH}_2$."
       },
       {
         "topic": "Atomic Structure & Quantum Numbers",
@@ -217,34 +217,34 @@
           "electrophiles"
         ],
         "answer": 2,
-        "explanation": "Homolytic bond cleavage $\\text{sp}$lits a shared electron pair equally between the two bonded atoms, generating neutral $\\text{sp}$ecies with unpaired electrons called free radicals."
+        "explanation": "Homolytic cleavage splits a covalent bond symmetrically, leaving one unshared electron on each atom to produce free radicals."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "Laboratory preparation of methane is carried out by heating anhydrous sodium ethanoate with",
         "options": [
-          "quicklime ($\\text{CaO}$)",
-          "soda lime ($\\text{NaOH}$ + $\\text{CaO}$)",
+          "quicklime (CaO)",
+          "soda lime (NaOH + CaO)",
           "concentrated H_2SO_4",
           "ethanol"
         ],
         "answer": 1,
-        "explanation": "Methane is prepared by decarboxylating sodium ethanoate with soda lime ($\\text{$\\text{NaOH}$} + \\text{$\\text{CaO}$}$) under heat: $\\text{CH}_3\\text{COONa} + \\text{$\\text{NaOH}$} \\rightarrow \\text{CH}_4 + \\text{Na}_2\\text{CO}_3$."
+        "explanation": "Heating sodium ethanoate with soda lime ($\\text{NaOH} + \\text{CaO}$) causes decarboxylation: $\\text{CH}_3\\text{COONa} + \\text{NaOH} \\rightarrow \\text{CH}_4 + \\text{Na}_2\\text{CO}_3$."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Why is soda lime preferred over pure caustic soda ($\\text{NaOH}$) in the laboratory preparation of methane?",
+        "question": "Why is soda lime preferred over pure caustic soda (NaOH) in the laboratory preparation of methane?",
         "options": [
           "Soda lime is cheaper",
           "Soda lime is non-deliquescent and does not attack glass",
           "Soda lime acts as an oxidizing agent",
-          "Pure $\\text{NaOH}$ does not react with sodium ethanoate"
+          "Pure NaOH does not react with sodium ethanoate"
         ],
         "answer": 1,
-        "explanation": "Soda lime is non-deliquescent and does not soften or attack glass apparatus at high temperatures unlike pure $\\text{NaOH}$."
+        "explanation": "Soda lime is non-deliquescent and does not melt or attack laboratory glassware like pure $\\text{NaOH}$."
       },
       {
-        "topic": "Carboxylic Acids, Esters & Saponification",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "What is the main chemical reaction characteristic of alkanes?",
         "options": [
           "Addition",
@@ -253,11 +253,11 @@
           "Esterification"
         ],
         "answer": 1,
-        "explanation": "Alkanes are saturated hydrocarbons with strong $\\text{C}-\\text{C}$ and $\\text{C}-\\text{H}$ $\\sigma$ bonds, making substitution their characteristic reaction."
+        "explanation": "Alkanes are saturated hydrocarbons and primarily undergo substitution reactions (e.g. chlorination under UV light)."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "How many moles of oxygen are required for the complete combustion of 1 mole of propane (C_3H_8)?",
+        "question": "How many moles of oxygen are required for the complete combustion of 1 mole of propane ($\\\\text{C}_3\\\\text{H}_8$)?",
         "options": [
           "3",
           "4",
@@ -265,7 +265,7 @@
           "6"
         ],
         "answer": 2,
-        "explanation": "Combustion of propane: $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$. Exactly 5 moles of $\\text{O}_2$ are required per mole of $\\text{C}_3\\text{H}_8$."
+        "explanation": "Combustion of propane: $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$. 5 moles of $\\text{O}_2$ required per mole of $\\text{C}_3\\text{H}_8$."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
@@ -277,7 +277,7 @@
           "Ammoniacal copper(I) chloride"
         ],
         "answer": 1,
-        "explanation": "Ethene reacts with acidified $\\text{KMnO}_4$ solution, reducing purple $\\text{MnO}_4^-$ to colourless $\\text{Mn}^{2+}$ (or brown $\\text{MnO}_2$)."
+        "explanation": "Unsaturated alkenes decolorize purple acidified $\\text{KMnO}_4$ solution (Baeyer's test) to form a colorless diol."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
@@ -289,7 +289,7 @@
           "2-chlorobutane"
         ],
         "answer": 1,
-        "explanation": "Markovnikov's rule: Hydrogen adds to the carbon with more hydrogen atoms ($-\\text{CH}_2$), while chlorine adds to the more substituted carbon, forming 2-chloro-2-methylpropane."
+        "explanation": "Markovnikov's rule states that $\\text{H}^+$ adds to the carbon with more hydrogens. Addition of $\\text{HCl}$ to 2-methylpropene yields 2-chloro-2-methylpropane."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
@@ -301,10 +301,10 @@
           "sodium ethanoate"
         ],
         "answer": 1,
-        "explanation": "Ethyne is prepared by hydrolyzing calcium dicarbide: $\\text{CaC}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{C}_2\\text{H}_2 + \\text{Ca(OH)}_2$."
+        "explanation": "Cold water reacts with calcium dicarbide: $\\text{CaC}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{C}_2\\text{H}_2 + \\text{Ca(OH)}_2$."
       },
       {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which gas is used in oxy-acetylene torches for welding and cutting metals?",
         "options": [
           "Ethene",
@@ -316,7 +316,7 @@
         "explanation": "Ethyne (acetylene) burns in pure oxygen to produce an intensely hot flame ($>3000^\\circ\\text{C}$) used in oxy-acetylene welding."
       },
       {
-        "topic": "Polymers & Synthetic Materials",
+        "topic": "Hydrocarbons: Alkynes & Aromatics",
         "question": "When ethyne is passed through a red-hot iron tube, it polymerizes to form",
         "options": [
           "polythene",
@@ -325,7 +325,7 @@
           "naphthalene"
         ],
         "answer": 1,
-        "explanation": "Passing ethyne through a red-hot iron tube induces cyclic trimerization to form benzene ($3\\text{C}_2\\text{H}_2 \\rightarrow \\text{C}_6\\text{H}_6$)."
+        "explanation": "Passing ethyne through a red-hot iron tube polymerizes three molecules of ethyne into benzene ($3\\text{C}_2\\text{H}_2 \\rightarrow \\text{C}_6\\text{H}_6$)."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
@@ -337,11 +337,11 @@
           "silver mirror"
         ],
         "answer": 1,
-        "explanation": "Terminal alkynes contain acidic acidic protons ($-\\text{C}\\equiv\\text{C}-\\text{H}$) that react with ammoniacal silver nitrate to precipitate silver dicarbide (yellowish-white precipitate)."
+        "explanation": "Terminal alkynes react with ammoniacal silver nitrate to form a yellowish-white precipitate of silver dicarbide/acetylide."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Hydration of ethyne in the presence of dilute H_2SO_4 and HgSO_4 catalyst at $60^\\circ$\\text{C} yields",
+        "topic": "Hydrocarbons: Alkynes & Aromatics",
+        "question": "Hydration of ethyne in the presence of dilute H_2SO_4 and HgSO_4 catalyst at 60^\\circC yields",
         "options": [
           "ethanol",
           "ethanal",
@@ -349,10 +349,10 @@
           "ethene"
         ],
         "answer": 1,
-        "explanation": "Catalytic hydration of ethyne using $\\text{HgSO}_4 / \\text{H}_2\\text{SO}_4$ forms vinyl alcohol, which rapidly tautomerizes to ethanal (acetaldehyde)."
+        "explanation": "Hydration of ethyne with $\\text{H}_2\\text{SO}_4/\\text{HgSO}_4$ forms vinyl alcohol, which tautomerizes to ethanal (acetaldehyde)."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Controlled catalytic hydrogenation of but-2-yne using Lindlar’s catalyst produces",
         "options": [
           "butane",
@@ -361,11 +361,11 @@
           "but-1-ene"
         ],
         "answer": 1,
-        "explanation": "Lindlar's catalyst (poisoned palladium) stereoselectively reduces alkynes to cis-alkenes (cis-but-2-ene)."
+        "explanation": "Lindlar's catalyst (poisoned $\\text{Pd/CaCO}_3$) carries out selective cis-hydrogenation of alkynes to cis-alkenes."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "Which of the following statements about benzene ($\\text{C}_6\\text{H}_6$) is TRUE?",
+        "question": "Which of the following statements about benzene ($\\\\text{C}_6\\\\text{H}_6$) is TRUE?",
         "options": [
           "It rapidly decolorizes bromine water in the dark",
           "All carbon-carbon bond lengths in benzene are equal",
@@ -373,7 +373,7 @@
           "It readily undergoes addition reactions with HCl"
         ],
         "answer": 1,
-        "explanation": "Delocalized $\\pi$-electron cloud in benzene equalizes all carbon-carbon bond lengths ($1.39\\text{ \\AA}$), intermediate between single and double bonds."
+        "explanation": "Resonance delocalization makes all six carbon-carbon bond lengths in benzene equal ($0.139\\text{ nm}$, intermediate between single and double bonds)."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
@@ -385,19 +385,19 @@
           "elimination"
         ],
         "answer": 1,
-        "explanation": "Benzene undergoes electrophilic aromatic substitution when reacting with $\\text{HNO}_3 / \\text{H}_2\\text{SO}_4$ nitrating mixture."
+        "explanation": "Nitration of benzene is an electrophilic aromatic substitution reaction."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
         "question": "In the nitration of benzene, what is the active electrophile?",
         "options": [
-          "$\\text{NO}_2$^-",
-          "$\\text{NO}_2$^+",
+          "NO_2^-",
+          "NO_2^+",
           "NO_3^-",
-          "H$\\text{NO}_2$"
+          "HNO_2"
         ],
         "answer": 1,
-        "explanation": "Concentrated $\\text{H}_2\\text{SO}_4$ protonates $\\text{HNO}_3$ to generate the nitronium electrophile ($\\text{NO}_2^+$)."
+        "explanation": "Concentrated $\\text{HNO}_3$ and $\\text{H}_2\\text{SO}_4$ generate the nitronium ion electrophile: $\\text{NO}_2^+$."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
@@ -409,16 +409,16 @@
           "cyclohexene"
         ],
         "answer": 2,
-        "explanation": "High-pressure catalytic hydrogenation of benzene fully saturates the ring to produce cyclohexane ($\\text{C}_6\\text{H}_{12}$)."
+        "explanation": "Full catalytic hydrogenation of benzene breaks all delocalized $\\pi$ bonds to yield cyclohexane ($\\text{C}_6\\text{H}_{12}$)."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
         "question": "Which of the following is an ortho/para-directing group on a benzene ring?",
         "options": [
-          "$-\\text{NO}_2$",
-          "$-\\text{COOH}$",
-          "$-\\text{CH}_3$",
-          "$-\\text{CN}$"
+          "-NO_2",
+          "-COOH",
+          "-$\\\\text{C}\\\\text{H}_3$",
+          "-CN"
         ],
         "answer": 2,
         "explanation": "Alkyl groups like $-\\text{CH}_3$ are electron-donating and direct incoming electrophiles to the ortho and para positions."
@@ -433,10 +433,10 @@
           "Hexachlorocyclohexane"
         ],
         "answer": 2,
-        "explanation": "In the presence of UV light / sunlight, chlorine attacks the methyl side-chain via free-radical substitution, producing (chloromethyl)benzene (benzyl chloride)."
+        "explanation": "In sunlight (UV light), chlorine attacks the methyl side-chain via free-radical substitution to form (chloromethyl)benzene (benzyl chloride)."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "Ozonolysis of ethene followed by hydrolysis in the presence of zinc dust yields",
         "options": [
           "ethanal",
@@ -445,10 +445,10 @@
           "ethanoic acid"
         ],
         "answer": 1,
-        "explanation": "Ozonolysis of ethene followed by reductive zinc hydrolysis cleaves the double bond to produce two molecules of methanal (formaldehyde)."
+        "explanation": "Ozonolysis of ethene ($\\text{CH}_2=\\text{CH}_2$) splits the double bond to yield two molecules of methanal (formaldehyde, $\\text{HCHO}$)."
       },
       {
-        "topic": "Separation Techniques & Purification",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "Which test distinguishes ethene from ethane?",
         "options": [
           "Ignition test (burning in air)",
@@ -457,22 +457,22 @@
           "Reaction with sodium metal"
         ],
         "answer": 2,
-        "explanation": "Ethene (unsaturated) rapidly decolorizes bromine in $\\text{CCl}_4$ from reddish-brown to colourless via addition, whereas saturated ethane does not react."
+        "explanation": "Ethene decolorizes reddish-brown bromine water/$\\text{CCl}_4$ via addition, while ethane does not react in the dark."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Which of the following hydrocarbons has the highest percentage of carbon by mass?",
+        "options": [
+          "$\\\\text{C}\\\\text{H}_4$",
+          "$\\\\text{C}_2\\\\text{H}_6$",
+          "$\\\\text{C}_2\\\\text{H}_4$",
+          "$\\\\text{C}_2\\\\text{H}_2$"
+        ],
+        "answer": 3,
+        "explanation": "Percentage carbon: Ethyne ($\\text{C}_2\\text{H}_2$) has $\\frac{24}{26} \\times 100\\% = 92.3\\%\\text{ C}$, highest among the listed hydrocarbons."
       },
       {
         "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Which of the following hydrocarbons has the highest percentage of carbon by mass?",
-        "options": [
-          "CH_4",
-          "C_2H_6",
-          "C_2H_4",
-          "C_2H_2"
-        ],
-        "answer": 3,
-        "explanation": "Ethyne ($\\text{C}_2\\text{H}_2$) has a carbon-to-hydrogen mass ratio of $24:2 = 92.3\\%$ carbon, higher than ethene ($85.7\\%$) or ethane ($80\\%$)."
-      },
-      {
-        "topic": "Alkanols, Alkanals & Alkanones",
         "question": "The reaction of 2-bromobutane with hot alcoholic KOH yields primarily",
         "options": [
           "butan-2-ol",
@@ -481,19 +481,19 @@
           "butane"
         ],
         "answer": 2,
-        "explanation": "Dehydrohalogenation of 2-bromobutane with hot alcoholic $\\text{KOH}$ follows Zaitsev's rule to yield the more substituted, stable alkene: but-2-ene."
+        "explanation": "Hot alcoholic $\\text{KOH}$ induces dehydrohalogenation via Saytzeff's rule to produce the most substituted alkene, but-2-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Chlorofluorocarbons (CFCs) are banned or restricted globally primarily because they",
         "options": [
           "cause acid rain",
-          "deplete the strato$\\text{sp}$heric ozone layer",
+          "deplete the stratospheric ozone layer",
           "are highly flammable",
           "cause eutrophication in water bodies"
         ],
         "answer": 1,
-        "explanation": "CFCs decompose under UV light in the strato$\\text{sp}$here to release free chlorine radicals ($\\text{Cl}^\\bullet$), which catalytically destroy the protective ozone layer."
+        "explanation": "Chlorofluorocarbons (CFCs) release chlorine free radicals under UV light, catalytically destroying stratospheric ozone."
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
@@ -505,10 +505,10 @@
           "Cyclohexene"
         ],
         "answer": 1,
-        "explanation": "Benzene is monocyclic, planar, and fully conjugated with $6\\pi$ electrons ($4n+2$ where $n=1$), satisfying Hückel's rule for aromaticity."
+        "explanation": "Hückel's rule requires $(4n+2)\\pi$ delocalized electrons. Benzene has $6\\pi$ electrons ($n=1$), making it aromatic."
       },
       {
-        "topic": "Separation Techniques & Purification",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "The primary method used to separate crude oil into useful fractions in a refinery is",
         "options": [
           "destructive distillation",
@@ -517,10 +517,10 @@
           "chromatography"
         ],
         "answer": 1,
-        "explanation": "Fractional distillation separates crude oil components based on differences in their boiling point ranges."
+        "explanation": "Crude oil is separated into fractions based on boiling point differences using fractional distillation."
       },
       {
-        "topic": "Biomolecules & Environmental Chemistry",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Arrange the following petroleum fractions in order of increasing boiling point: I. Kerosene  II. Petrol (Gasoline)  III. Diesel  IV. Lubricating oil",
         "options": [
           "II, I, III, IV",
@@ -541,7 +541,7 @@
           "Naphtha"
         ],
         "answer": 1,
-        "explanation": "Kerosene (paraffin fraction) is refined to make jet fuel (aviation turbine fuel)."
+        "explanation": "Kerosene (paraffin oil) is purified for use as aviation turbine fuel."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -553,7 +553,7 @@
           "decreases the octane rating of petrol"
         ],
         "answer": 0,
-        "explanation": "Cracking breaks long-chain alkanes into higher-demand short-chain gasoline hydrocarbons and valuable alkene monomers."
+        "explanation": "Catalytic cracking breaks large, less useful gas oil fractions into smaller petrol molecules and valuable alkene feedstocks."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -565,7 +565,7 @@
           "To separate crude oil from water"
         ],
         "answer": 1,
-        "explanation": "Catalytic reforming rearranges straight-chain alkanes into branched and aromatic hydrocarbons, significantly enhancing anti-knock quality (octane rating)."
+        "explanation": "Catalytic reforming rearranges straight-chain alkanes into branched and aromatic hydrocarbons to increase octane ratings."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -577,7 +577,7 @@
           "90% benzene and 10% petrol"
         ],
         "answer": 1,
-        "explanation": "An octane number of 90 indicates an anti-knock performance matching a mixture of $90\\%$ 2,2,4-trimethylpentane (isooctane) and $10\\%$ n-heptane."
+        "explanation": "Octane rating of 90 matches the anti-knock performance of a mixture of $90\\%$ isooctane and $10\\%$ n-heptane."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -589,7 +589,7 @@
           "it damages rubber tires"
         ],
         "answer": 1,
-        "explanation": "Tetraethyllead(IV) releases toxic lead particulates into the atmo$\\text{sp}$here, causing severe brain and kidney damage."
+        "explanation": "Tetraethyllead releases toxic lead into the atmosphere, causing neurological damage and poisoning catalytic converters."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -604,7 +604,7 @@
         "explanation": "Natural gas consists of about $80-95\\%$ methane ($\\text{CH}_4$)."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "Alkanols have much higher boiling points than alkanes of comparable molecular mass because of",
         "options": [
           "van der Waals forces",
@@ -613,14 +613,14 @@
           "covalent network structures"
         ],
         "answer": 1,
-        "explanation": "Alkanols contain polar $-\\text{OH}$ groups capable of forming strong intermolecular hydrogen bonds, requiring higher energy to boil."
+        "explanation": "Alkanols contain polar $-\\text{OH}$ groups that form strong intermolecular hydrogen bonds, requiring extra thermal energy to boil."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Hydrocarbons: Alkanes & Alkenes",
         "question": "Industrial ethanol is manufactured from ethene by",
         "options": [
           "fermentation",
-          "catalytic hydration using steam and H_3PO_4 at 300^\\circ\\text{C}",
+          "catalytic hydration using steam and H_3PO_4 at 300^\\circC",
           "reduction of ethanoic acid",
           "alkaline hydrolysis of chloroethane"
         ],
@@ -637,7 +637,7 @@
           "Invertase"
         ],
         "answer": 1,
-        "explanation": "Maltase hydrolyzes maltose into two glucose molecules during fermentation."
+        "explanation": "Maltase hydrolyzes maltose into glucose during fermentation."
       },
       {
         "topic": "Separation Techniques & Purification",
@@ -649,7 +649,7 @@
           "CO_2 stops the reaction"
         ],
         "answer": 1,
-        "explanation": "Concentrations above $14-15\\%$ ethanol denature enzymes and kill yeast cells, halting fermentation."
+        "explanation": "Ethanol concentrations above $15\\%$ denature enzymes and kill yeast cells, halting fermentation."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -661,7 +661,7 @@
           "Ethanol"
         ],
         "answer": 2,
-        "explanation": "Tertiary alkanols (like 2-methylpropan-2-ol) lack a hydrogen atom on the carbon bearing the $-\\text{OH}$ group, resisting oxidation without carbon chain cleavage."
+        "explanation": "Tertiary alcohols like 2-methylpropan-2-ol lack a hydrogen atom on the hydroxyl-bearing carbon and resist oxidation under mild conditions."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -673,11 +673,11 @@
           "yellow to blue"
         ],
         "answer": 1,
-        "explanation": "Acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ is reduced from orange $\\text{Cr}_2\\text{O}_7^{2-}$ to green $\\text{Cr}^{3+}$ as it oxidizes ethanol to ethanal."
+        "explanation": "Acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ oxidizes ethanol to ethanoic acid, reducing orange chromium(VI) $\\text{Cr}_2\\text{O}_7^{2-}$ to green chromium(III) $\\text{Cr}^{3+}$."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Heating excess ethanol with concentrated H_2SO_4 at $140^\\circ$\\text{C} produces",
+        "question": "Heating excess ethanol with concentrated H_2SO_4 at 140^\\circC produces",
         "options": [
           "ethene",
           "ethoxyethane",
@@ -685,10 +685,10 @@
           "ethyl hydrogentetraoxosulphate(VI)"
         ],
         "answer": 1,
-        "explanation": "Intermolecular dehydration of excess ethanol at $140^\\circ$\\text{C}$ with concentrated $\\text{H}_2\\text{SO}_4$ forms ethoxyethane (diethyl ether)."
+        "explanation": "Intermolecular dehydration of excess ethanol at $140^\\circ\\text{C}$ with concentrated $\\text{H}_2\\text{SO}_4$ forms ethoxyethane (diethyl ether)."
       },
       {
-        "topic": "Separation Techniques & Purification",
+        "topic": "Alkanols, Alkanals & Alkanones",
         "question": "Reaction of sodium metal with ethanol liberates",
         "options": [
           "oxygen gas",
@@ -697,7 +697,7 @@
           "ethene"
         ],
         "answer": 1,
-        "explanation": "Sodium reacts with ethanol to release hydrogen gas and form sodium ethoxide: $2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{Na} \\rightarrow 2\\text{C}_2\\text{H}_5\\text{ONa} + \\text{H}_2$."
+        "explanation": "Ethanol reacts with sodium metal to release hydrogen gas: $2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{Na} \\rightarrow 2\\text{C}_2\\text{H}_5\\text{ONa} + \\text{H}_2\\uparrow$."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -709,7 +709,7 @@
           "Molisch's test"
         ],
         "answer": 0,
-        "explanation": "Lucas reagent ($\\text{ZnCl}_2$ in conc. $\\text{HCl}$) tests alcohol substitution: tertiary alcohols form immediate turbidity, secondary take 5-10 minutes, primary do not react at room temperature."
+        "explanation": "The Lucas reagent ($\\text{ZnCl}_2$ in conc. $\\text{HCl}$) causes immediate turbidity with $3^\\circ$ alcohols, 5-10 min with $2^\\circ$, and no reaction at room temperature with $1^\\circ$ alcohols."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -721,7 +721,7 @@
           "a blue-black colour"
         ],
         "answer": 1,
-        "explanation": "Aldehydes and ketones undergo condensation with 2,4-DNP to yield yellow or orange crystalline 2,4-dinitrophenylhydrazone precipitates."
+        "explanation": "Brady's reagent (2,4-DNP) reacts with carbonyl groups ($-\\text{C}=\\text{O}$) in aldehydes and ketones to form yellow/orange hydrazone precipitates."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -733,7 +733,7 @@
           "Ethoxyethane"
         ],
         "answer": 1,
-        "explanation": "Tollens' reagent oxidizes aldehydes (propanal) to carboxylate ions while reducing $\\text{Ag}^+$ to metallic silver (silver mirror). Ketones do not react."
+        "explanation": "Tollens' reagent oxidizes aldehydes (propanal) to carboxylate salts while depositing a reflective silver mirror ($\\text{Ag}^0$). Ketones do not react."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -745,7 +745,7 @@
           "Methanal"
         ],
         "answer": 3,
-        "explanation": "Methanal ($\\text{HCHO}$) lacks a methyl carbonyl ($\\text{CH}_3\\text{C=O}$) or $\\text{CH}_3\\text{CH(OH)}-$ group, giving a negative iodoform test."
+        "explanation": "Methanal ($\\text{HCHO}$) lacks a methyl carbonyl $\\text{CH}_3\\text{C}=\\text{O}$ or $\\text{CH}_3\\text{CH(OH)}$ group and cannot give a positive iodoform test."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -757,11 +757,11 @@
           "propane"
         ],
         "answer": 1,
-        "explanation": "Reduction of ketones (propanone) with $\\text{NaBH}_4$ or $\\text{LiAlH}_4$ yields secondary alcohols (propan-2-ol)."
+        "explanation": "Reduction of propanone (a ketone) with $\\text{NaBH}_4$ or $\\text{LiAlH}_4$ yields the secondary alcohol propan-2-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\text{CH}_3\text{OCH(CH}_3)_2$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{OCH(CH}_3)_2$?",
         "options": [
           "2-methoxypropane",
           "1-methoxypropane",
@@ -769,7 +769,7 @@
           "2-ethoxyethane"
         ],
         "answer": 0,
-        "explanation": "The longest chain attached to the ether oxygen is propane, with a methoxy group at position 2: 2-methoxypropane."
+        "explanation": "The longest carbon chain in the ether alkoxyalkane is propane (C3), with a methoxy group at C2: 2-methoxypropane."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -781,11 +781,11 @@
           "They have very high boiling points"
         ],
         "answer": 1,
-        "explanation": "Ethers possess unreactive $\\text{C}-\\text{O}-\\text{C}$ linkages and a polar oxygen atom capable of solvating cations, making them ideal inert solvents."
+        "explanation": "Ethers are relatively unreactive due to strong $\\text{C}-\\text{O}$ bonds and act as polar aprotic solvents for Grignard reagents."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Which compound is commonly known as formalin when dissolved in water (40% solution) and used to preserve biological $\\text{sp}$ecimens?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Which compound is commonly known as formalin when dissolved in water (40% solution) and used to preserve biological specimens?",
         "options": [
           "Ethanal",
           "Methanal",
@@ -793,7 +793,7 @@
           "Methanol"
         ],
         "answer": 1,
-        "explanation": "Formalin is a $40\\%$ aqueous solution of methanal (formaldehyde) used as a biological preservative."
+        "explanation": "A $40\\%$ aqueous solution of methanal (formaldehyde) is known as formalin."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -805,10 +805,10 @@
           "methane"
         ],
         "answer": 0,
-        "explanation": "Controlled oxidation of methanol yields methanal (formaldehyde)."
+        "explanation": "Controlled oxidation of primary alcohol methanol yields methanal (formaldehyde)."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which of the following is most soluble in water?",
         "options": [
           "Hexan-1-ol",
@@ -817,7 +817,7 @@
           "Ethanol"
         ],
         "answer": 3,
-        "explanation": "Short-chain alkanols (ethanol) dissolve completely in water because the hydrophobic hydrocarbon tail is small relative to the hydrophilic $-\\text{OH}$ group."
+        "explanation": "Ethanol has the shortest hydrocarbon chain, allowing its polar $-\\text{OH}$ group to dominate and make it completely miscible with water."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -829,19 +829,19 @@
           "contain double bonds"
         ],
         "answer": 1,
-        "explanation": "Alkanoic acids form stable intermolecularly hydrogen-bonded cyclic dimers, effectively doubling their molecular size and raising boiling points."
+        "explanation": "Alkanoic acids form stable hydrogen-bonded dimers held together by two hydrogen bonds per pair, elevating boiling points above alkanols."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Which of the following acids is strongest?",
         "options": [
-          "$\\text{CH}_3$COOH",
-          "$\\text{CH}_2$ClCOOH",
-          "CHCl_2COOH",
+          "$\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$",
+          "$\\\\text{C}\\\\text{H}_2\\\\text{Cl}\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$",
+          "$\\\\text{C}\\\\text{H}\\\\text{Cl}_2\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$",
           "CCl_3COOH"
         ],
         "answer": 3,
-        "explanation": "Electron-withdrawing chlorine atoms increase acid strength by inductive stabilization of the carboxylate anion: $\\text{CCl}_3\\text{COOH}$ is the strongest."
+        "explanation": "Trichloroethanoic acid ($\\text{CCl}_3\\text{COOH}$) is strongest because three highly electronegative chlorine atoms exert a strong electron-withdrawing inductive effect that stabilizes the carboxylate anion."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -853,7 +853,7 @@
           "Lactobacillus"
         ],
         "answer": 0,
-        "explanation": "Aerobic fermentation of ethanol by *Acetobacter* (*Mycoderma aceti*) produces ethanoic acid (vinegar)."
+        "explanation": "*Mycoderma aceti* (*Acetobacter*) oxidizes ethanol aerobically to ethanoic acid (vinegar)."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -865,11 +865,11 @@
           "Propyl propanoate"
         ],
         "answer": 1,
-        "explanation": "Propanoic acid + ethanol $\\rightarrow$ ethyl propanoate + water."
+        "explanation": "Esterification of propanoic acid and ethanol yields ethyl propanoate."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "In the esterification reaction $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$, concentrated H_2SO_4 acts as a",
+        "question": "In the esterification reaction $\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} \\rightleftharpoons \\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$, concentrated H_2SO_4 acts as a",
         "options": [
           "catalyst and dehydrating agent",
           "oxidizing agent",
@@ -877,7 +877,7 @@
           "bleaching agent"
         ],
         "answer": 0,
-        "explanation": "Concentrated $\\text{H}_2\\text{SO}_4$ acts as a catalyst and absorbs water, shifting equilibrium toward ester formation."
+        "explanation": "Concentrated $\\text{H}_2\\text{SO}_4$ acts as both a catalyst and a dehydrating agent, absorbing water to shift equilibrium toward ester products."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
@@ -889,10 +889,10 @@
           "high solubility in water"
         ],
         "answer": 1,
-        "explanation": "Esters have volatile structures with characteristic fruity aromas used for food flavorings and perfumes."
+        "explanation": "Esters possess pleasant, fruity odors used as synthetic flavorings and fragrances."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Fats and oils are naturally occurring esters formed from fatty acids and",
         "options": [
           "ethanol",
@@ -901,7 +901,7 @@
           "methanol"
         ],
         "answer": 2,
-        "explanation": "Fats and oils are triesters formed between glycerol (propane-1,2,3-triol) and long-chain fatty acids."
+        "explanation": "Fats and oils are triesters formed from propane-1,2,3-triol (glycerol) and long-chain fatty acids."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
@@ -913,10 +913,10 @@
           "hydrolysis"
         ],
         "answer": 1,
-        "explanation": "Catalytic hydrogenation (adding $\\text{H}_2$ across double bonds over Ni catalyst) solidifies liquid vegetable oils into margarine."
+        "explanation": "Catalytic hydrogenation of liquid vegetable oils with nickel catalyst hardens them into solid margarine by saturating double bonds."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "What is the main chemical difference between fats and oils?",
         "options": [
           "Fats contain mostly saturated fatty acid chains; oils contain mostly unsaturated chains",
@@ -925,7 +925,7 @@
           "Oils have higher melting points than fats"
         ],
         "answer": 0,
-        "explanation": "Fats contain predominantly saturated fatty acid chains (solid at room temperature), whereas oils contain unsaturated fatty acids (liquid at room temperature)."
+        "explanation": "Fats contain predominantly saturated fatty acid chains (solid at room temp), whereas oils contain unsaturated chains (liquid at room temp)."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
@@ -937,7 +937,7 @@
           "harden the glycerol"
         ],
         "answer": 1,
-        "explanation": "Brine increases ionic strength, decreasing soap solubility and precipitating ('salting out') soap from the reaction mixture."
+        "explanation": "Adding saturated $\\text{NaCl}$ (brine) increases ionic strength, precipitating (salting out) the soap out of glycerol solution."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
@@ -949,7 +949,7 @@
           "They react with dissolved oxygen"
         ],
         "answer": 0,
-        "explanation": "Soap anions ($\\text{RCOO}^-$) react with $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ in hard water to form insoluble scum precipitates."
+        "explanation": "Soap carboxylate ions react with $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ in hard water to form insoluble scum (e.g. calcium stearate)."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
@@ -961,22 +961,22 @@
           "They are non-foaming"
         ],
         "answer": 1,
-        "explanation": "Synthetic detergents form soluble calcium and magnesium salts, lathering effectively even in hard water."
+        "explanation": "Synthetic detergents form soluble calcium and magnesium salts, lathering effectively even in hard or acidic water."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "The hydrophobic part of a soap molecule (such as C_1_7H_3_5COO^-Na^+) is the",
+        "question": "The hydrophobic part of a soap molecule (such as $\\\\text{C}_1_7\\\\text{H}_3_5\\\\text{C}\\\\text{O}\\\\text{O}$^-Na^+) is the",
         "options": [
           "-COO^- head",
           "Na^+ ion",
-          "long hydrocarbon chain (-C_1_7H_3_5)",
+          "long hydrocarbon chain (-$\\\\text{C}_1_7\\\\text{H}_3_5$)",
           "water molecule"
         ],
         "answer": 2,
-        "explanation": "The long hydrocarbon chain ($-\\text{C}_{17}\\text{H}_{35}$) is non-polar and hydrophobic (water-repelling)."
+        "explanation": "The long hydrocarbon tail ($-\\text{C}_{17}\\text{H}_{35}$) is non-polar and hydrophobic (water-repelling), dissolving in grease."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Which of the following compounds will liberate CO_2 gas when added to aqueous NaHCO_3?",
         "options": [
           "Ethanol",
@@ -985,7 +985,7 @@
           "Ethyl ethanoate"
         ],
         "answer": 2,
-        "explanation": "Ethanoic acid is a stronger acid than carbonic acid, di$\\text{sp}$lacing $\\text{CO}_2$ gas from sodium hydrogencarbonate ($\\text{NaHCO}_3$)."
+        "explanation": "Carboxylic acids (ethanoic acid) are stronger acids than carbonic acid and liberate $\\text{CO}_2$ gas from sodium hydrogen carbonate."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -997,7 +997,7 @@
           "3:1"
         ],
         "answer": 1,
-        "explanation": "Carbohydrates (hydrates of carbon) have the general formula $\\text{C}_x(\\text{H}_2\\text{O})_y$, giving a $\\text{H}:\\text{O}$ ratio of $2:1$."
+        "explanation": "Carbohydrates generally have the formula $\\text{C}_n(\\text{H}_2\\text{O})_m$, giving a hydrogen to oxygen ratio of $2:1$."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -1009,10 +1009,10 @@
           "Sucrose"
         ],
         "answer": 3,
-        "explanation": "Sucrose is a non-reducing disaccharide because its anomeric carbon atoms are locked in a glycosidic bond."
+        "explanation": "Sucrose is a non-reducing sugar because its glycosidic bond locks both anomeric carbons of glucose and fructose."
       },
       {
-        "topic": "Biomolecules & Environmental Chemistry",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Acid hydrolysis of sucrose yields an equimolar mixture of",
         "options": [
           "glucose and galactose",
@@ -1021,7 +1021,7 @@
           "fructose and galactose"
         ],
         "answer": 1,
-        "explanation": "Acid or enzymatic hydrolysis of sucrose yields one molecule of D-glucose and one molecule of D-fructose."
+        "explanation": "Acid or enzymatic hydrolysis of sucrose yields equimolar glucose and fructose (invert sugar)."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -1033,7 +1033,7 @@
           "Chitin"
         ],
         "answer": 2,
-        "explanation": "Glycogen is a highly branched glucose polymer serving as the principal carbohydrate storage in animal liver and muscle tissue."
+        "explanation": "Glycogen is a highly branched $\\alpha$-glucose polymer serving as primary energy storage in animal liver and muscle."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -1045,7 +1045,7 @@
           "Starch contains nitrogen atoms"
         ],
         "answer": 1,
-        "explanation": "Humans lack the enzyme cellulase required to hydrolyze $\\beta-1,4-$glycosidic bonds in cellulose."
+        "explanation": "Humans lack cellulase to digest $\\beta-1,4$-glycosidic linkages in cellulose."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
@@ -1057,7 +1057,7 @@
           "Fehling’s test"
         ],
         "answer": 1,
-        "explanation": "The Xanthoproteic test detects aromatic amino acids in proteins via nitration with concentrated $\\text{HNO}_3$, producing a yellow-orange color."
+        "explanation": "The xanthoproteic test involves nitration of aromatic amino acid residues (tyrosine, tryptophan) with conc. $\\text{HNO}_3$, producing a yellow-to-orange color."
       },
       {
         "topic": "Alkanols, Alkanals & Alkanones",
@@ -1069,22 +1069,22 @@
           "ether linkage"
         ],
         "answer": 2,
-        "explanation": "Amino acids are linked by peptide (amide) bonds ($-\\text{CO}-\\text{NH}-$) in proteins."
+        "explanation": "Amino acids are linked by peptide (amide) bonds ($-\\text{CO-NH}-$) formed via condensation."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Amino acids are described as amphoteric because they contain both",
         "options": [
           "an aldehyde and a ketone group",
-          "a basic amino (-$\\text{NH}_2$) group and an acidic carboxyl ($-\\text{COOH}$) group",
+          "a basic amino (-NH_2) group and an acidic carboxyl (-COOH) group",
           "two carboxyl groups",
           "a hydroxyl and an ester group"
         ],
         "answer": 1,
-        "explanation": "Amino acids contain both a basic amino group ($-\\text{NH}_2$) and an acidic carboxyl group ($-\\text{COOH}$), making them amphoteric."
+        "explanation": "Amino acids contain both an acidic carboxyl group ($-\\text{COOH}$) and a basic amino group ($-\\text{NH}_2$), making them amphoteric."
       },
       {
-        "topic": "Atomic Structure & Quantum Numbers",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "At its isoelectric point, an amino acid exists predominantly as a dipolar ion called a",
         "options": [
           "carbocation",
@@ -1093,7 +1093,7 @@
           "nucleophile"
         ],
         "answer": 1,
-        "explanation": "At its isoelectric point, an amino acid exists as a zwitterion carrying both positive and negative charges ($^+\\text{H}_3\text{N-CH(R)-COO}^-$)."
+        "explanation": "At its isoelectric point, an amino acid exists as a dipolar zwitterion ($^+\\text{H}_3\\text{N-CHR-COO}^-$)."
       },
       {
         "topic": "Polymers & Synthetic Materials",
@@ -1105,10 +1105,10 @@
           "Bakelite"
         ],
         "answer": 2,
-        "explanation": "Poly(tetrafluoroethene) (Teflon) is formed by addition polymerization of $\\text{CF}_2=\\text{CF}_2$ without loss of small molecules."
+        "explanation": "Poly(tetrafluoroethene) (Teflon) is formed by addition polymerization of tetrafluoroethene ($\\ext{CF}_2=\\ext{CF}_2$)."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Polymers & Synthetic Materials",
         "question": "What are the two monomers required to synthesize Nylon-6,6?",
         "options": [
           "Hexanedioic acid and hexane-1,6-diamine",
@@ -1129,10 +1129,10 @@
           "glucose monomers"
         ],
         "answer": 0,
-        "explanation": "Terylene is a polyester synthesized from ethane-1,2-diol and benzene-1,4-dicarboxylic acid."
+        "explanation": "Terylene (polyester) is formed from ethane-1,2-diol and benzene-1,4-dicarboxylic acid (terephthalic acid)."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Polymers & Synthetic Materials",
         "question": "Which of the following is a thermosetting plastic?",
         "options": [
           "Polythene",
@@ -1141,10 +1141,10 @@
           "Polyvinyl chloride (PVC)"
         ],
         "answer": 2,
-        "explanation": "Bakelite is a cross-linked thermosetting polymer that sets permanently upon heating and cannot be remolded."
+        "explanation": "Bakelite is a cross-linked thermosetting resin that cannot be remelted once molded."
       },
       {
-        "topic": "Carboxylic Acids, Esters & Saponification",
+        "topic": "Polymers & Synthetic Materials",
         "question": "Natural rubber is soft and sticky when warm, and brittle when cold. Its physical properties are improved by heating it with sulphur in a process called",
         "options": [
           "polymerization",
@@ -1153,7 +1153,7 @@
           "saponification"
         ],
         "answer": 1,
-        "explanation": "Vulcanization heats crude rubber with sulfur, cross-linking polymer chains to increase elasticity and mechanical strength."
+        "explanation": "Vulcanization heats natural rubber with sulfur to form cross-linking sulfur bridges, improving elasticity and thermal stability."
       },
       {
         "topic": "Polymers & Synthetic Materials",
@@ -1165,14 +1165,14 @@
           "Polypropene"
         ],
         "answer": 0,
-        "explanation": "Polyacrylonitrile (Orlon/Acrilan) forms synthetic fibers used as wool substitutes."
+        "explanation": "Polyacrylonitrile (Orlon/Acrilan) is a synthetic fiber used as a wool substitute."
       },
       {
         "topic": "Polymers & Synthetic Materials",
         "question": "Which of the following is a natural polymer?",
         "options": [
           "Nylon",
-          "Per$\\text{sp}$ex",
+          "Perspex",
           "Silk",
           "Neoprene"
         ],
@@ -1189,11 +1189,11 @@
           "they contain carbon-nitrogen double bonds"
         ],
         "answer": 1,
-        "explanation": "Amines possess an unshared lone pair of electrons on the nitrogen atom capable of accepting a proton (Brønsted-Lowry base)."
+        "explanation": "The nitrogen atom in amines possesses an unshared lone pair of electrons capable of accepting a proton ($\\ext{H}^+$)."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$NH$\\text{CH}_3$?",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{N}\\\\text{H}\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "N-methylethanamine",
           "N-ethylmethanamine",
@@ -1201,10 +1201,10 @@
           "1-methylaminomethane"
         ],
         "answer": 0,
-        "explanation": "The secondary amine $\\text{CH}_3\\text{CH}_2\\text{NHCH}_3$ has a methyl group on nitrogen and an ethyl chain: N-methylethanamine."
+        "explanation": "The longest carbon chain attached to nitrogen is ethanamine, with a methyl group on nitrogen: N-methylethanamine."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "2-methylbutane",
@@ -1216,7 +1216,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the correct IUPAC name for $\\text{CH}_3\\text{C(CH}_3)_2\\text{CH}_2\\text{CH}_3$?",
         "options": [
           "2,2-dimethylbutane",
@@ -1228,7 +1228,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,2-dimethylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(Cl)CH(CH}_3\\text{)CH}_3$.",
         "options": [
           "2-chloro-3-methylbutane",
@@ -1240,7 +1240,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-chloro-3-methylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(Br)CH(Cl)CH}_3$?",
         "options": [
           "3-bromo-2-chlorobutane",
@@ -1248,12 +1248,12 @@
           "2-chloro-3-bromobutane",
           "3-chloro-2-bromobutane"
         ],
-        "answer": 1,
-        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-bromo-3-chlorobutane."
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-bromo-2-chlorobutane."
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "Name the compound $(\\text{CH}_3)_3\\text{CCH}_2\\text{CH(CH}_3)_2$ according to IUPAC rules.",
+        "question": "Name the compound $\\text{(CH}_3)_3\\text{CCH}_2\\text{CH(CH}_3)_2$ according to IUPAC rules.",
         "options": [
           "2,2,4-trimethylpentane",
           "2,4,4-trimethylpentane",
@@ -1264,19 +1264,31 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,2,4-trimethylpentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Which of the following is the correct IUPAC name for CHCl_3?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{CH(C}_2\\text{H}_5\\text{)CH}_3$?",
+        "options": [
+          "2-ethylbutane",
+          "3-methylpentane",
+          "2-methylpentane",
+          "3-ethylbutane"
+        ],
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-ethylbutane."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Which of the following is the correct IUPAC name for $\\\\text{C}\\\\text{H}\\\\text{Cl}_3$?",
         "options": [
           "Chloromethane",
           "Dichloromethane",
           "Trichloromethane",
           "Tetrachloromethane"
         ],
-        "answer": 2,
-        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Trichloromethane."
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Chloromethane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(I)CH}_2\\text{CH(Br)CH}_3$?",
         "options": [
           "2-bromo-4-iodopentane",
@@ -1288,20 +1300,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-bromo-4-iodopentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Identify the IUPAC name of $\\text{CH}_3$\\text{CH}_2$C($\\text{CH}_3$)($\\text{C}_2\\text{H}_5$)$\\text{CH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Identify the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{C(CH}_3\\text{)(C}_2\\text{H}_5\\text{)CH}_3$.",
         "options": [
           "2-ethyl-2-methylbutane",
           "3,3-dimethylpentane",
           "3-ethyl-3-methylbutane",
           "2,2-dimethylpentane"
         ],
-        "answer": 1,
-        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3,3-dimethylpentane."
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-ethyl-2-methylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of Br$\\text{CH}_2$\\text{CH}_2$CH($\\text{CH}_3$)$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{BrCH}_2\\text{CH}_2\\text{CH(CH}_3\\text{)CH}_3$?",
         "options": [
           "1-bromo-3-methylbutane",
           "4-bromo-2-methylbutane",
@@ -1312,7 +1324,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-bromo-3-methylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name for $\\text{CH}_3\\text{CH(F)CH(Cl)CH(Br)CH}_3$.",
         "options": [
           "2-bromo-3-chloro-4-fluoropentane",
@@ -1324,20 +1336,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-bromo-3-chloro-4-fluoropentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $(\\text{C}_2\\text{H}_5)_4\\text{C}$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{(C}_2\\text{H}_5)_4\\text{C}$?",
         "options": [
           "Tetraethylmethane",
           "3,3-diethylpentane",
           "2,2-diethylpentane",
           "Nonane"
         ],
-        "answer": 1,
-        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3,3-diethylpentane."
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Tetraethylmethane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name the compound $\\text{CH}_3$CH($\\text{CH}_3$)CH($\\text{CH}_3$)$\\text{CH}_2$\\text{CH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name the compound $\\text{CH}_3\\text{CH(CH}_3\\text{)CH(CH}_3\\text{)CH}_2\\text{CH}_3$.",
         "options": [
           "2,3-dimethylpentane",
           "3,4-dimethylpentane",
@@ -1348,8 +1360,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,3-dimethylpentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_2\\text{Cl}-\\text{CHCl}_2$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_2\\\\text{Cl}-\\\\text{C}\\\\text{H}\\\\text{Cl}_2$?",
         "options": [
           "1,1,2-trichloroethane",
           "1,2,2-trichloroethane",
@@ -1360,8 +1372,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1,1,2-trichloroethane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$CH($\\text{CH}_2$Cl)$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{CH(CH}_2\\text{Cl)CH}_3$?",
         "options": [
           "1-chloro-2-methylbutane",
           "2-(chloromethyl)butane",
@@ -1372,8 +1384,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-chloro-2-methylbutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_3$C(Br)_2$\\text{CH}_2$\\text{CH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{C(Br)}_2\\text{CH}_2\\text{CH}_3$.",
         "options": [
           "2,2-dibromobutane",
           "3,3-dibromobutane",
@@ -1384,8 +1396,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,2-dibromobutane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$CH($\\text{C}_2\\text{H}_5$)CH($\\text{CH}_3$)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(C}_2\\text{H}_5\\text{)CH(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "3,4-dimethylhexane",
           "2-ethyl-3-methylpentane",
@@ -1408,8 +1420,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-ethyl-3-methylcyclohexane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of F$\\text{CH}_2$\\text{CH}_2$Cl?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{F}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2\\\\text{Cl}$?",
         "options": [
           "1-chloro-2-fluoroethane",
           "2-chloro-1-fluoroethane",
@@ -1420,8 +1432,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-chloro-2-fluoroethane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$CH($\\text{CH}_3$)$\\text{CH}_2$CH($\\text{CH}_3$)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH}_2\\text{CH(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "2,4-dimethylhexane",
           "3,5-dimethylhexane",
@@ -1432,8 +1444,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,4-dimethylhexane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH}=\\text{CH}_2$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$?",
+        "options": [
+          "Pent-2-ene",
+          "Pent-3-ene",
+          "Pent-1-ene",
+          "2-methylbut-2-ene"
+        ],
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Pent-2-ene."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH=CH}_2$.",
         "options": [
           "3-methylbut-1-ene",
           "2-methylbut-3-ene",
@@ -1444,8 +1468,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-methylbut-1-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_2$=C($\\text{CH}_3$)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_2\\text{=C(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "2-methylbut-1-ene",
           "3-methylbut-3-ene",
@@ -1456,7 +1480,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylbut-1-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Name the compound $\\text{CH}_3\\text{C}\\equiv\\text{CCH(CH}_3)_2$.",
         "options": [
           "4-methylpent-2-yne",
@@ -1468,8 +1492,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 4-methylpent-2-yne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_2=\\\\text{C}\\\\text{H}-\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}_2$?",
         "options": [
           "Buta-1,3-diene",
           "But-1,3-ene",
@@ -1480,8 +1504,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Buta-1,3-diene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_2=\\text{C(CH}_3\\text{)}-\\text{CH}=\\text{CH}_2$ (Isoprene).",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_2\\text{=C(CH}_3\\text{)}-\\text{CH=CH}_2$ (Isoprene).",
         "options": [
           "2-methylbuta-1,3-diene",
           "3-methylbuta-1,3-diene",
@@ -1492,8 +1516,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylbuta-1,3-diene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{ClCH}_2\\text{CH}=\\text{CH}_2$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{Cl}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}_2$?",
         "options": [
           "3-chloroprop-1-ene",
           "1-chloroprop-2-ene",
@@ -1504,8 +1528,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-chloroprop-1-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name $\\text{CH}_3\\text{CH(Br)CH}=\\text{CHCH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name $\\text{CH}_3\\text{CH(Br)CH=CHCH}_3$.",
         "options": [
           "4-bromopent-2-ene",
           "2-bromopent-3-ene",
@@ -1516,8 +1540,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 4-bromopent-2-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{HC}\\equiv\\text{C}-\\text{CH}_2-\\text{CH}=\\text{CH}_2$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{HC}\\equiv\\text{C}-\\text{CH}_2-\\text{CH=CH}_2$?",
         "options": [
           "Pent-1-en-4-yne",
           "Pent-4-en-1-yne",
@@ -1528,8 +1552,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Pent-1-en-4-yne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}=\\text{CH}-\\text{C}\\equiv\\text{CH}$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH=CH}-\\text{C}\\equiv\\text{CH}$?",
         "options": [
           "Pent-3-en-1-yne",
           "Pent-2-en-4-yne",
@@ -1540,7 +1564,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Pent-3-en-1-yne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{C(CH}_3)_2\\text{C}\\equiv\\text{CH}$.",
         "options": [
           "3,3-dimethylbut-1-yne",
@@ -1552,8 +1576,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3,3-dimethylbut-1-yne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name the compound $\\text{CH}_2=\\text{C(Cl)CH}_2\\text{Br}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(C}_2\\text{H}_5\\text{)CH=CH}_2$?",
+        "options": [
+          "3-methylpent-1-ene",
+          "2-ethylbut-3-ene",
+          "3-ethylbut-1-ene",
+          "3-methylpent-4-ene"
+        ],
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-methylpent-1-ene."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name the compound $\\text{CH}_2\\text{=C(Cl)CH}_2\\text{Br}$.",
         "options": [
           "3-bromo-2-chloroprop-1-ene",
           "1-bromo-2-chloroprop-2-ene",
@@ -1564,8 +1600,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-bromo-2-chloroprop-1-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$CH=C($\\text{CH}_3$)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH=C(CH}_3\\text{)CH}_2\\text{CH}_3$?",
         "options": [
           "3-methylpent-2-ene",
           "3-methylpent-3-ene",
@@ -1576,8 +1612,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-methylpent-2-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of BrC\\equiv C$\\text{CH}_2$\\text{CH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{BrC}\\equiv\\text{CCH}_2\\text{CH}_3$.",
         "options": [
           "1-bromobut-1-yne",
           "4-bromobut-3-yne",
@@ -1588,8 +1624,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-bromobut-1-yne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name $(\\text{CH}_3)_2\\text{C}=\\text{C(CH}_3)_2$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}_2$?",
+        "options": [
+          "Penta-1,3-diene",
+          "Penta-2,4-diene",
+          "Penta-1,4-diene",
+          "1,3-pentadiene"
+        ],
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Penta-1,3-diene."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name $\\text{(CH}_3)_2\\text{C=C(CH}_3)_2$.",
         "options": [
           "2,3-dimethylbut-2-ene",
           "1,1,2,2-tetramethylethene",
@@ -1600,7 +1648,19 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,3-dimethylbut-2-ene."
       },
       {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{C(CH}_2\\text{CH}_3\\text{)=CH}_2$?",
+        "options": [
+          "2-ethylbut-1-ene",
+          "3-ethylbut-3-ene",
+          "Hex-1-ene",
+          "2-methylpent-1-ene"
+        ],
+        "answer": 0,
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-ethylbut-1-ene."
+      },
+      {
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{HC}\\equiv\\text{C}-\\text{C}\\equiv\\text{CH}$?",
         "options": [
           "Buta-1,3-diyne",
@@ -1612,7 +1672,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Buta-1,3-diyne."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(Cl)C}\\equiv\\text{CCH}_3$.",
         "options": [
           "4-chloropent-2-yne",
@@ -1624,8 +1684,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 4-chloropent-2-yne."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\\text{CH}_3$CH(OH)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$?",
         "options": [
           "Butan-2-ol",
           "Butan-3-ol",
@@ -1636,8 +1696,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Butan-2-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Give the IUPAC name of $(\\text{CH}_3)_3\\text{COH}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{(CH}_3)_3\\text{COH}$.",
         "options": [
           "2-methylpropan-2-ol",
           "Butan-2-ol",
@@ -1648,8 +1708,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylpropan-2-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of HO$\\text{CH}_2$\\text{CH}_2$OH (Ethylene glycol)?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{H}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{H}$ (Ethylene glycol)?",
         "options": [
           "Ethane-1,2-diol",
           "Ethan-1,2-ol",
@@ -1660,7 +1720,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Ethane-1,2-diol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Name $\\text{HOCH}_2\\text{CH(OH)CH}_2\\text{OH}$ (Glycerol) using IUPAC nomenclature.",
         "options": [
           "Propane-1,2,3-triol",
@@ -1672,8 +1732,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Propane-1,2,3-triol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_2=\\text{CH}-\\text{CH}_2\\text{OH}$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_2=\\\\text{C}\\\\text{H}-\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{H}$?",
         "options": [
           "Prop-2-en-1-ol",
           "Prop-1-en-3-ol",
@@ -1684,7 +1744,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Prop-2-en-1-ol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH(OH)CH}_3$.",
         "options": [
           "3-methylbutan-2-ol",
@@ -1696,8 +1756,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-methylbutan-2-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\\text{CH}_3$O$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "Methoxyethane",
           "Ethoxymethane",
@@ -1708,8 +1768,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Methoxyethane."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Name $\\text{CH}_3$\\text{CH}_2$O$\\text{CH}_2$\\text{CH}_3$ according to IUPAC rules.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$ according to IUPAC rules.",
         "options": [
           "Ethoxyethane",
           "Diethyl ether",
@@ -1720,8 +1780,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Ethoxyethane."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of Cl$\\text{CH}_2$\\text{CH}_2$OH?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{Cl}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{H}$?",
         "options": [
           "2-chloroethan-1-ol",
           "1-chloroethan-2-ol",
@@ -1732,7 +1792,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-chloroethan-1-ol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH(CH}_3\\text{)CH}_3$.",
         "options": [
           "4-methylpentan-2-ol",
@@ -1744,8 +1804,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 4-methylpentan-2-ol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$OCH($\\text{CH}_3$)_2?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{OCH(CH}_3)_2$?",
         "options": [
           "2-ethoxypropane",
           "1-ethoxypropane",
@@ -1756,7 +1816,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-ethoxypropane."
       },
       {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Name the compound $\\text{HC}\\equiv\\text{C}-\\text{CH}_2\\text{OH}$.",
         "options": [
           "Prop-2-yn-1-ol",
@@ -1768,8 +1828,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Prop-2-yn-1-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\\text{CH}_3$C($\\text{CH}_3$)(OH)$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{C(CH}_3\\text{)(OH)CH}_2\\text{CH}_3$?",
         "options": [
           "2-methylbutan-2-ol",
           "3-methylbutan-3-ol",
@@ -1780,8 +1840,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylbutan-2-ol."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(OH)CH}=\\text{CH}_2$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(OH)CH=CH}_2$.",
         "options": [
           "But-3-en-2-ol",
           "But-1-en-3-ol",
@@ -1792,8 +1852,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: But-3-en-2-ol."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\\text{CH}_3$O-$\\text{CH}_2$\\text{CH}_2$-O$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{O}-\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2-\\\\text{O}\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "1,2-dimethoxyethane",
           "Dimethoxyethane",
@@ -1804,7 +1864,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1,2-dimethoxyethane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CHO}$?",
         "options": [
           "2-methylpropanal",
@@ -1816,8 +1876,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylpropanal."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Give the IUPAC name of $\\text{CH}_3$CO$\\text{CH}_2$\\text{CH}_3$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$.",
         "options": [
           "Butan-2-one",
           "Butan-3-one",
@@ -1828,7 +1888,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Butan-2-one."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(Br)CH}_2\\text{CHO}$?",
         "options": [
           "3-bromobutanal",
@@ -1840,7 +1900,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-bromobutanal."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "Name $\\text{CH}_3\\text{COCH(CH}_3)_2$ using IUPAC nomenclature.",
         "options": [
           "3-methylbutan-2-one",
@@ -1853,7 +1913,7 @@
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "What is the IUPAC name of HOOC$-\\text{COOH}$ (Oxalic acid)?",
+        "question": "What is the IUPAC name of $\\\\text{H}\\\\text{O}\\\\text{O}\\\\text{C}-\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$ (Oxalic acid)?",
         "options": [
           "Ethanedioic acid",
           "Ethan-1,2-oic acid",
@@ -1864,7 +1924,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Ethanedioic acid."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Carboxylic Acids, Esters & Saponification",
         "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(OH)COOH}$ (Lactic acid).",
         "options": [
           "2-hydroxypropanoic acid",
@@ -1876,7 +1936,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-hydroxypropanoic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(CH}_3\\text{)CH}_2\\text{COOH}$?",
         "options": [
           "3-methylbutanoic acid",
@@ -1888,8 +1948,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 3-methylbutanoic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name the compound $\\text{CH}_2$=CH$-\\text{COOH}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name the compound $\\\\text{C}\\\\text{H}_2=\\\\text{C}\\\\text{H}-\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$.",
         "options": [
           "Prop-2-enoic acid",
           "Prop-1-enoic acid",
@@ -1900,8 +1960,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Prop-2-enoic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of HCOO$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{H}\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "Ethyl methanoate",
           "Methyl ethanoate",
@@ -1912,8 +1972,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Ethyl methanoate."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_3$\\text{CH}_2$COOCH($\\text{CH}_3$)_2.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{COOCH(CH}_3)_2$.",
         "options": [
           "1-methylethyl propanoate",
           "Propyl propanoate",
@@ -1924,8 +1984,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 1-methylethyl propanoate."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$COO$\\text{CH}_2$\\text{CH}_2$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "Propyl ethanoate",
           "Ethyl propanoate",
@@ -1936,8 +1996,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Propyl ethanoate."
       },
       {
-        "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "Name HOOC-$\\text{CH}_2$-\\text{COOH}$ according to IUPAC rules.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name $\\\\text{H}\\\\text{O}\\\\text{O}\\\\text{C}-\\\\text{C}\\\\text{H}_2-\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$ according to IUPAC rules.",
         "options": [
           "Propanedioic acid",
           "Ethanedioic acid",
@@ -1948,8 +2008,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Propanedioic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3\\text{COCH}_2\\text{COCH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "Pentane-2,4-dione",
           "Pentan-2,4-one",
@@ -1960,8 +2020,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Pentane-2,4-dione."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Give the IUPAC name of $\\text{ClCH}_2\\text{COOH}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\\\text{Cl}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$.",
         "options": [
           "2-chloroethanoic acid",
           "1-chloroethanoic acid",
@@ -1972,7 +2032,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-chloroethanoic acid."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH(NH}_2\\text{)COOH}$ (Alanine)?",
         "options": [
           "2-aminopropanoic acid",
@@ -1984,8 +2044,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-aminopropanoic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name OHC-$\\text{CH}_2$-\\text{CHO}$ according to IUPAC nomenclature.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name OHC-CH_2-CHO according to IUPAC nomenclature.",
         "options": [
           "Propanedial",
           "Ethanedial",
@@ -1996,8 +2056,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Propanedial."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$CH(Cl)COO$\\text{CH}_3$?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\text{CH}_3\\text{CH}_2\\text{CH(Cl)COOCH}_3$?",
         "options": [
           "Methyl 2-chlorobutanoate",
           "Methyl 3-chlorobutanoate",
@@ -2008,8 +2068,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Methyl 2-chlorobutanoate."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of $\\text{CH}_3\\text{COCH}_2\\text{COOH}$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$.",
         "options": [
           "3-oxobutanoic acid",
           "2-oxobutanoic acid",
@@ -2021,7 +2081,7 @@
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "What is the IUPAC name of HOOC-CH(OH)-CH(OH)$-\\text{COOH}$ (Tartaric acid)?",
+        "question": "What is the IUPAC name of $\\text{HOOC}-\\text{CH(OH)}-\\text{CH(OH)}-\\text{COOH}$ (Tartaric acid)?",
         "options": [
           "2,3-dihydroxybutanedioic acid",
           "1,2-dihydroxybutanedioic acid",
@@ -2032,8 +2092,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,3-dihydroxybutanedioic acid."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Name $\\text{CH}_3\\text{CH}=\\text{CHCHO}$ according to IUPAC rules.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Name $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}\\\\text{C}\\\\text{H}\\\\text{O}$ according to IUPAC rules.",
         "options": [
           "But-2-enal",
           "But-3-enal",
@@ -2045,7 +2105,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$\\text{NH}_2$?",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{N}\\\\text{H}_2$?",
         "options": [
           "Ethanamine",
           "Aminomethane",
@@ -2057,7 +2117,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "Give the IUPAC name of $\\text{CH}_3$CH($\\text{NH}_2$)$\\text{CH}_2$\\text{CH}_3$.",
+        "question": "Give the IUPAC name of $\\text{CH}_3\\text{CH(NH}_2\\text{)CH}_2\\text{CH}_3$.",
         "options": [
           "Butan-2-amine",
           "Butan-3-amine",
@@ -2069,7 +2129,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "What is the IUPAC name of $\\text{CH}_3$NH$\\text{CH}_2$\\text{CH}_3$?",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{N}\\\\text{H}\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_3$?",
         "options": [
           "N-methylethanamine",
           "N-ethylmethanamine",
@@ -2081,7 +2141,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "Name $(\\text{CH}_3)_3\\text{N}$ according to IUPAC rules.",
+        "question": "Name $\\text{(CH}_3)_3\\text{N}$ according to IUPAC rules.",
         "options": [
           "N,N-dimethylmethanamine",
           "Trimethylamine",
@@ -2093,7 +2153,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "What is the IUPAC name of $\\text{CH}_3$CO$\\text{NH}_2$?",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{N}\\\\text{H}_2$?",
         "options": [
           "Ethanamide",
           "Methanamide",
@@ -2105,7 +2165,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "Give the IUPAC name of $\\text{CH}_3$\\text{CH}_2$CONH$\\text{CH}_3$.",
+        "question": "Give the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{O}\\\\text{N}\\\\text{H}\\\\text{C}\\\\text{H}_3$.",
         "options": [
           "N-methylpropanamide",
           "N-propylformamide",
@@ -2117,7 +2177,7 @@
       },
       {
         "topic": "Biomolecules & Environmental Chemistry",
-        "question": "What is the IUPAC name of $\\text{CH}_3$\\text{CH}_2$CN?",
+        "question": "What is the IUPAC name of $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{N}$?",
         "options": [
           "Propanenitrile",
           "Ethanenitrile",
@@ -2153,7 +2213,7 @@
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "Give the IUPAC name of a benzene ring with $-\\text{OH}$ at C1 and $-\\text{NO}_2$ at C4.",
+        "question": "Give the IUPAC name of a benzene ring with -OH at C1 and -NO_2 at C4.",
         "options": [
           "4-nitrophenol",
           "1-hydroxy-4-nitrobenzene",
@@ -2165,7 +2225,7 @@
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "What is the IUPAC name of a benzene ring with $-\\text{COOH}$ at C1 and $-\\text{Cl}$ at C3?",
+        "question": "What is the IUPAC name of a benzene ring with -COOH at C1 and -Cl at C3?",
         "options": [
           "3-chlorobenzoic acid",
           "1-carboxy-3-chlorobenzene",
@@ -2177,7 +2237,7 @@
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "Name a benzene ring containing $-\\text{CH}_3$ at C1, $-\\text{NO}_2$ at C2, $-\\text{NO}_2$ at C4, and $-\\text{NO}_2$ at C6 (TNT).",
+        "question": "Name a benzene ring containing -$\\\\text{C}\\\\text{H}_3$ at C1, -NO_2 at C2, -NO_2 at C4, and -NO_2 at C6 (TNT).",
         "options": [
           "2,4,6-trinitromethylbenzene",
           "1-methyl-2,4,6-trinitrobenzene",
@@ -2188,8 +2248,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Both A and B are acceptable IUPAC names."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "What is the IUPAC name of $\\text{C}_6\\text{H}_5$\\text{CH}_2$OH?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of $\\\\text{C}_6\\\\text{H}_5\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{H}$?",
         "options": [
           "Phenylmethanol",
           "Hydroxymethylbenzene",
@@ -2200,8 +2260,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Phenylmethanol."
       },
       {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "Give the IUPAC name of $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of $\\\\text{C}_6\\\\text{H}_5\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}_2$.",
         "options": [
           "Phenylethene",
           "Ethenylbenzene",
@@ -2213,7 +2273,7 @@
       },
       {
         "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "What is the IUPAC name of a benzene ring with $-\\text{Br}$ at C1 and $-\\text{Cl}$ at C2?",
+        "question": "What is the IUPAC name of a benzene ring with -Br at C1 and -Cl at C2?",
         "options": [
           "1-bromo-2-chlorobenzene",
           "2-bromo-1-chlorobenzene",
@@ -2248,7 +2308,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Tetrafluoroethene."
       },
       {
-        "topic": "Polymers & Synthetic Materials",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of the monomer of polystyrene?",
         "options": [
           "Phenylethene",
@@ -2260,8 +2320,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Phenylethene."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "What is the IUPAC name of the straight-chain isomer of C_5H_1_2?",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "What is the IUPAC name of the straight-chain isomer of $\\\\text{C}_5\\\\text{H}_1_2$?",
         "options": [
           "Pentane",
           "2-methylbutane",
@@ -2272,8 +2332,8 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Pentane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
-        "question": "Give the IUPAC name of the branched isomer of C_4H_1_0.",
+        "topic": "Biomolecules & Environmental Chemistry",
+        "question": "Give the IUPAC name of the branched isomer of $\\\\text{C}_4\\\\text{H}_1_0$.",
         "options": [
           "2-methylpropane",
           "1-methylpropane",
@@ -2284,20 +2344,20 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2-methylpropane."
       },
       {
-        "topic": "Hydrocarbons: Alkanes & Alkenes",
+        "topic": "Alkanols, Alkanals & Alkanones",
         "question": "Which pair represents functional group isomers with the IUPAC names propanal and propan-2-one?",
         "options": [
-          "$\\text{CH}_3$\\text{CH}_2$CHO and $\\text{CH}_3$CO$\\text{CH}_3$",
-          "$\\text{CH}_3$\\text{CH}_2$\\text{CH}_2$OH and $\\text{CH}_3$CH(OH)$\\text{CH}_3$",
-          "$\\text{CH}_3$\\text{CH}_2$COOH and $\\text{HCOOCH}_3$",
-          "$\\text{CH}_3\\text{CH}=\\text{CH}_2$ and $\\text{CH}_3\\text{C}\\equiv\\text{CH}$"
+          "$\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}\\\\text{O}$ and $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_3$",
+          "$\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}_2\\\\text{O}\\\\text{H}$ and $\\text{CH}_3\\text{CH(OH)CH}_3$",
+          "$\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{H}$ and $\\\\text{H}\\\\text{C}\\\\text{O}\\\\text{O}\\\\text{C}\\\\text{H}_3$",
+          "$\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}=\\\\text{C}\\\\text{H}_2$ and $\\text{CH}_3\\text{C}\\equiv\\text{CH}$"
         ],
         "answer": 0,
-        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: $\\text{CH}_3$\\text{CH}_2$CHO and $\\text{CH}_3$CO$\\text{CH}_3$."
+        "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{H}_2\\\\text{C}\\\\text{H}\\\\text{O}$ and $\\\\text{C}\\\\text{H}_3\\\\text{C}\\\\text{O}\\\\text{C}\\\\text{H}_3$."
       },
       {
         "topic": "Carboxylic Acids, Esters & Saponification",
-        "question": "What is the IUPAC name of the simplest amino acid, glycine (H_2N$\\text{CH}_2$COOH)?",
+        "question": "What is the IUPAC name of the simplest amino acid, glycine (H_2NCH_2COOH)?",
         "options": [
           "2-aminoethanoic acid",
           "Aminoethanoic acid",
@@ -2320,7 +2380,7 @@
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: 2,2,4-trimethylpentane."
       },
       {
-        "topic": "Alkanols, Alkanals & Alkanones",
+        "topic": "Biomolecules & Environmental Chemistry",
         "question": "What is the IUPAC name of the position isomer of butan-1-ol?",
         "options": [
           "Butan-2-ol",
@@ -2342,66 +2402,6 @@
         ],
         "answer": 0,
         "explanation": "According to IUPAC rules, the longest continuous carbon chain containing the principal functional group is selected as parent, and numbered to assign lowest locants to substituents: Methyl ethanoate."
-      },
-      {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Which reagent is used in the carbylamine reaction to test for primary amines?",
-        "options": [
-          "$\\text{CHCl}_3$ and alcoholic $\\text{KOH}$",
-          "Acidified $\\text{KMnO}_4$",
-          "Concentrated $\\text{HNO}_3$",
-          "$\\text{FeCl}_3$ solution"
-        ],
-        "answer": 0,
-        "explanation": "Primary amines react with chloroform ($\\text{CHCl}_3$) and alcoholic $\\text{KOH}$ to form foul-smelling carbylamines (isocyanides)."
-      },
-      {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "How many moles of oxygen are required for the complete combustion of $2\\text{ moles}$ of ethyne ($\\text{C}_2\\text{H}_2$)?",
-        "options": [
-          "$5\\text{ moles}$",
-          "$3\\text{ moles}$",
-          "$4\\text{ moles}$",
-          "$2\\text{ moles}$"
-        ],
-        "answer": 0,
-        "explanation": "Balanced equation: $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\rightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$. $2\\text{ moles}$ of ethyne require $5\\text{ moles}$ of $\\text{O}_2$."
-      },
-      {
-        "topic": "Polymers & Synthetic Materials",
-        "question": "Natural rubber is a polymer composed of repeating units of which monomer?",
-        "options": [
-          "2-methylbuta-1,3-diene (Isoprene)",
-          "Buta-1,3-diene",
-          "Chloroethene",
-          "Phenylethene"
-        ],
-        "answer": 0,
-        "explanation": "Natural rubber is cis-1,4-polyisoprene, formed from 2-methylbuta-1,3-diene (isoprene) monomers."
-      },
-      {
-        "topic": "Alkanols, Alkanals & Alkanones",
-        "question": "Controlled oxidation of a secondary alkanol (such as propan-2-ol) with acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ produces a(n):",
-        "options": [
-          "Alkanone (Ketone)",
-          "Alkanal (Aldehyde)",
-          "Alkanoic acid",
-          "Alkene"
-        ],
-        "answer": 0,
-        "explanation": "Oxidation of secondary alcohols yields alkanones (ketones), which resist further oxidation under mild conditions."
-      },
-      {
-        "topic": "Hydrocarbons: Alkynes & Aromatics",
-        "question": "Which substituent group acts as a strong deactivating, meta-directing group on a benzene ring?",
-        "options": [
-          "$-\\text{NO}_2$",
-          "$-\\text{CH}_3$",
-          "$-\\text{OH}$",
-          "$-\\text{NH}_2$"
-        ],
-        "answer": 0,
-        "explanation": "The nitro group ($-\\text{NO}_2$) is strongly electron-withdrawing by induction and resonance, directing incoming electrophiles to the meta position."
       }
     ]
   }
